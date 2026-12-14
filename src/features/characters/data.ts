@@ -26,9 +26,10 @@ export const ALL_CHARACTERS: readonly Character[] = [
   // Cycle 1 (활성)
   c('aemeath', '에이메스', 'Aemeath', 'fusion', 1),
   c('cartethyia', '카르티시아', 'Cartethyia', 'aero', 1),
-  c('hsin', '여우의 별자리', 'Hsin the Moon Fox', 'electro', 1),
-  // 릴리: 한국어 이름과 영문 Lily의 대응이 공식 확인되지 않음. 'lily'는 내부 임시 식별자.
-  c('lily', '릴리', 'Lily', 'spectro', 1, 'unconfirmed'),
+  // 플레이어블은 영문 'Hsin'(心). 'Hsin the Moon Fox'는 원형 센티넬(위키: 어머니)이라 구분한다. 한국어판 표기는 '여우의 별자리'.
+  c('hsin', '여우의 별자리', 'Hsin', 'electro', 1),
+  // 릴리: 한국 공식 3.8 공지(검색 요약)·위키가 릴리/Lily/莉莉/リリー 대응을 제시. 공식 원문 열람은 못 해 search-summary 유지.
+  c('lily', '릴리', 'Lily', 'spectro', 1),
   c('shorekeeper', '파수인', 'Shorekeeper', 'spectro', 1),
   // Cycle 2 (예정 — 데이터만 보존)
   c('iuno', '유노', 'Iuno', 'aero', 2),

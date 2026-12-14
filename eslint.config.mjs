@@ -5,7 +5,7 @@ import prettier from 'eslint-config-prettier';
 import globals from 'globals';
 
 export default tseslint.config(
-  { ignores: ['**/node_modules/**', '**/.expo/**', '**/dist/**', '**/babel.config.js'] },
+  { ignores: ['**/node_modules/**', '**/.expo/**', '**/dist/**', '**/babel.config.js', 'src/generated/**'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   { languageOptions: { globals: { ...globals.node } } },

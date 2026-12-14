@@ -2,7 +2,8 @@ import { create } from 'zustand';
 import type { ChatMessage, Conversation } from '@/types';
 import { getActiveCharacter } from '@/features/characters';
 import { isValidGroupSize } from '@/features/chat/policy';
-import { mockEngine, typingDelay, type DialogueEngine } from '@/engines/dialogue';
+import { appEngine, typingDelay, type DialogueEngine } from '@/engines/dialogue';
+import { DEFAULT_NICKNAME, useSettings } from './settings';
 
 interface ChatState {
   conversations: Record<string, Conversation>;
@@ -22,10 +23,15 @@ interface ChatState {
   regenerate: (conversationId: string) => void;
 }
 
-// 사용할 대화 엔진. Phase 4에서 오프라인 엔진으로 교체한다.
-let engine: DialogueEngine = mockEngine;
+// 사용할 대화 엔진: 패턴이 있는 캐릭터는 오프라인 패턴 엔진, 나머지는 Mock (appEngine).
+let engine: DialogueEngine = appEngine;
 export const setDialogueEngine = (e: DialogueEngine) => {
   engine = e;
+};
+
+const chosenName = () => {
+  const n = useSettings.getState().nickname.trim();
+  return n && n !== DEFAULT_NICKNAME ? n : null; // 기본값("여행자")은 사용자가 정한 이름이 아니므로 부르지 않는다
 };
 
 // 진행 중인 응답 타이머 (UI 연출용, 컴포넌트 상태 밖)
@@ -41,7 +47,7 @@ export const useChat = create<ChatState>((set, get) => {
     set((s) => ({ typing: { ...s.typing, [id]: [] } }));
   };
 
-  const startReplies = (id: string, text: string, targetId: string | null) => {
+  const startReplies = (id: string, text: string, targetId: string | null, avoidTexts: string[] = []) => {
     const conv = get().conversations[id];
     if (!conv) return;
     clearTimers(id);
@@ -50,6 +56,7 @@ export const useChat = create<ChatState>((set, get) => {
       conversation: { id, kind: conv.kind, participantIds: conv.participantIds },
       userMessage: { text, targetId },
       history: get().messages[id] ?? [],
+      context: { userName: chosenName(), now: Date.now(), avoidTexts },
     });
     const handles: ReturnType<typeof setTimeout>[] = [];
     let elapsed = 0;
@@ -69,6 +76,8 @@ export const useChat = create<ChatState>((set, get) => {
             emotion: turn.emotion,
             createdAt: now,
             mock: turn.mock,
+            patternId: turn.patternId,
+            debug: turn.debug,
           };
           set((s) => ({
             messages: { ...s.messages, [id]: [...(s.messages[id] ?? []), msg] },
@@ -155,16 +164,23 @@ export const useChat = create<ChatState>((set, get) => {
       const req = lastRequest.get(id);
       if (!req) return;
       clearTimers(id);
-      // 마지막 사용자 메시지 이후의 캐릭터 응답 제거
+      // 마지막 사용자 메시지 이후의 캐릭터 응답 제거 (같은 문장이 다시 나오지 않도록 기억해 둔다)
+      const avoid: string[] = [];
       set((s) => {
         const list = s.messages[id] ?? [];
         let lastUser = -1;
         list.forEach((m, i) => {
           if (m.role === 'user') lastUser = i;
         });
+        avoid.push(
+          ...list
+            .slice(lastUser + 1)
+            .filter((m) => m.role === 'character')
+            .map((m) => m.text),
+        );
         return { messages: { ...s.messages, [id]: list.slice(0, lastUser + 1) } };
       });
-      startReplies(id, req.text, req.targetId);
+      startReplies(id, req.text, req.targetId, avoid);
     },
   };
 });

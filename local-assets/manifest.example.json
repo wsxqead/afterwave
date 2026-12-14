@@ -1,0 +1,23 @@
+{
+  "_comment": "형식 예시. 실제 파일은 local-assets/manifest.json (Git 제외)에 작성한다. 이 예시는 실제 리소스가 아니다.",
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "aemeath.portrait",
+      "characterId": "aemeath",
+      "kind": "portrait",
+      "file": "characters/aemeath/portrait.png",
+      "origin": "official | fan-art | self-made | placeholder",
+      "rightsHolder": "예: Kuro Games / 작가명",
+      "sourceUrl": "https://example.invalid/원본 URL",
+      "license": "unchecked | permitted | not-permitted",
+      "licenseNote": "이용 조건 확인 내용·날짜. unchecked면 개인 로컬 전용(외부 공유 금지)",
+      "providedBy": "user | downloaded-by-assistant",
+      "checkedAt": "YYYY-MM-DD",
+      "width": null,
+      "height": null,
+      "transparent": null,
+      "distribution": "private-only | publishable"
+    }
+  ]
+}

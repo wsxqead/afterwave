@@ -19,3 +19,10 @@ exports/
 *.sqlite
 *.db
 .claude/settings.local.json
+# 개인 이미지 리소스 (권리 미확인 가능) — 구조 설명 파일만 추적
+local-assets/*
+!local-assets/README.md
+!local-assets/manifest.example.json
+!local-assets/.gitkeep
+# 생성 모듈 (npm run assets)
+src/generated/

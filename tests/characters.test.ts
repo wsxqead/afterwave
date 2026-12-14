@@ -34,9 +34,9 @@ describe('characters', () => {
       expect(c.summary).toBeNull();
     }
   });
-  it('릴리 영문명은 미확정으로 표시된다', () => {
-    expect(getCharacter('lily')?.verification).toBe('unconfirmed');
-    expect(displayNameEn(getCharacter('lily')!)).toContain('미확정');
+  it('미확정 검증 상태는 영문명에 표시된다', () => {
+    const ch = { ...getCharacter('lily')!, verification: 'unconfirmed' as const };
+    expect(displayNameEn(ch)).toContain('미확정');
   });
 });
 

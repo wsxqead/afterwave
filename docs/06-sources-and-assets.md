@@ -7,8 +7,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | aemeath | 에이메스 | Aemeath | 용융 | search-summary | wiki.gg 목록 |
 | 1 | cartethyia | 카르티시아 | Cartethyia | 기류 | search-summary | wiki.gg, 인벤 |
-| 1 | hsin | 여우의 별자리 | Hsin the Moon Fox (心月狐) | 전도 | search-summary | 한국 공식 앱스토어 소개 등(검색 요약) |
-| 1 | lily | 릴리 | Lily | 회절 | **unconfirmed** (영문명 미확정) | 목록 기반 추정, **공식 확인 필요** |
+| 1 | hsin | 여우의 별자리 | Hsin (心, 칭호 The Moon Fox) | 전도 | search-summary | 위키: 플레이어블 영문명 Hsin. "Hsin the Moon Fox"는 원형 센티넬(어머니). 한국어는 위키가 "여우의별자리"(붙여쓰기)로 표기, 한국 매체·공지는 "여우의 별자리" |
+| 1 | lily | 릴리 | Lily (莉莉 / リリー) | 회절 | search-summary | 위키 + 한국 공식 3.8 공지 검색 요약(5성 회절·권총). 공식 원문 미열람 |
 | 1 | shorekeeper | 파수인 | Shorekeeper | 회절 | search-summary | wiki.gg, 인벤 |
 | 2 | iuno | 유노 | Iuno | 기류 | search-summary | wiki.gg, 인벤 |
 | 2 | augusta | 아우구스타 | Augusta | 전도 | search-summary | wiki.gg, 인벤 |
@@ -34,3 +34,50 @@
 
 ## 코드 반영
 `src/features/characters/data.ts`가 위 표의 구현이다. 릴리는 `verification: 'unconfirmed'`이며 UI에서 영문명 옆에 "(미확정)"을 표시한다. `lily`는 내부 임시 식별자로, 공식 확인 후 확정·변경한다.
+
+## Phase 1-1 재확인 결과 (2026-12-14)
+공식 한국어 홈페이지(wutheringwaves.kurogames.com/kr)는 본문이 스크립트 렌더링이라 **제목만 읽힘**, 나무위키·아카라이브·Fandom은 403/402로 접근 불가. 따라서 아래는 위키(wiki.gg, CC BY-SA)·인벤 전재 공지·언론 기사·검색 요약 기반이며 **verified로 승격하지 않았다**.
+
+| 캐릭터 | 한/영/중/일 | 속성·무기·희귀도 | 소속·출신 | 출시 | 한국어 성우 | 비고 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 에이메스 | 에이메스 / Aemeath / 爱弥斯 / エイメス | 용융·직검·5성 | 스타토치 아카데미, 로야 부족 / 라하이 로이 | 3.1 (2026-02-05) | 김하루 | 별칭 Fleet Snowfluff, 전자 유령. 공식 공지 전재(인벤)로 속성·무기 교차 확인 |
+| 카르티시아 | 카르티시아 / Cartethyia / 卡提希娅 / カルテジア | 기류·직검·5성 | 리나시타, 라군나 소속 | 2.4 (2025-06-12) | 배하경 | 위키 일본어 표기는 재확인 필요 |
+| 여우의 별자리 | 여우의 별자리 / Hsin / 心 / 心 | 전도·증폭기·5성 | 황룡, 몽주 수호신(센티넬) | 3.7 (2026-09-30) | 소연 | 한국 공식 3.7 공지 검색 요약이 속성·무기·"최초의 플레이어블 수호신" 확인 |
+| 릴리 | 릴리 / Lily / 莉莉 / リリー | 회절·권총·5성 | 신 연방, 영혼 열차 | 3.8 (2026-11-12) | 김이안 | 본명 Lily Grace(위키). 위키 본문 내 출시일 서술 불일치 |
+| 파수인 | 파수인 / Shorekeeper / 守岸人 / ショアキーパー | 회절·증폭기·5성 | 검은 해안 | 1.3 (2024-09-29) | 김보나 | 칭호 "Second Instance" |
+
+**미확인**: 모든 항목의 공식 원문 대조, 공식 영상·소개 페이지 URL(캐릭터별), 카르티시아·파수인의 한국어 공식 소개문, 일본어·중국어 표기의 공식성. 캐릭터 연구 상세는 research/characters/, 이미지 조사는 [research/assets/image-survey.md](../research/assets/image-survey.md).
+
+### 이전 기록 정정
+- hsin 영문명: "Hsin the Moon Fox" → **"Hsin"** (플레이어블). 센티넬 원형 이름과 혼동 방지.
+- lily: 영문명 미확정 → 위키·공지 요약 일치로 **search-summary**로 상향(공식 원문 미확인).
+
+## 로컬 이미지 관리 (Phase 1-3 구현: 생성 모듈 방식 채택)
+이미지 이용 조건 확인과 앱 개발을 **분리**한다. 이미지가 없어도 디자인·콘텐츠 개발은 placeholder로 계속 진행한다.
+
+**원칙**
+- 소스코드와 개인 리소스 분리: `local-assets/`(Git 제외, [README](../local-assets/README.md)). 구조·파일명 규칙·manifest 형식은 거기에 정의.
+- 로컬 사용이 저작권·약관상 자동 허용된다고 가정하지 않는다. 항목마다 `origin / rightsHolder / sourceUrl / license / distribution`을 manifest에 기록한다 (`AssetRecord` 초안과 대응).
+- 권리 미확인 이미지는 어시스턴트가 임의로 내려받지 않고, 대량 다운로드·가공은 하지 않는다.
+- 권리 미확인(`unchecked`) 리소스가 들어간 **APK·웹 빌드(`dist`)는 외부에 공유하지 않는다** (번들에 포함되기 때문).
+- 이미지가 없으면 항상 placeholder.
+
+**Expo 정적 에셋 제약 (일반 지식, 이 프로젝트에서 아직 검증하지 않음)**
+- Metro는 `require('./path.png')`를 **빌드 시점의 정적 문자열**로 해석한다. 런타임에 캐릭터 id로 경로를 조합하는 동적 `require`는 번들되지 않는다.
+- 파일이 없는 `require`는 번들 오류가 된다 → "있으면 쓰고 없으면 placeholder"를 `require`만으로 구현할 수 없다.
+- 웹·Android 모두 `expo-image`의 `source`에 `require` 결과(number) 또는 `{ uri }`를 줄 수 있어 UI 컴포넌트는 한 가지 참조 타입(예: `ImageSourcePropType | null`)만 다루면 된다.
+
+**후보 구조 (구현은 별도 승인 후)**
+1. **생성 모듈 방식(권장 후보, 패키지 추가 없음)**: `scripts/`의 작은 스크립트가 `local-assets/manifest.json`을 읽어 `src/generated/localAssets.ts`(Git 제외)를 생성한다. 파일이 있는 항목만 정적 `require`로 나열하고, 없으면 빈 맵을 내보낸다. `npm run web/dev` 전에 자동 실행. 컴포넌트는 `getCharacterImage(id, kind) ?? null` → placeholder. 웹·Android 공통 동작. 단점: 이미지를 바꾸면 번들 재생성 필요, 빌드물에 이미지가 포함됨.
+2. **런타임 가져오기 방식**: 사용자가 앱 안에서 이미지를 선택해 앱 저장소에 보관(Android) / 브라우저 저장소(웹). 번들과 무관하고 배포물에 이미지가 들어가지 않으나 `expo-image-picker`·`expo-file-system` 등 패키지가 필요하고 웹·Android 구현이 갈린다 → 패키지 승인 필요, 현재는 보류.
+3. 현재 `Character.image`(`status: placeholder|licensed`, `uri`, `source`)와 `CharacterTheme.imageRef/emotionImages`는 그대로 두고, 위 모듈이 `uri` 자리를 채우는 어댑터가 되도록 한다.
+
+**다음 결정 사항**: 1번 방식 채택 여부, 첫 번째로 넣을 리소스(사용자 제공 에이메스 이미지 등)와 그 권리 기록.
+
+### 구현 결과 (Phase 1-3)
+- `scripts/gen-local-assets.mjs`(`npm run assets`)가 `local-assets/characters/{id}/`를 스캔해 `src/generated/localAssets.ts`(Git 제외)를 만든다. 이미지가 없어도 빈 맵을 항상 생성한다. 규칙·사용법: [local-assets/README.md](../local-assets/README.md).
+- `dev/start/web/android/build:web/typecheck/test` 실행 전에 자동 실행(`pre*` 훅). 깨끗한 환경(생성 모듈·이미지 없음)에서 typecheck/lint/test/웹·Android 번들 export 성공 확인.
+- 적용: 홈 대표, 캐릭터 목록·상세, 개인/단체 프로필(아바타), 비주얼 모드(감정별 이미지·배경). 폴백: 감정 이미지 → neutral → splash → full-body → portrait → placeholder.
+- **Metro 동작(실측, 웹 개발 서버)**: ① 이미지 추가 후 `npm run assets` → 서버 재시작·캐시 삭제 없이 자동 반영(리로드 없이도 갱신됨). ② 일부/전체 삭제 후 `npm run assets` → 정상, 전부 삭제 시 placeholder. ③ **파일만 지우고 `npm run assets`를 안 하면** 생성 모듈이 없는 파일을 `require`해 번들 오류(`Unable to resolve module`) → `npm run assets` 후 복구됨. Android 개발 서버에서는 실측하지 않았다(번들 export만 확인).
+- 이미지가 들어간 번들(웹 `dist`, APK)에는 이미지가 포함되므로 권리 미확인 이미지가 있는 빌드는 공유하지 않는다.
+- 테스트용 이미지는 직접 만든 단색 PNG였으며 확인 후 삭제했다. 원작 이미지는 받지 않았다.

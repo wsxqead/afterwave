@@ -8,19 +8,45 @@ describe('chat store', () => {
   });
   afterEach(() => vi.useRealTimers());
 
-  it('개인 대화: 전송 → 입력 중 → mock 응답', () => {
+  it('개인 대화(패턴 없는 캐릭터): 전송 → 입력 중 → mock 응답', () => {
     const s = useChat.getState();
-    const id = s.ensureDirect('aemeath')!;
+    const id = s.ensureDirect('shorekeeper')!;
     s.send(id, '안녕');
     expect(useChat.getState().messages[id]).toHaveLength(1);
     vi.advanceTimersByTime(1);
-    expect(useChat.getState().typing[id]).toEqual(['aemeath']);
+    expect(useChat.getState().typing[id]).toEqual(['shorekeeper']);
     vi.advanceTimersByTime(5000);
     const msgs = useChat.getState().messages[id]!;
     expect(msgs).toHaveLength(2);
     expect(msgs[1]!.mock).toBe(true);
     expect(msgs[1]!.emotion).toBe('neutral');
     expect(useChat.getState().typing[id]).toEqual([]);
+  });
+
+  it('에이메스 개인 대화는 오프라인 패턴 엔진 응답(Mock 아님)이며 재생성은 다른 문장', () => {
+    const s = useChat.getState();
+    const id = s.ensureDirect('aemeath')!;
+    s.send(id, '피곤해');
+    vi.advanceTimersByTime(5000);
+    const first = useChat.getState().messages[id]![1]!;
+    expect(first.mock).toBe(false);
+    expect(first.patternId).toBe('aemeath.comfort.001');
+    expect(first.debug?.responseId).toMatch(/^aemeath\.comfort\.001#/);
+    s.regenerate(id);
+    vi.advanceTimersByTime(5000);
+    const msgs = useChat.getState().messages[id]!;
+    expect(msgs).toHaveLength(2);
+    expect(msgs[1]!.text).not.toBe(first.text);
+  });
+
+  it('기본 닉네임(여행자)은 사용자 이름으로 쓰이지 않는다', () => {
+    const s = useChat.getState();
+    const id = s.ensureDirect('aemeath')!;
+    for (const q of ['오늘 뭐 했어?', '좋아하는 음식이 뭐야?', '기분 어때?', '취미가 뭐야?']) {
+      s.send(id, q);
+      vi.advanceTimersByTime(5000);
+    }
+    expect(useChat.getState().messages[id]!.every((m) => !m.text.includes('여행자님'))).toBe(true);
   });
 
   it('비활성(Cycle 2)·존재하지 않는 캐릭터는 개인 대화를 만들 수 없다', () => {

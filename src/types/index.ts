@@ -68,6 +68,26 @@ export interface Conversation {
   updatedAt: number;
 }
 
+/** 오프라인 패턴 엔진이 응답을 고른 이유 (개발 진단용, 일반 화면에는 표시하지 않는다) */
+export interface DialogueDebug {
+  engine: 'offline-patterns';
+  /** 매칭된 패턴 ID (폴백이면 폴백 패턴 ID) */
+  patternId: string | null;
+  intent: string | null;
+  score: number;
+  threshold: number;
+  /** 선택된 응답 후보 ID: `{patternId}#{번호}` */
+  responseId: string | null;
+  emotion: Emotion;
+  /** 임계값 미달 등으로 매칭에 실패해 폴백/문맥 응답을 쓴 경우 true */
+  matchFailed: boolean;
+  reason: 'match' | 'fallback-low-score' | 'fallback-question' | 'fallback-negated' | 'context-followup';
+  normalized: string;
+  /** 상위 후보 (최대 3개) */
+  candidates: { patternId: string; score: number }[];
+  notes: string[];
+}
+
 export interface ChatMessage {
   id: string;
   conversationId: string;
@@ -77,6 +97,10 @@ export interface ChatMessage {
   text: string;
   emotion?: Emotion;
   createdAt: number;
-  /** Phase 0의 캐릭터 응답은 모두 mock. 원작 재현 결과가 아니다. */
+  /** Mock 엔진의 응답이면 true. 원작 재현 결과가 아니다. */
   mock: boolean;
+  /** 오프라인 패턴 엔진이 사용한 패턴 ID (초안 패턴이면 검수 전 응답) */
+  patternId?: string;
+  /** 개발 진단 정보 (오프라인 패턴 엔진 응답에만 존재) */
+  debug?: DialogueDebug;
 }

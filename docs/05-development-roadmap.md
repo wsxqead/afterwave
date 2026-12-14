@@ -5,6 +5,9 @@
 - **웹(PC 브라우저) 실행 확인 완료**: `npm run web` 개발 서버와 `npm run build:web` 정적 번들 모두 Edge에서 실제 실행해 확인(데스크톱 1280px, 모바일 390px, 소형 360px). 핵심 흐름 36개 항목×3 뷰포트 = 108개 점검 통과, 콘솔 오류 없음. 이 검증은 Android 검증이 아니다.
 - **Android 실행 검증 미완료**: Expo Go로 실제 휴대폰에서 앱이 실행되는 것을 아직 확인하지 않았다. 따라서 **Phase 0은 완료가 아니다.** (Android Studio/SDK는 설치하지 않았다.)
 - **Phase 1 준비 완료(2026-12-14)**: 연구 문서 양식, 외부 AI 자료 양식, 데이터 스키마 초안, Cycle 1 5명 빈 연구 문서 — [docs/07](07-research-workflow.md). 실제 조사는 미착수. 웹 추가 검증: 확인창 취소/삭제, 가로·소형 화면 5개 뷰포트×11개 라우트 가로 넘침 없음, 콘솔 오류 없음.
+- **Phase 1-1 진행(2026-12-14)**: 5명 명칭 재확인(공식 원문은 열람 불가, 2차 자료 교차 확인), 에이메스 1차 연구 [research/characters/aemeath/research.md](../research/characters/aemeath/research.md) (한국어 말투 자료 부족, 기준 시점 A~D 후보 선택 대기), 이미지 조사 [research/assets/image-survey.md](../research/assets/image-survey.md) (확보 0장).
+- **Phase 1-2 진행(2026-12-14)**: 자료 검증 정책을 "공식 확인 vs 제작 활용(등급 A/B/C/X)"로 분리([docs/07](07-research-workflow.md)). namu.moe 본문 확인으로 에이메스 한국어 말투 분석 [speech-analysis.md](../research/characters/aemeath/speech-analysis.md), 세계관 초안 [docs/08](08-afterwave-world.md), 로컬 이미지 방침([docs/06](06-sources-and-assets.md), `local-assets/`), 에이메스 대표 패턴 draft 30개 `characters/aemeath/dialogues/draft-30.json` (앱 미연결, 사용자 검수 대기).
+- **Phase 1-3(2026-12-14)**: 개발 순서를 연구·콘텐츠·앱 적용·검증 병행으로 조정([docs/07](07-research-workflow.md)). 에이메스 초안 패턴 30개를 **오프라인 패턴 엔진으로 앱에 시험 연결**(draft 유지, 검수 완료 아님), 로컬 이미지 자동 적용 시스템(`npm run assets`) 구현, 검토용 Markdown 생성(`npm run export:review`). 웹 브라우저 실측 완료, Android 실기기 미검증. 세부: [docs/03](03-dialogue-engine.md), [docs/06](06-sources-and-assets.md).
 - 캐릭터 연구 내용·패턴·엔진·SQLite·기억은 모두 **미착수**. 커밋은 하지 않았다.
 
 ## 단계

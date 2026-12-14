@@ -29,3 +29,14 @@ AI 호출 없이 입력에 맞는 패턴을 고르는 TypeScript 엔진. 자유 
 
 ## 현재 구현 (Phase 0)
 `src/engines/dialogue/`: `DialogueEngine.respond(DialogueRequest) → DialogueTurn[]` 인터페이스(`types.ts`)와 Mock 구현(`mockEngine.ts`)만 있다. 요청은 대화방 정보·참여자·사용자 메시지(지목 포함)·기록을 받고, 응답은 발언자·문장·감정·mock 여부를 돌려준다. 스토어(`src/stores/chat.ts`)는 엔진을 호출하고 입력 중 표시·지연·중단·재생성만 담당한다. Mock 응답은 패턴 매칭이 없고 원작 재현이 아니다. Phase 4에서 실제 엔진으로 교체한다.
+
+
+## 초기 오프라인 패턴 엔진 (Phase 1-3 프로토타입, 에이메스 한정)
+`src/engines/dialogue/`: `normalize.ts`(정규화·유사도·부정·이름 추출) · `matcher.ts`(점수화) · `offlineEngine.ts`(선택·문맥·폴백) · `content.ts`(캐릭터별 패턴 연결) · `index.ts`의 `appEngine`(패턴 있는 캐릭터는 패턴 엔진, 나머지는 Mock).
+- **점수**: max(입력 예시 Dice 유사도[어미 제거], 키워드 적중[커버리지 가중]) + 보너스. 제외 키워드·범위(개인/단체)·조건 불충족이면 후보 제외. 부정 표현("안/못/~지 않")은 해당 키워드·예시 점수를 깎는다. **임계값 0.6 미만이면 매칭 실패**.
+- **조건 문자열(임시 형식)**: `first_conversation`, `prev_turn_exists`, `time:{morning|afternoon|evening|night}`(가산), `relationship.stage == new`, `returning_user`(기억 저장 전이라 무시). 알 수 없는 조건은 무시하고 진단 notes에 남긴다.
+- **응답 선택**: 최근 10개 응답과 겹치지 않는 후보 우선, 모두 썼다면 가장 오래전에 쓴 것. 재생성 시 직전 응답은 제외. `{userName}` 변형은 이름이 있고 최근 3응답에서 이름을 부르지 않았을 때만(기본 닉네임 "여행자"는 이름으로 취급 안 함). 이름 소개 입력("내 이름은 ~야")은 그 입력의 이름을 사용(저장 안 함).
+- **문맥**: 직전 패턴이 위로/감정(comfort/emotion)이고 이번 입력이 질문이 아닌 한글 4자 이상이면 `followup`로 이어 듣기. 질문형 매칭 실패는 "모르는 정보", 부정/저점수는 재질문 폴백.
+- **진단**: 응답 메시지에 `debug`(패턴 ID·의도·점수·응답 ID·감정·매칭 실패 여부·상위 후보)를 저장. 개발 서버에서 설정 > 대화 환경 > 개발자 진단 표시를 켜면 표시, 콘솔에도 로그. 일반 화면에는 표시하지 않는다.
+- **미구현**: 장기 기억, 단체방 발언 순서 엔진, 형태소 분석, 시간 경과 문맥. 에이메스 외 캐릭터는 Mock.
+- 시험 결과와 어색했던 사례: [research/prototype-logs/2026-12-14-aemeath-dialogue-trial.md](../research/prototype-logs/2026-12-14-aemeath-dialogue-trial.md)

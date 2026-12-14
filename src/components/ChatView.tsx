@@ -2,10 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { AtSign, RefreshCw, Send, SlidersHorizontal, Square, User } from 'lucide-react-native';
-import { type ChatMessage, type Character } from '@/types';
+import { type ChatMessage, type Character, type DialogueDebug } from '@/types';
 import { displayNameEn, getCharacter } from '@/features/characters';
 import { useChat } from '@/stores/chat';
 import { useSettings, type ViewMode } from '@/stores/settings';
+import { hasDialogueContent } from '@/engines/dialogue';
 import { colors, radius, touch } from '@/theme/tokens';
 import { characterTheme } from '@/theme/characterTheme';
 import { formatClock } from '@/utils/time';
@@ -46,6 +47,7 @@ export function ChatView({ conversationId }: { conversationId: string }) {
   const busy = typing.length > 0;
   const canRegenerate = !busy && messages.some((m) => m.role === 'character');
   const first = participants[0];
+  const hasContent = participants.some((p) => hasDialogueContent(p.id));
 
   const toggle = (
     <View style={styles.seg}>
@@ -88,6 +90,7 @@ export function ChatView({ conversationId }: { conversationId: string }) {
             messages={messages}
             typing={typing}
             isGroup={isGroup}
+            hasContent={hasContent}
             canRegenerate={canRegenerate}
             onRegenerate={() => regenerate(conv.id)}
           />
@@ -121,12 +124,14 @@ function MessengerList({
   messages,
   typing,
   isGroup,
+  hasContent,
   canRegenerate,
   onRegenerate,
 }: {
   messages: ChatMessage[];
   typing: string[];
   isGroup: boolean;
+  hasContent: boolean;
   canRegenerate: boolean;
   onRegenerate: () => void;
 }) {
@@ -142,7 +147,12 @@ function MessengerList({
       keyExtractor={(m) => m.id}
       contentContainerStyle={{ padding: 16, gap: 12, flexGrow: 1 }}
       keyboardShouldPersistTaps="handled"
-      ListEmptyComponent={<Text style={styles.hint}>첫 메시지를 보내 보세요.{'\n'}현재는 Mock 응답만 돌아옵니다.</Text>}
+      ListEmptyComponent={
+        <Text style={styles.hint}>
+          첫 메시지를 보내 보세요.{'\n'}
+          {hasContent ? '에이메스는 초안 대화 패턴 30개로 응답합니다 (검수 전 시험 적용).' : '현재는 Mock 응답만 돌아옵니다.'}
+        </Text>
+      }
       renderItem={({ item }) => <Bubble message={item} isGroup={isGroup} />}
       ListFooterComponent={
         <View style={{ gap: 10 }}>
@@ -181,10 +191,23 @@ function Bubble({ message, isGroup }: { message: ChatMessage; isGroup: boolean }
         </View>
         <Text style={styles.meta}>
           {formatClock(message.createdAt)}
-          {message.mock ? ' · Mock 응답' : ''}
+          {message.mock ? ' · Mock 응답' : message.patternId ? ' · 초안 패턴' : ''}
         </Text>
+        <DiagLine debug={message.debug} />
       </View>
     </View>
+  );
+}
+
+/** 개발 진단: 설정 > 대화 환경 > 개발자 진단 표시를 켠 경우에만 보인다 (기본 꺼짐) */
+function DiagLine({ debug }: { debug?: DialogueDebug }) {
+  const on = useSettings((s) => s.devDiagnostics);
+  if (!on || !debug) return null;
+  const text = `${debug.matchFailed ? 'MISS' : 'HIT'} ${debug.patternId ?? '-'} · ${debug.intent ?? '-'} · ${debug.score.toFixed(2)}/${debug.threshold} · ${debug.responseId ?? '-'} · ${debug.emotion} · ${debug.reason}`;
+  return (
+    <Text accessibilityLabel="진단 정보" style={{ color: colors.textFaint, fontSize: 10, marginTop: 2 }}>
+      {text}
+    </Text>
   );
 }
 
@@ -259,7 +282,7 @@ function VisualStage({ messages, typing, participants, isGroup, onTarget, canReg
         borderColor: th.accent + '55',
       }}
     >
-      <CharacterArt character={speaker} style={{ flex: 1 }} />
+      <CharacterArt character={speaker} emotion={lastChar?.characterId === speaker.id ? lastChar.emotion : undefined} style={{ flex: 1 }} />
       {isGroup ? (
         <View style={styles.strip}>
           {participants.map((p) => (
@@ -295,7 +318,12 @@ function VisualStage({ messages, typing, participants, isGroup, onTarget, canReg
         ) : showLine && lastChar ? (
           <>
             <Text style={styles.dialogueText}>{lastChar.text}</Text>
-            {lastChar.mock ? <Text style={styles.meta}>Mock 응답 · 원작 재현 아님</Text> : null}
+            {lastChar.mock ? (
+              <Text style={styles.meta}>Mock 응답 · 원작 재현 아님</Text>
+            ) : lastChar.patternId ? (
+              <Text style={styles.meta}>초안 패턴 · 검수 전</Text>
+            ) : null}
+            <DiagLine debug={lastChar.debug} />
           </>
         ) : (
           <Text style={styles.hint}>메시지를 보내면 이곳에 대사가 표시됩니다.</Text>
