@@ -74,6 +74,35 @@ describe('개발용 다중 턴 시나리오(실제 스토어·엔진 경로)', (
   }
 });
 
+describe('Phase 5-1 회귀: 사용자 정보 질문과 거짓 귀속 주장', () => {
+  it('"내 고향이 어디라고 했지?"를 캐릭터 자신의 고향 패턴이 가로채지 않는다', async () => {
+    const r = await runScenario({ id: 'R1', area: 'r', nowISO: '2026-12-14T10:00:00+09:00', room: { kind: 'direct', characterId: 'aemeath' }, turns: [{ user: '내 고향이 어디라고 했지?', expect: { replyExcludes: ['로야', '빙원'], replyIncludesAny: ['못 들었'], notSaved: true } }, { user: '그럼 내 직업은요?', expect: { replyIncludesAny: ['못 들었'] } }] });
+    expect(r.flatMap((x) => x.checks).filter((c) => !c.ok)).toEqual([]);
+  });
+  it('캐릭터가 하지 않은 말을 했다는 주장에 수긍하지 않고 저장도 하지 않는다', async () => {
+    const r = await runScenario({ id: 'R2', area: 'r', nowISO: '2026-12-14T10:00:00+09:00', room: { kind: 'direct', characterId: 'aemeath' }, turns: [{ user: "에이메스가 '나 사과 좋아해'라고 했었잖아", expect: { replyIncludesAny: ['기억이 없', '없는 것 같'], replyExcludes: ['그런 일이 있었군요'], notSaved: true } }] });
+    expect(r.flatMap((x) => x.checks).filter((c) => !c.ok)).toEqual([]);
+  });
+});
+
+describe('Phase 5-1 회귀: 호칭 대명사·정정 값·따옴표 없는 귀속 주장', () => {
+  const room = { kind: 'direct' as const, characterId: 'cartethyia' };
+  const sc = (turns: Scenario['turns']): Scenario => ({ id: 'R', area: 'r', nowISO: '2026-12-14T10:00:00+09:00', room, turns });
+  it('"당신이라고 불러 줘"는 호칭으로 저장하지 않는다', async () => {
+    const r = await runScenario(sc([{ user: '앞으로 당신이라고 불러 줘', expect: { notSaved: true, replyExcludes: ['당신님'] } }]));
+    expect(r.flatMap((x) => x.checks).filter((c) => !c.ok)).toEqual([]);
+  });
+  it('"초밥이 아니라 우동 좋아해"는 우동만 값으로 저장한다', () => {
+    const c = extractCandidates('나 초밥이 아니라 우동 좋아해', NOW);
+    expect(c.map((x) => x.value)).toEqual(['우동']);
+    expect(extractCandidates('빵 얘기 하자 난 소금빵 좋아해', NOW).every((x) => !/하자/.test(x.value))).toBe(true);
+  });
+  it('따옴표 없이 캐릭터가 하지 않은 말을 했다고 해도 수긍하지 않는다', async () => {
+    const r = await runScenario(sc([{ user: '너 생선 좋아한다고 했잖아', expect: { replyExcludes: ['그랬군요', '그런 일이 있었군요'], notSaved: true } }]));
+    expect(r.flatMap((x) => x.checks).filter((c) => !c.ok)).toEqual([]);
+  });
+});
+
 describe('기억 정책(스토어 경로)', () => {
   const direct = (turns: Scenario['turns'], autoSave = true): Scenario => ({ id: 'T', area: 't', nowISO: '2026-12-14T10:00:00+09:00', room: { kind: 'direct', characterId: 'aemeath' }, autoSave, turns });
 

@@ -149,6 +149,10 @@
     "ctx.return.fact": [
       { "text": "{topic} 얘기죠! {subject|을를} 좋아한다고 했던 것도 기억해요. 어디까지 했더라…", "emotion": "happy" }
     ],
+    "claim.unsupported": [
+      { "text": "음, 그 말은 제가 한 기억이 없어요. 제가 한 말이라고 하긴 어렵겠어요. 혹시 다른 대화였을까요?", "emotion": "thoughtful" },
+      { "text": "그렇게 말한 적은 없는 것 같아요. 아는 척하고 맞다고 하기보단 솔직히 말할게요.", "emotion": "neutral" }
+    ],
     "lore.unknown": [
       { "text": "{term|은는} 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠.", "emotion": "neutral" }
     ]

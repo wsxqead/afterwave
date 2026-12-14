@@ -89,6 +89,12 @@ characters/{character-id}/
 - Cycle 1 5명은 `active`, Cycle 2 5명은 `planned`로 데이터만 보존한다. Cycle 2 활성화는 `availability`/`releaseCycle` 변경으로 한다.
 - 모든 캐릭터가 `researchStatus: 'pending'`이며 성격·말투 등은 비어 있다.
 
+## 카르티시아 제작 기록 (Phase 5-1)
+- 연구·말투·작성 가이드: `research/characters/cartethyia/{research,speech-analysis,pattern-writing-guide}.md`. 정체성은 **결전 이후의 방랑 기사 카르티시아**(플뢰르 드 리스는 성녀 시절의 칭호·그 시절의 나로만 언급), 사용자는 방랑자가 아닌 처음 만난 사람("당신"·"의인" 호칭 금지).
+- 제작 방식: 11개 분류 목표 표(인사·일상 65 / 자신과 과거 65 / 세계관·사건 60 / 인물 관계 40 / 취미·음식 40 / 감정·상태 65 / 관계 형성 50 / 후속 45 / 시간 30 / 단체 25 / 농담·기타 15)를 14개 배치로 나눠 작성(`characters/cartethyia/dialogues/batches/`) → 린트·자기 매칭 → `scripts/merge-cartethyia.mjs`로 병합 → draft-100(초기 검증) → draft-500. 분류별 수량은 목표와 같다(원작 근거가 부족한 영역은 지어내지 않고 성향 기반 창작·"모른다" 응답으로 채웠으며 이는 `reviewNote` 태그로 표시).
+- 재현도 불확실 패턴 47개 목록: `characters/cartethyia/dialogues/draft-500.uncertain.md`. 검토용 전체 Markdown: `draft-500.review.md`(자동 생성).
+- 에이메스와 같은 응답 문장·템플릿 문장은 0개(테스트). 어조 차이: 기사·바람·빵·월계 샐러드·오페라 소재, 쑥스러움, 선언조 약간 vs 에이메스의 게임·음악·별, 걱정과 헌신.
+
 ## 기억 활용과 캐릭터 콘텐츠 (Phase 4)
 - 패턴(`draft-500.json`)과 별개로 캐릭터마다 `memory-templates.json`(기억·문맥 응답 문장)이 필요하다. 패턴 수에 포함하지 않으며, 슬롯(`{value} {subject} {list} {when} {title} {topic} {term} …`)이 비면 선택되지 않는다. 에이메스 파일을 기준으로 새 캐릭터의 말투로 새로 쓴다(원작 대사 복제 금지).
 - 캐릭터가 기억을 "활용"하는 방식: 사용자가 알려 준 사실을 조회·정정·삭제로 다루고, 일정을 인사에 이어 말하고, 로어북에서 아는 원작 용어를 답한다. **캐릭터 자신의 취향·경험은 연구 문서에 근거가 없으면 지어내지 않는다**(사용자 취향을 되물으면 "아직 잘 모르겠어요").

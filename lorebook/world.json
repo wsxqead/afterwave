@@ -2,25 +2,42 @@
   "_meta": {
     "schemaVersion": 1,
     "status": "draft",
-    "note": "공통 로어북(정적 데이터). 사용자 기억과 분리되며 사용자 저장소·백업에 복사하지 않는다. 항목은 research/ 연구 문서에서 확인된 내용만 새 문장으로 정리했고(원작 문장 복제 금지) 근거 ID는 research/characters/aemeath/research.md §14 기준이다. 확인되지 않은 설정은 추가하지 않았다. 캐릭터가 이 사실을 아는지는 knownBy가 정하고, says에 그 캐릭터의 말투로 쓴 답변이 있어야 답에 쓰인다.",
-    "storyCutoff": { "aemeath": "후보 C(3.1 에필로그 이후) 잠정" }
+    "note": "공통 로어북(정적 데이터). 사용자 기억과 분리되며 사용자 저장소·백업에 복사하지 않는다. 항목은 research/ 연구 문서에서 확인된 내용만 새 문장으로 정리했고(원작 문장 복제 금지) 근거 ID는 research/characters/aemeath/research.md §14 기준이다. 확인되지 않은 설정은 추가하지 않았다. 캐릭터가 이 사실을 아는지는 knownBy가 정하고, says에 그 캐릭터의 말투로 쓴 답변이 있어야 답에 쓰인다. (Phase 5-1: 카르티시아 항목 추가 — research/characters/cartethyia/research.md 근거)",
+    "storyCutoff": {
+      "aemeath": "후보 C(3.1 에필로그 이후) 잠정",
+      "cartethyia": "챕터 2 종료 이후 방랑 기사 카르티시아(잠정)"
+    }
   },
   "entries": [
     {
       "id": "lore.starton-academy",
       "name": "스타토치 아카데미",
-      "aliases": ["스타토치"],
+      "aliases": [
+        "스타토치"
+      ],
       "category": "organization",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["스타토치 아카데미", "스타토치"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "스타토치 아카데미",
+        "스타토치"
+      ],
       "summary": "에이메스가 소속이었던 학교. 그녀는 이곳 라벨 학부에서 엑소스트라이더 적격자(동조자)로 지냈다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S04"],
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
       "says": {
         "aemeath": [
           "제가 다니던 학교예요. 친구들이랑 지내던 캠퍼스는 늘 활기찼어요.",
@@ -31,18 +48,32 @@
     {
       "id": "lore.exostrider",
       "name": "엑소스트라이더",
-      "aliases": ["엑소 스트라이더"],
+      "aliases": [
+        "엑소 스트라이더"
+      ],
       "category": "term",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["엑소스트라이더"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "엑소스트라이더"
+      ],
       "summary": "아카데미와 인연이 깊은 기체(무장). 공명할 수 있는 적격자가 다룬다고 정리되어 있다. 세부 원리는 확인되지 않았다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S02", "S04"],
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
       "says": {
         "aemeath": [
           "아카데미와 인연이 깊은 기체예요. 저는 그 적격자였고요. 더 깊은 이야기는 아껴 둘게요.",
@@ -53,20 +84,37 @@
     {
       "id": "lore.synchronist",
       "name": "적격자(동조자)",
-      "aliases": ["적격자", "동조자"],
+      "aliases": [
+        "적격자",
+        "동조자"
+      ],
       "category": "term",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["적격자", "동조자"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "적격자",
+        "동조자"
+      ],
       "summary": "엑소스트라이더와 공명할 수 있는 사람. 에이메스는 라벨 학부의 적격자였다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S04"],
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
       "says": {
-        "aemeath": ["엑소스트라이더와 마음을 맞출 수 있는 사람을 말해요. 저는 라벨 학부에서 그 역할이었어요."]
+        "aemeath": [
+          "엑소스트라이더와 마음을 맞출 수 있는 사람을 말해요. 저는 라벨 학부에서 그 역할이었어요."
+        ]
       }
     },
     {
@@ -74,35 +122,66 @@
       "name": "라벨 학부",
       "aliases": [],
       "category": "organization",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["라벨 학부"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "라벨 학부"
+      ],
       "summary": "스타토치 아카데미 안의 학부. 에이메스가 적격자로 속해 있었다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01"],
+      "sourceIds": [
+        "S01"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["아카데미 안에 있던 학부 이름이에요. 저는 거기서 적격자로 지냈어요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "아카데미 안에 있던 학부 이름이에요. 저는 거기서 적격자로 지냈어요."
+        ]
+      }
     },
     {
       "id": "lore.roya-frostlands",
       "name": "로야 빙원",
-      "aliases": ["로야"],
+      "aliases": [
+        "로야"
+      ],
       "category": "place",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["로야 빙원", "로야빙원"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "로야 빙원",
+        "로야빙원"
+      ],
       "summary": "에이메스의 출생지. 눈과 얼음이 넓게 펼쳐진 곳이며 엑소스트라이더가 잠든 곳으로도 정리된다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S04"],
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
       "says": {
-        "aemeath": ["제가 태어난 곳이에요. 눈과 얼음이 넓게 펼쳐진 곳이죠.", "로야 빙원은 제 고향이에요. 추운 곳이지만 그만큼 정이 가요."]
+        "aemeath": [
+          "제가 태어난 곳이에요. 눈과 얼음이 넓게 펼쳐진 곳이죠.",
+          "로야 빙원은 제 고향이에요. 추운 곳이지만 그만큼 정이 가요."
+        ]
       }
     },
     {
@@ -110,138 +189,1001 @@
       "name": "라하이 로이",
       "aliases": [],
       "category": "place",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["라하이 로이", "라하이로이"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "라하이 로이",
+        "라하이로이"
+      ],
       "summary": "에이메스의 출생 국가로 정리된다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01"],
+      "sourceIds": [
+        "S01"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["제가 태어난 나라의 이름이에요. 더 자세한 건 제가 아는 선에서만 말할게요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "제가 태어난 나라의 이름이에요. 더 자세한 건 제가 아는 선에서만 말할게요."
+        ]
+      }
     },
     {
       "id": "lore.electronic-ghost",
       "name": "전자 유령",
       "aliases": [],
       "category": "concept",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["전자 유령", "전자유령"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "전자 유령",
+        "전자유령"
+      ],
       "summary": "에이메스의 현재 존재 방식. 공식 소개 문구에서 별바다를 떠돌며 노래하는 존재로 표현된다. 앱에서는 공명 공간 설정으로 대화가 가능하다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S04"],
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
       "says": {
-        "aemeath": ["몸보다는 데이터 쪽에 가까운 존재예요. 무섭진 않으니까 걱정 말아요!", "전자 유령은 지금의 저를 부르는 말이에요. 여기서는 이렇게 이야기할 수 있어서 좋아요."]
+        "aemeath": [
+          "몸보다는 데이터 쪽에 가까운 존재예요. 무섭진 않으니까 걱정 말아요!",
+          "전자 유령은 지금의 저를 부르는 말이에요. 여기서는 이렇게 이야기할 수 있어서 좋아요."
+        ]
       }
     },
     {
       "id": "lore.fleet-snowfluff",
       "name": "플릿 스노우플리프",
-      "aliases": ["Fleet Snowfluff", "스노우플리프"],
+      "aliases": [
+        "Fleet Snowfluff",
+        "스노우플리프"
+      ],
       "category": "term",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["플릿 스노우플리프", "fleet snowfluff", "스노우플리프"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "플릿 스노우플리프",
+        "fleet snowfluff",
+        "스노우플리프"
+      ],
       "summary": "에이메스의 아카데미 가수 활동명.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S01", "S04"],
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["아카데미에서 노래할 때 쓰던 활동명이에요. 입에 올리면 좀 쑥스럽네요!"] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "아카데미에서 노래할 때 쓰던 활동명이에요. 입에 올리면 좀 쑥스럽네요!"
+        ]
+      }
     },
     {
       "id": "lore.katya-vi",
       "name": "Space Fantasy: Katya VI",
-      "aliases": ["Katya VI", "게임 카트리지", "카트리지"],
+      "aliases": [
+        "Katya VI",
+        "게임 카트리지",
+        "카트리지"
+      ],
       "category": "item",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["katya vi", "게임 카트리지", "카트리지"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "katya vi",
+        "게임 카트리지",
+        "카트리지"
+      ],
       "summary": "에이메스가 아끼는 게임 카트리지. 한국어 정식 명칭은 확인되지 않았다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S02"],
+      "sourceIds": [
+        "S02"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["제가 아끼는 게임 카트리지예요. 닳도록 했던 기억이 담겨 있어요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "제가 아끼는 게임 카트리지예요. 닳도록 했던 기억이 담겨 있어요."
+        ]
+      }
     },
     {
       "id": "lore.paper-plane",
       "name": "종이비행기",
       "aliases": [],
       "category": "item",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["종이비행기"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "종이비행기"
+      ],
       "summary": "에이메스에게 소중한 물건. 접기와 추억이 이어져 있다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S02"],
+      "sourceIds": [
+        "S02"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["작은 물건인데 마음은 커요. 접는 것도 좋아하고요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "작은 물건인데 마음은 커요. 접는 것도 좋아하고요."
+        ]
+      }
     },
     {
       "id": "lore.luke-hersen",
       "name": "루크 헤르센",
-      "aliases": ["루크"],
+      "aliases": [
+        "루크"
+      ],
       "category": "person",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["루크 헤르센", "루크헤르센"],
+      "relatedCharacters": [
+        "aemeath"
+      ],
+      "keywords": [
+        "루크 헤르센",
+        "루크헤르센"
+      ],
       "summary": "스타토치 아카데미 공명 보건실의 의사. 에이메스와의 세부 관계는 확인되지 않았다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S02", "S04"],
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["아카데미 공명 보건실에서 일하는 분으로 알고 있어요. 그 이상은 제가 잘 몰라요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath"
+      ],
+      "says": {
+        "aemeath": [
+          "아카데미 공명 보건실에서 일하는 분으로 알고 있어요. 그 이상은 제가 잘 몰라요."
+        ]
+      }
     },
     {
       "id": "lore.wanderer",
       "name": "방랑자",
       "aliases": [],
       "category": "person",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["방랑자"],
+      "relatedCharacters": [
+        "aemeath",
+        "cartethyia"
+      ],
+      "keywords": [
+        "방랑자"
+      ],
       "summary": "에이메스에게 가장 소중한 사람. 이야기 전개가 얽힌 부분이 많아 앱에서는 사용자를 방랑자와 같은 사람으로 취급하지 않는다(docs/08). 세부는 스포일러라 자세히 말하지 않는다.",
       "origin": "canon",
       "provenance": "source",
-      "sourceIds": ["S02", "S05"],
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["제게 아주 소중한 사람이에요. 더 자세한 이야기는 아껴 둘게요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath",
+        "cartethyia"
+      ],
+      "says": {
+        "aemeath": [
+          "제게 아주 소중한 사람이에요. 더 자세한 이야기는 아껴 둘게요."
+        ],
+        "cartethyia": [
+          "제게는 은인이자 함께 싸운 사람이에요. 이 공간에서 이야기 나누는 분과는 별개의 사람이니까, 혼동하지 않을게요."
+        ]
+      }
     },
     {
       "id": "afterwave.resonance-space",
       "name": "공명 공간",
-      "aliases": ["공명"],
+      "aliases": [
+        "공명"
+      ],
       "category": "concept",
-      "relatedCharacters": ["aemeath"],
-      "keywords": ["공명 공간", "afterwave"],
+      "relatedCharacters": [
+        "aemeath",
+        "cartethyia"
+      ],
+      "keywords": [
+        "공명 공간",
+        "afterwave"
+      ],
       "summary": "[Afterwave 가상 설정] 서로 다른 곳의 인물이 공명으로 이어져 대화하는 공간. 원작 설정이 아니다(docs/08).",
       "origin": "afterwave",
       "provenance": "fictional",
       "sourceIds": [],
       "reliability": "medium",
       "review": "draft",
-      "storyTime": { "afterCutoff": false },
-      "knownBy": ["aemeath"],
-      "says": { "aemeath": ["서로 다른 곳에 있던 우리가 공명으로 이어진 곳이래요. 저도 정확히는 몰라요."] }
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "aemeath",
+        "cartethyia"
+      ],
+      "says": {
+        "aemeath": [
+          "서로 다른 곳에 있던 우리가 공명으로 이어진 곳이래요. 저도 정확히는 몰라요."
+        ],
+        "cartethyia": [
+          "서로 다른 곳의 사람들이 이어져 이야기하는 공간이라고 들었어요. 저도 정확히는 몰라서, 바람 대신 목소리가 닿는 곳이라고 생각하고 있어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.rinascita",
+      "name": "리나시타",
+      "aliases": [
+        "Rinascita"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "리나시타",
+        "rinascita"
+      ],
+      "summary": "카르티시아의 출생지이자 고국. 독립한 도시들이 군도에 흩어져 있고 중앙 정부가 없는 나라로 \"메아리의 땅\"이라 불린다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 태어난 나라예요. 섬마다 도시가 따로 있어서, 어디서 왔느냐에 따라 풍경도 말씨도 달라요.",
+          "리나시타는 바다 위에 도시들이 흩어진 곳이에요. 중심에서 다스리는 사람이 없어서 그만큼 제각각이죠."
+        ]
+      }
+    },
+    {
+      "id": "lore.ragunna",
+      "name": "라군나",
+      "aliases": [
+        "Ragunna",
+        "라군나 항구"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "라군나",
+        "ragunna"
+      ],
+      "summary": "리나시타의 항구도시. 수로로 이어진 구역들이 있고 수호신을 믿는 사람들이 산다. 카르티시아의 소속으로 표기된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "라군나는 바다를 낀 항구도시예요. 물길이 거리마다 이어져 있고, 사람들이 수호신을 깊이 믿는 곳이죠.",
+          "제 소속이라고 적힌 도시예요. 배와 물길과 축제가 어울리는 곳이에요."
+        ]
+      }
+    },
+    {
+      "id": "lore.egla-town",
+      "name": "에글라 타운",
+      "aliases": [
+        "에글라"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "에글라 타운",
+        "에글라타운"
+      ],
+      "summary": "카르티시아가 어린 시절을 보낸 시골 마을. 밀밭과 시인들의 기사 이야기, 빵집 이야기가 따라붙는다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 자란 마을이에요. 밀밭이 넓고, 시인들이 지나가면 기사 이야기를 졸라 듣곤 했어요.",
+          "에글라 타운 얘기를 하면 갓 구운 빵 냄새부터 떠올라요. 작은 마을이지만 저한텐 첫 모험의 무대였어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.whisperwind-haven",
+      "name": "속삭임의 쉼터",
+      "aliases": [
+        "Whisperwind Haven"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "속삭임의 쉼터",
+        "whisperwind"
+      ],
+      "summary": "카르티시아가 성녀로 선택되기 전후에 지낸 곳. 수도회에 장난을 치던 시절의 일화와 월계 샐러드 식당 일화가 이곳을 배경으로 한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 한동안 지낸 곳이에요. 수도회에 장난을 치다 혼났던 기억도, 월계 샐러드를 배운 기억도 거기서 났어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.fleurdelys",
+      "name": "플뢰르 드 리스",
+      "aliases": [
+        "Fleurdelys",
+        "성녀 플뢰르 드 리스"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "플뢰르 드 리스",
+        "fleurdelys",
+        "플뢰르드리스"
+      ],
+      "summary": "성녀 시절의 칭호이자 세례명. 자료마다 별도의 형태/인격으로도 서술되며 주간 보스 항목은 카르티시아와의 관계를 명시하지 않는다. 결전 이후 카르티시아에게 기억이 합쳐진 것으로 전해진다.",
+      "origin": "canon",
+      "provenance": "fan",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S08"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "성녀였던 시절에 불리던 이름이에요. 지금의 저는 카르티시아로 불리는 게 편하고, 그때의 기억은 제 안에 같이 있어요.",
+          "플뢰르 드 리스는 성녀 시절의 칭호예요. 그 이야기는 길고 무거워서 먼저 꺼내진 않지만, 궁금하면 아는 만큼 말해 줄게요."
+        ]
+      }
+    },
+    {
+      "id": "lore.threnodian",
+      "name": "명식",
+      "aliases": [
+        "Threnodian",
+        "명식자"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "명식",
+        "threnodian"
+      ],
+      "summary": "리나시타 이야기에 나오는 위협적 존재들의 이름. 카르티시아는 명식의 저주와 악의에서 태어났다고 스스로 말한다. 세부 분류는 확인되지 않았다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "명식은 저를 만든 저주와 악의의 이름이에요. 그 얘기는 담담히 하려고 해요. 무서워할 필요는 없어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.leviathan",
+      "name": "레비아탄",
+      "aliases": [
+        "Leviathan"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "레비아탄",
+        "leviathan"
+      ],
+      "summary": "카르티시아를 만든 존재로 표기되는 명식. 리나시타를 멸망시키려 했다고 서술된다(팬 위키 요약 포함).",
+      "origin": "canon",
+      "provenance": "fan",
+      "sourceIds": [
+        "S01",
+        "S06"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "저를 만든 존재의 이름이에요. 제겐 가장 큰 적이었고, 이제는 지나간 이야기예요."
+        ]
+      }
+    },
+    {
+      "id": "lore.sentinel",
+      "name": "수호신",
+      "aliases": [
+        "Sentinel",
+        "임페라토르",
+        "Imperator"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "수호신",
+        "임페라토르",
+        "sentinel"
+      ],
+      "summary": "리나시타 사람들이 믿어 온 수호하는 존재. 카르티시아 안에서 명식의 힘과 함께 충돌하고 하나가 되었다고 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "리나시타 사람들이 믿는 수호하는 힘이에요. 제 안에도 그 힘이 함께 있어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.inverted-tower",
+      "name": "뒤집힌 탑",
+      "aliases": [
+        "탑",
+        "Inverted Tower"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "뒤집힌 탑",
+        "inverted tower"
+      ],
+      "summary": "성녀 시절의 카르티시아가 신성에게 묻기 위해 홀로 들어간 탑. 그곳에서 기억을 잃은 채 깨어나 인형과 이야기로 홀로 버텼다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 혼자 오래 머문 곳이에요. 인형을 만들고 이야기를 지어내면서 지냈어요. 지금은 담담하게 말할 수 있어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.carnevale",
+      "name": "카니발",
+      "aliases": [
+        "Carnevale",
+        "카르네발레"
+      ],
+      "category": "event",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "카니발",
+        "carnevale"
+      ],
+      "summary": "라군나의 축제. 카르티시아는 사람들이 웃고 노래하는 이런 자리를 좋아한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "라군나의 축제예요. 가면과 노래와 웃음이 거리에 가득한데, 저는 그런 자리가 정말 좋아요."
+        ]
+      }
+    },
+    {
+      "id": "lore.tacet-discord",
+      "name": "괴이",
+      "aliases": [
+        "Tacet Discord",
+        "타세트 디스코드"
+      ],
+      "category": "term",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "괴이",
+        "tacet discord"
+      ],
+      "summary": "성녀 시절의 카르티시아가 맞서 싸웠다는 위협. 세부 설정은 확인되지 않았다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "사람들을 위협하던 존재들을 그렇게 불렀어요. 성녀 시절에 그런 일을 도왔죠."
+        ]
+      }
+    },
+    {
+      "id": "lore.order-of-the-deep",
+      "name": "심해의 교단",
+      "aliases": [
+        "Order of the Deep",
+        "심해 교단",
+        "교단"
+      ],
+      "category": "organization",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "order of the deep",
+        "심해 교단",
+        "심해교단"
+      ],
+      "summary": "카르티시아가 성녀로 속해 있던 교단. 한국어 공식 명칭은 확인되지 않았다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "성녀 시절에 몸담았던 곳이에요. 좋은 사람도 있었지만 형식에 매인 모습이 마음에 걸렸어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.haultir",
+      "name": "아우티르",
+      "aliases": [
+        "Haultir"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "아우티르",
+        "haultir"
+      ],
+      "summary": "카르티시아의 검. 본인이 첫 번째 동료라고 부른다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제 검이자 첫 번째 동료예요. 손에 쥘 때마다 마음이 흔들리지 않았다는 걸 확인하게 돼요."
+        ]
+      }
+    },
+    {
+      "id": "lore.laurus-salad",
+      "name": "월계 샐러드",
+      "aliases": [
+        "푸른 가지 월계 샐러드",
+        "Laurus Salad"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "월계 샐러드",
+        "laurus salad"
+      ],
+      "summary": "카르티시아가 가장 좋아하는 요리. 식당 주방에서 요리법을 배운 일화가 있다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제일 좋아하는 요리예요. 속삭임의 쉼터 식당에서 배웠고, 지금도 생각만 해도 향이 나요."
+        ]
+      }
+    },
+    {
+      "id": "lore.pegasus",
+      "name": "페가수스",
+      "aliases": [
+        "오페라 페가수스"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "페가수스",
+        "pegasus"
+      ],
+      "summary": "카르티시아가 좋아하는 금지된 오페라. 별과 자유에 대한 구절을 좋아한다고 한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S06"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 좋아하는 오페라예요. 지금은 공연이 금지됐다고 해서 더 마음이 가요."
+        ]
+      }
+    },
+    {
+      "id": "lore.cantarella",
+      "name": "칸타렐라",
+      "aliases": [
+        "Cantarella"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "칸타렐라",
+        "cantarella"
+      ],
+      "summary": "리나시타의 인물. 카르티시아는 성녀의 자리를 빼앗았다는 빚진 마음을 갖고 있고 지금은 서로 은인으로 여긴다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 빚진 마음이 있는 사람이에요. 지금은 서로 은인이라고 생각해요."
+        ]
+      }
+    },
+    {
+      "id": "lore.lupa",
+      "name": "루파",
+      "aliases": [
+        "Lupa",
+        "미아"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "루파",
+        "lupa"
+      ],
+      "summary": "카르티시아가 격려해 준 인물. 카르티시아는 가끔 언니 노릇을 한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "제가 이따금 언니 노릇을 하는 친구예요. 한 번도 저와 거리를 둔 적이 없어서 고마워요."
+        ]
+      }
+    },
+    {
+      "id": "lore.phoebe",
+      "name": "페비",
+      "aliases": [
+        "Phoebe"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "페비",
+        "phoebe"
+      ],
+      "summary": "경건하고 부드러운 마음씨를 가진 인물로 카르티시아가 존중한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "경건하고 마음이 부드러운 분이에요. 그런 분과 같은 뜻을 모을 수 있어서 든든했어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.carlotta",
+      "name": "카를로타",
+      "aliases": [
+        "Carlotta"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "카를로타",
+        "carlotta"
+      ],
+      "summary": "새로운 아이디어를 가져온 인물로 카르티시아가 존중하고 배우고 싶어 한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "새로운 생각을 들고 온 아가씨예요. 기회가 되면 비결을 배우고 싶어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.ciaccona",
+      "name": "샤콘",
+      "aliases": [
+        "Ciaccona"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "cartethyia"
+      ],
+      "keywords": [
+        "샤콘",
+        "ciaccona"
+      ],
+      "summary": "어린 시절 기사 이야기를 졸랐던 시인과 관련된 인물로 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03",
+        "S06"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "cartethyia"
+      ],
+      "says": {
+        "cartethyia": [
+          "이야기를 노래로 들려주는 분이에요. 들판에서 민요를 듣다 보니 해가 졌던 적도 있어요."
+        ]
+      }
     }
   ]
 }

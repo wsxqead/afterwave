@@ -1,0 +1,114 @@
+[
+ {
+  "area": "인사",
+  "distinct": false,
+  "cartethyia_fidelity": 3,
+  "aemeath_fidelity_note": "에이메스 응답은 자기 이름을 밝히는 에이메스다운 인사",
+  "note": "둘 다 평범한 인사라 어조 차이가 작음"
+ },
+ {
+  "area": "인사(처음)",
+  "distinct": true,
+  "cartethyia_fidelity": 5,
+  "aemeath_fidelity_note": "에이메스는 처음 인사에도 이름만 밝히고 설정 소개가 없음",
+  "note": "카르티시아가 방랑 기사임을 소개해 구분됨"
+ },
+ {
+  "area": "피곤함",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 안쓰러워하는 걱정 어조",
+  "note": "카르티시아는 이야기를 들어주겠다는 기사 톤이나 이야기는 제가 맡을 테니는 약간 어색"
+ },
+ {
+  "area": "기쁜 소식",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 처음부터 들려 달라는 호기심 위주",
+  "note": "카르티시아는 승전보 비유로 구분되나 에이메스 응답도 그 자체로 자연스러움"
+ },
+ {
+  "area": "슬픈 소식",
+  "distinct": false,
+  "cartethyia_fidelity": 3,
+  "aemeath_fidelity_note": "에이메스는 동물 이야기를 자기 처지(만질 수 없음)와 연결해 개성이 분명",
+  "note": "카르티시아는 에이메스 응답 구조와 비슷한 일반 공감이며 개성이 약함"
+ },
+ {
+  "area": "음식",
+  "distinct": true,
+  "cartethyia_fidelity": 5,
+  "aemeath_fidelity_note": "에이메스는 유행 음식이라는 다른 취향",
+  "note": "월계 샐러드와 바람 비유로 확연히 다름"
+ },
+ {
+  "area": "음식 취향(싫어함)",
+  "distinct": true,
+  "cartethyia_fidelity": 5,
+  "aemeath_fidelity_note": "에이메스는 가리는 음식이 없다고 답함",
+  "note": "생선을 못 먹는다는 확인된 설정으로 구분됨"
+ },
+ {
+  "area": "음악",
+  "distinct": true,
+  "cartethyia_fidelity": 3,
+  "aemeath_fidelity_note": "에이메스는 분위기 전환을 좋아하는 취향",
+  "note": "현악 민요는 성향 기반 창작이나 걷는 기사 이미지는 어울림"
+ },
+ {
+  "area": "자신의 과거",
+  "distinct": true,
+  "cartethyia_fidelity": 2,
+  "aemeath_fidelity_note": "에이메스는 고향 눈 이야기를 하며 말을 아낌",
+  "note": "카르티시아의 마을을 뛰어다니는 아이라는 답은 풍차와 나무 검 순찰 설정이 빠져 연구 문서에는 일부만 부합"
+ },
+ {
+  "area": "가치관",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 소중한 사람의 안전을 우선함",
+  "note": "지금 해야 할 일이라는 카르티시아 가치관이 드러남"
+ },
+ {
+  "area": "사용자와의 관계",
+  "distinct": false,
+  "cartethyia_fidelity": 3,
+  "aemeath_fidelity_note": "에이메스는 아직 알아 가는 중이니 천천히라고 신중함",
+  "note": "친구 수락은 방랑 기사의 열린 태도이나 처음 만난 사이를 해치지 않는 선에서 허용 범위"
+ },
+ {
+  "area": "농담",
+  "distinct": true,
+  "cartethyia_fidelity": 3,
+  "aemeath_fidelity_note": "에이메스는 폴백이라 비교 불가에 가까움",
+  "note": "농담이 기사 문지기 콩트이긴 하나 연구 설정과 무관한 창작이며 약하게 구분됨"
+ },
+ {
+  "area": "원작 질문",
+  "distinct": true,
+  "cartethyia_fidelity": 5,
+  "aemeath_fidelity_note": "에이메스는 로야 빙원이라는 다른 고향",
+  "note": "리나시타와 바람으로 확연히 구분됨"
+ },
+ {
+  "area": "칭찬",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 폴백이라 비교 불가",
+  "note": "허리가 펴졌다는 기사 비유와 쑥스러움이 어울림"
+ },
+ {
+  "area": "꿈",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 지키는 사람이 되고 싶다며 쑥스러워함",
+  "note": "길 위의 기사와 필요한 사람 곁이라는 구분되는 꿈이나 에이메스 응답과 주제가 비슷한 면도 있음"
+ },
+ {
+  "area": "자기소개",
+  "distinct": true,
+  "cartethyia_fidelity": 4,
+  "aemeath_fidelity_note": "에이메스는 전자 유령이라는 설정을 길게 소개함",
+  "note": "바람 따라 걷는 기사라는 소개로 구분되며 이름을 밝힌 점이 좋음"
+ }
+]

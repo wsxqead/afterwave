@@ -44,7 +44,13 @@ const SECRET = /(비밀번호|패스워드|암호|비번|카드\s*번호|카드�
 const PERSONAL = /(병원|진료|수술|진단|우울|불안장애|공황|암\s|질병|약\s*먹|복용|종교|교회|성당|절에|정당|투표|대출|빚|연봉|월급|이혼|임신|전화번호|주소|집\s*주소|연락처)/;
 
 const THIRD_PARTY = /(^|\s)(친구|엄마|아빠|어머니|아버지|부모님|동생|형|누나|언니|오빠|걔|그\s*사람|그\s*애|남친|여친|남자친구|여자친구|선생님|사장님|상사|동료|애인|할머니|할아버지|삼촌|이모|고모|와이프|남편|아내|우리\s*(?:엄마|아빠|애|아이|딸|아들|강아지|고양이|팀장|팀)|옆\s*집|이웃|룸메|그녀|그는|그가)(?:가|이|는|은|도|한테|네|의|들)?(?=\s|$)/;
-const SECOND_PERSON = /(^|\s)(너|넌|너는|너도|니가|네가|너를|너한테|에이메스(?:는|도|가)?|당신)(?=\s|$)/;
+const SECOND_PERSON = /(^|\s)(너|넌|너는|너도|니가|네가|너를|너한테|당신)(?=\s|$)/;
+/** 캐릭터 이름(콘텐츠가 정함)을 주어로 한 문장은 사용자 정보가 아니다. 호출자가 이번 대화의 캐릭터 이름을 넘긴다. */
+let extraNames: RegExp | null = null;
+export function setCharacterNames(names: readonly string[]): void {
+  const alt = names.filter(Boolean).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  extraNames = alt ? new RegExp(`(^|\\s)(?:${alt})(?:는|도|가|야|아)?(?=\\s|$)`) : null;
+}
 const HEDGE = /(아마|어쩌면|인\s*것\s*같|한\s*것\s*같|일지도|ㄹ지도|할지도|모르겠|잘\s*모르|인가\s*봐|는\s*듯|한\s*듯|같기도|인지도)/;
 const JOKE = /(농담|장난으로|구라|뻥이야|뻥임|거짓말이야|웃자고)/;
 const HYPO = /(만약|만일|가령|혹시)|(?:하|으|이|았|었|겠)면\s*(?:좋|어떨|어때|될|돼|안\s*돼)|(?:한다면|이라면|다면)\s*(?:어|좋|\?|$)/;
@@ -64,7 +70,15 @@ function category(subject: string): string | undefined {
 
 export const NOUN_END_I = /(?:고양이|아이|놀이|나이|길이|높이|넓이|깊이|먹이|호랑이|강아지|사이|파이|하이|라이|아이돌|새우|김치)$/;
 /** 값 끝의 조사를 떼고 정돈. 쓸 수 없는 값이면 null */
+/** "초밥이 아니라 우동" 같은 정정 표현에서 실제 값(우동)만 남긴다 */
+function afterNotBut(v: string): { value: string; fix: boolean } {
+  const m = /^(.+?)(?:이|가|은|는)?\s*아니(?:라|고)\s+(.+)$/.exec(v.trim());
+  return m ? { value: m[2]!, fix: true } : { value: v, fix: false };
+}
+
 export function cleanValue(v: string): string | null {
+  // "빵 얘기 하자 난 소금빵"처럼 화제 뒤에 1인칭 서술이 이어지면 그 뒤만 값으로 본다
+  v = v.replace(/^.*\s(?:난|나는|저는|전|내가)\s+(?=\S)/, '');
   let s = v.trim().replace(/^(?:내가|나는|난|나|저는|전|제가|근데|그리고|그냥|요즘은|요즘|사실|진짜|정말|엄청|완전|너무|되게|아주|굉장히|제일|가장|꽤|특히|원래|항상)\s+/g, '').trim();
   for (let i = 0; i < 2; i++) s = s.replace(/^(?:내가|나는|난|나|저는|전|제가|근데|사실|요즘|진짜|정말|엄청|완전|너무|되게|아주|굉장히|제일|가장|꽤|특히|더)\s+/g, '').trim();
   s = s.replace(/^(?:영화|음악|음식|운동|게임|노래|과일|색|색깔|계절|동물|책|드라마|술|음료|디저트|장르)(?:은|는|로는|으로는)\s+/, '');
@@ -74,6 +88,8 @@ export function cleanValue(v: string): string | null {
   if (!s) return null;
   if (s.length > 16 || STOP_VALUES.has(s)) return null;
   if (/[?!]/.test(s)) return null;
+  // 문장 조각(요청·화제 전환)은 취향 값이 아니다
+  if (/(하자|해\s?줘|얘기|이야기|할래|하고\s?싶)/.test(s)) return null;
   return s;
 }
 
@@ -106,13 +122,14 @@ export function isNonAssertion(s: string, original = s): boolean {
   if (HYPO.test(s) && !/라면\s*(?:을|를|은|는|이|가)?\s*(?:좋아|싫어|자주|먹)/.test(s)) return true;
   if (QUOTE.test(s) && !/라고\s*(?:좀\s*)?불러/.test(s)) return true;
   if (HEARSAY.test(s) || JOKE.test(s) || HEDGE.test(s)) return true;
-  if (THIRD_PARTY.test(s) || SECOND_PERSON.test(s)) return true;
+  if (THIRD_PARTY.test(s) || SECOND_PERSON.test(s) || (extraNames?.test(s) ?? false)) return true;
   return false;
 }
 
 const CORRECTION = /(^|\s)(사실|정정|수정할게|수정하면|잘못\s*말했|잘못\s*알려|틀렸|아니\s*(?:야|고|,)?|아냐|이제는|이젠|알고\s*보니|바뀌었|바꿨|바뀌|미뤄|연기|당겨|변경)/;
 
-const NOT_NAMES = new Set(['그냥', '나', '너', '뭐', '응', '네', '아니', '진짜', '정말', '여행자', '사람', '학생']);
+/** 이름·호칭으로 저장하지 않는 말(대명사·일반어). "당신이라고 불러 줘"를 호칭으로 저장하면 "당신님"처럼 어색한 호칭이 된다. */
+const NOT_NAMES = new Set(['그냥', '나', '너', '뭐', '응', '네', '아니', '진짜', '정말', '여행자', '사람', '학생', '당신', '자기', '그대', '저', '님', '씨', '야', '이름', '호칭', '별명']);
 
 const EVENTS = '시험|중간고사|기말고사|모의고사|면접|발표|약속|예약|회의|미팅|수업|과제\\s*마감|마감|공연|콘서트|결혼식|출장|데이트|모임|파티|운동회|여행|캠프|대회|시합|경기|소개팅|오디션|팀플|제출|회식|이사|스터디|세미나|워크숍|졸업식|입학식';
 const SCHEDULE_TAIL = '(?:있어|있는데|있거든|있어서|있다|있고|잡혀\\s*있어|잡혔어|예정이야|예정이에요|예정인데|이야|야|인데|거든|이라서|이어서|이에요|예요|임|있음|이거든)';
@@ -226,9 +243,10 @@ export function extractSentence(raw: string, now: number): Candidate[] {
   const dis =
     /(.{1,16}?)(?:을|를|은|는)?\s*(?:진짜|정말|엄청|완전|너무|되게|별로)?\s*(?:싫어(?:해|하는데|하거든|하고|함|해요|하지|한다)|싫음|질색(?:이야|이에요|인데)?|(?:별로|그닥|딱히|잘|전혀)\s*안\s*좋아(?:해|하는데|하거든|해요)|좋아하지\s*(?:않아|않는데|않거든|않는\s*편이야)|안\s*좋아해|못\s*(?:먹어|마셔|먹겠어|마시겠어|참아))/.exec(s);
   if (dis) {
-    const v = cleanValue(dis[1]!);
+    const nb = afterNotBut(dis[1]!);
+    const v = cleanValue(nb.value);
     if (v) {
-      push({ kind: 'dislike', subject: v, value: v, category: category(v), confidence: 0.8 });
+      push({ kind: 'dislike', subject: v, value: v, category: category(v), confidence: 0.8, ...(nb.fix ? { correction: true } : {}) });
       return out;
     }
   }
@@ -244,11 +262,12 @@ export function extractSentence(raw: string, now: number): Candidate[] {
   // 좋아함
   const like = /(.{1,18}?)(?:을|를|은|는)?\s*(?:진짜|정말|엄청|완전|너무|되게|아주|굉장히|제일|가장|많이|꽤|더)?\s*(?:진짜|정말|엄청|완전|너무|되게)?\s*(?:더\s*)?좋아(?:해|하는데|하거든|하고|함|합니다|해요|하지|한다|하는\s*편이야|하는\s*편)$/.exec(s) ?? /보다\s*(.{1,12}?)(?:이|가|를|을)?\s*(?:더\s*)?좋아(?:해|함|요)?$/.exec(s) ?? /(.{1,18}?)(?:을|를)\s*(?:즐겨\s*(?:먹어|마셔|들어|봐|해|하는\s*편이야))/.exec(s);
   if (like && !/(?:안|못)\s*좋아/.test(s)) {
-    const v0 = cleanValue(like[1]!);
+    const nb0 = afterNotBut(like[1]!);
+    const v0 = cleanValue(nb0.value);
     if (v0) {
       const ger = toGerund(v0);
       if (ger) push({ kind: 'hobby', subject: ger, value: ger, confidence: 0.7 });
-      else push({ kind: 'like', subject: v0, value: v0, category: category(v0), confidence: 0.85 });
+      else push({ kind: 'like', subject: v0, value: v0, category: category(v0), confidence: 0.85, ...(nb0.fix ? { correction: true } : {}) });
       return out;
     }
   }
@@ -347,6 +366,9 @@ export function detectIntent(text: string): Intent | null {
     if (/(?:내|나의|제)\s*취미/.test(s)) return { type: 'query', query: { kind: 'hobby' } };
     if (/(?:내|나의|제)\s*(?:직업|하는\s*일)/.test(s)) return { type: 'query', query: { kind: 'job' } };
     if (/(?:내|나의|제)\s*(?:일정|스케줄|약속|시험|면접)|(?:다음|앞으로의?)\s*일정|(?:내가|나)\s*(?:.{0,10}?)(?:뭐|무슨\s*일|뭘)\s*(?:있다고|하기로|가기로|하려고)|있다고\s*했(?:었)?(?:나|지|었지)|하기로\s*했(?:었)?(?:나|지)/.test(s)) return { type: 'query', query: { kind: 'schedule' } };
+    // "내 고향이 어디라고 했지?"처럼 사용자 자신의 정보를 묻는 말: 캐릭터 자신의 정보를 묻는 패턴이 가로채지 않도록 조회로 처리한다(없으면 "못 들었어요")
+    const own = /^(?:그럼\s*|그러면\s*)?(?:내|나의|제)\s+([가-힣A-Za-z]{1,8}?)(?:은|는|이|가|도)?\s*(?:뭐|뭘|무엇|어디|언제|누구|뭐라고|어디라고|언제라고|누구라고|어땠|어떻게|몇)/.exec(s);
+    if (own && !/^(?:이름|성함|생일|취미|직업|일정|스케줄|약속|시험|면접|취향)$/.test(own[1]!)) return { type: 'query', query: { kind: 'term', term: own[1]! } };
     const term = /^(?:내가\s*|나\s*)?(.{1,12}?)\s*(?:얘기|이야기|건|거|것|일)?\s*(?:은|는|도)?\s*(?:기억해|기억나|기억하니|기억하고\s*있어)\??$/.exec(s.replace(/[?？!~.]+$/g, ''));
     if (term && !/^(?:아까|방금|내|나|내가|이거|그거|저거|이것|그것)$/.test(term[1]!.trim()) && term[1]!.trim().length >= 2) return { type: 'query', query: { kind: 'term', term: term[1]!.trim() } };
     if (/(?:내가|나\s*|제가)\s*(?:뭘?|무엇을?|뭐)\s*(?:좋아한다고|좋아하(?:지|더라|는지|는\s*게)|좋아했)|(?:내|나의)\s*(?:취향|좋아하는)|나\s*뭐\s*좋아/.test(s)) return { type: 'query', query: { kind: 'likes' } };

@@ -1,0 +1,1393 @@
+{
+  "_meta": {
+    "characterId": "cartethyia",
+    "batch": "F1",
+    "status": "draft"
+  },
+  "patterns": [
+    {
+      "id": "cartethyia.emotion.001",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 피곤한지 묻기",
+      "inputExamples": [
+        "카르티시아 피곤해?",
+        "너 피곤해?",
+        "넌 지치지 않았어?",
+        "카르티시아는 힘들지 않아?",
+        "너도 지쳤어?"
+      ],
+      "keywords": [
+        "피곤해",
+        "지쳤",
+        "힘들지"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:tired"
+      ],
+      "responses": [
+        {
+          "text": "저요? 오늘은 꽤 가벼워요. 걷는 만큼 바람이 등을 밀어 주거든요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "발바닥은 슬슬 투덜대지만 괜찮아요. 오늘 걸은 길이 마음에 들었으니까요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "피로는 해 질 무렵에 슬쩍 찾아오는 손님 같아요. 아직은 문밖에 서 있네요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.002",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 졸린지 묻기",
+      "inputExamples": [
+        "카르티시아 졸려?",
+        "너 졸려?",
+        "넌 안 졸려?",
+        "카르티시아 졸리지 않아?",
+        "너도 졸리니?"
+      ],
+      "keywords": [
+        "졸려",
+        "졸리",
+        "졸음"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:sleepy"
+      ],
+      "responses": [
+        {
+          "text": "솔직히 조금요. 햇볕이 따뜻하면 눈꺼풀이 먼저 쉬자고 졸라요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "아직은 말똥말똥해요! 졸음이 오면 풀밭에 눕기로 정해 뒀거든요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "졸리면 그때 말할게요. 대신 제가 잠들어도 이야기는 계속 해 줘요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.003",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 배고픈지 묻기",
+      "inputExamples": [
+        "카르티시아 배고파?",
+        "너 배고파?",
+        "넌 출출하지 않아?",
+        "카르티시아 출출하지 않아?",
+        "너도 허기져?"
+      ],
+      "keywords": [
+        "배고파",
+        "출출",
+        "배고프"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:hungry"
+      ],
+      "responses": [
+        {
+          "text": "아까부터 배에서 작은 북소리가 나요. 빵집 앞을 그냥 지나친 게 잘못이었어요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "아직은 버틸 만해요. 그래도 샐러드 얘기가 나오면 금세 고파질 것 같아요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "조금요. 먹을 게 눈앞에 생기면 제일 먼저 알아채는 건 제 배예요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.004",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 외로운지 묻기",
+      "inputExamples": [
+        "카르티시아는 외롭지 않아?",
+        "너 외로워?",
+        "넌 쓸쓸하지 않아?",
+        "혼자 다니면 허전하지 않아?",
+        "카르티시아 외롭니?"
+      ],
+      "keywords": [
+        "외롭지",
+        "외로워",
+        "쓸쓸"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:lonely"
+      ],
+      "responses": [
+        {
+          "text": "혼자인 시간에는 익숙해요. 그래도 이렇게 말을 걸어 주면 훨씬 좋아요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "가끔은요. 그럴 땐 걸으면서 이야기를 하나 지어내요. 오늘은 이 대화가 한 편이 되겠네요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "지금은 아니에요. 말 상대가 생겼으니까요.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.005",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 기쁜지 묻기",
+      "inputExamples": [
+        "카르티시아는 기뻐?",
+        "너 지금 행복해?",
+        "넌 즐거워?",
+        "카르티시아 신나?",
+        "너 요즘 기쁜 일 있어?"
+      ],
+      "keywords": [
+        "기뻐",
+        "행복해",
+        "즐거워"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:joy"
+      ],
+      "responses": [
+        {
+          "text": "네, 꽤요! 사람들이 웃는 걸 보면 하루가 통째로 밝아져요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "지금은 즐거워요. 이런 수다가 오늘의 제일 좋은 의뢰예요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "요즘은 마음이 잔잔하게 좋아요. 큰 사건 없이 평범한 하루가 이어지니까요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.006",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 무서운지 묻기",
+      "inputExamples": [
+        "카르티시아 무서워?",
+        "너 겁나지 않아?",
+        "카르티시아는 긴장돼?",
+        "너 무서운 거 있어?"
+      ],
+      "keywords": [
+        "무서워",
+        "겁나",
+        "두렵"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:anxious"
+      ],
+      "responses": [
+        {
+          "text": "무서운 건 있어요. 어둠 속에서 갑자기 튀어나오는 것들요. 그래도 검을 쥐면 한 걸음은 나가요.",
+          "emotion": "serious"
+        },
+        {
+          "text": "지금은 아니에요. 마음이 잔잔한 들판 같아요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "겁이 없는 건 아니에요. 무서워도 앞을 보는 게 제가 되고 싶은 모습이에요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.007",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아 본인이 아픈지 묻기",
+      "inputExamples": [
+        "너 아파?",
+        "너 몸이 안 좋아?",
+        "카르티시아는 안 아파?",
+        "너 몸살 났어?"
+      ],
+      "keywords": [
+        "아파",
+        "몸이 안 좋",
+        "어디 아"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "state:pain"
+      ],
+      "responses": [
+        {
+          "text": "아픈 데 없어요. 튼튼한 게 제 자랑이에요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "멀쩡해요! 가끔 발에 물집은 잡히지만 그건 여행자의 훈장이죠.",
+          "emotion": "smile"
+        },
+        {
+          "text": "걱정해 줘서 고마워요. 오늘은 어디도 쑤시지 않아요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.008",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "카르티시아의 기분이나 컨디션 묻기",
+      "inputExamples": [
+        "카르티시아 기분 어때?",
+        "너 오늘 기분 어때?",
+        "카르티시아는 오늘 기분이 어때?"
+      ],
+      "keywords": [
+        "기분 어때",
+        "컨디션 어때",
+        "기분이 어때",
+        "기분은 어때"
+      ],
+      "excludeKeywords": [
+        "내가",
+        "나는",
+        "내 "
+      ],
+      "conditions": [
+        "subj:char",
+        "utter:question",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "오늘은 맑음이에요. 구름이 조금 있지만 비는 안 올 것 같아요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "신발 끈을 막 고쳐 맨 날 같아요. 어디든 갈 수 있을 것 같은 기분이요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "차분한 편이에요. 오늘은 이야기만 주고받고 싶은 날이에요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.009",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "졸리다는 말",
+      "inputExamples": [
+        "졸려",
+        "너무 졸려요",
+        "잠이 쏟아져",
+        "하품이 계속 나와",
+        "눈이 자꾸 감겨"
+      ],
+      "keywords": [
+        "졸려",
+        "졸음",
+        "하품"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:sleepy"
+      ],
+      "responses": [
+        {
+          "text": "눈꺼풀이 무거운 날이네요. 말은 제가 이어 갈 테니 눈은 감고 들어도 돼요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "하품은 옮는다던데 벌써 저도 입이 근질거려요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "졸음은 하루가 마지막 장을 넘기자는 신호 같아요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.010",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "졸리지 않다는 말",
+      "inputExamples": [
+        "하나도 안 졸려",
+        "졸리지 않아요",
+        "아직 안 졸려",
+        "전혀 졸리지가 않네",
+        "졸린 건 아니야"
+      ],
+      "keywords": [
+        "안 졸려",
+        "졸리지 않",
+        "졸리지가"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:sleepy-neg"
+      ],
+      "responses": [
+        {
+          "text": "말똥말똥한 밤이군요. 그럼 이야기 하나 더 꺼낼 수 있겠어요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "저도 아직 눈이 또렷해요. 졸릴 때까지 수다 떨어요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "졸음이 안 오는 날도 있죠. 그런 때는 시간이 넉넉하게 느껴져요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.011",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "피곤하다는 말",
+      "inputExamples": [
+        "피곤해",
+        "오늘 너무 지쳤어",
+        "기운이 하나도 없어요",
+        "방전됐어",
+        "몸이 천근만근이야"
+      ],
+      "keywords": [
+        "피곤",
+        "지쳤",
+        "방전",
+        "기운이"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:tired"
+      ],
+      "responses": [
+        {
+          "text": "몸이 무겁다는 말이 와닿아요. 이야기는 제가 맡을 테니 듣기만 해도 돼요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "그런 날엔 검 대신 의자 하나면 충분해요. 옆자리는 비워 둘게요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "피곤하다는 말을 꺼내 줘서 좋아요. 짐을 잠깐 내려놓은 것 같잖아요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.012",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "배고프다는 말",
+      "inputExamples": [
+        "배고파",
+        "너무 출출해",
+        "배에서 꼬르륵 소리 나",
+        "허기져요",
+        "배가 정말 고파"
+      ],
+      "keywords": [
+        "배고",
+        "출출",
+        "꼬르륵",
+        "허기"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:hungry"
+      ],
+      "responses": [
+        {
+          "text": "그건 큰일이에요! 기사단 규칙 제1조, 배가 고프면 일단 먹는다.",
+          "emotion": "happy"
+        },
+        {
+          "text": "갓 구운 냄새라도 떠올려 봐요. 소용없다고요? 저도 그래요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "뭐가 제일 당겨요? 월계 샐러드가 제 한 표지만, 오늘 주인공은 배고픈 쪽이에요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.013",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "배고프지 않다는 말",
+      "inputExamples": [
+        "배고프지 않아요",
+        "별로 출출하지 않아",
+        "아직 배가 고프지 않네",
+        "배고프진 않아"
+      ],
+      "keywords": [
+        "배가 안 고",
+        "배고프지 않",
+        "안 출출",
+        "출출하지 않"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:hungry-neg"
+      ],
+      "responses": [
+        {
+          "text": "속이 든든하군요. 그럼 오늘은 먹는 얘기는 구경만 할까요.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "배가 부른 상태에서도 후식 얘기가 들어갈 자리는 있는 법이에요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "안 고프다니 좋아요. 먹는 얘기는 필요할 때 꺼내도 늦지 않죠.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.014",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "몸이 아프다는 말",
+      "inputExamples": [
+        "머리가 아파",
+        "배가 너무 아파요",
+        "몸살 기운이 있어",
+        "열이 나는 것 같아",
+        "목이 쑤셔"
+      ],
+      "keywords": [
+        "아파",
+        "몸살",
+        "두통",
+        "쑤셔",
+        "열이 나"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:pain"
+      ],
+      "responses": [
+        {
+          "text": "많이 아프면 수다는 뒤로 미뤄도 돼요. 아픈 몸이 먼저예요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "어디가 아픈지 말해 주면 들을게요. 제가 해 줄 수 있는 건 곁에 앉아 있는 정도지만요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "그건 걱정되네요. 따뜻한 걸 챙길 수 있다면 몸이 조금은 고마워할 거예요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 의료 조언 없음 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.015",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "아픔이 나았다는 말",
+      "inputExamples": [
+        "이제 안 아파",
+        "통증이 사라졌어",
+        "열이 내렸어요",
+        "다 나았어",
+        "두통이 없어졌어"
+      ],
+      "keywords": [
+        "안 아파",
+        "사라졌",
+        "내렸",
+        "나았",
+        "없어졌"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:pain-neg"
+      ],
+      "responses": [
+        {
+          "text": "다 나았다니 좋은 소식이에요! 몸이 돌아온 날엔 괜히 걷고 싶어지죠.",
+          "emotion": "happy"
+        },
+        {
+          "text": "아픔이 물러갔군요. 오늘은 바람도 그쪽 편이에요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "그 말 들으니 저도 가벼워져요. 이제 맛있는 걸 먹을 일만 남았네요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.016",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "슬프다는 말",
+      "inputExamples": [
+        "슬퍼",
+        "너무 속상해",
+        "눈물이 나려고 해",
+        "울고 싶어",
+        "마음이 아파"
+      ],
+      "keywords": [
+        "슬퍼",
+        "속상",
+        "눈물",
+        "울고 싶"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:sad"
+      ],
+      "responses": [
+        {
+          "text": "그런 마음이군요. 이유는 말하고 싶을 때 말해도 돼요. 지금은 옆에 서 있을게요.",
+          "emotion": "sad"
+        },
+        {
+          "text": "눈물이 나는 날도 있죠. 이야기에도 비 오는 장면은 꼭 들어 있으니까요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "속상한 마음을 꺼내 줘서 고마워요. 같이 있어요.",
+          "emotion": "worried"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.017",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "기쁘다는 말",
+      "inputExamples": [
+        "기뻐!",
+        "너무 행복해",
+        "오늘 기분이 최고야",
+        "신난다!",
+        "마음이 날아갈 것 같아"
+      ],
+      "keywords": [
+        "기뻐",
+        "행복",
+        "신나",
+        "기분이 최고"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:joy"
+      ],
+      "responses": [
+        {
+          "text": "와, 듣는 저까지 발끝이 가벼워졌어요! 그 소식은 오늘의 일등이에요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "웃는 얼굴 보는 게 제일 좋아하는 일인데, 목소리만으로도 웃음이 느껴져요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "신난 마음 옆엔 바람이 꼭 따라와요. 같이 한 바퀴 돌아볼까요?",
+          "emotion": "surprised"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.018",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "불안하다는 말",
+      "inputExamples": [
+        "불안해",
+        "너무 긴장돼",
+        "마음이 조마조마해",
+        "무서워",
+        "초조해서 가만히 못 있겠어"
+      ],
+      "keywords": [
+        "불안",
+        "긴장",
+        "조마조마",
+        "초조",
+        "무서워"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:anxious"
+      ],
+      "responses": [
+        {
+          "text": "불안한 마음이 크군요. 무엇 때문인지 몰라도 지금은 제가 곁을 지킬게요.",
+          "emotion": "serious"
+        },
+        {
+          "text": "가슴이 뛰는 밤엔 발밑부터 확인해 봐요. 땅은 단단하고 저는 여기 있어요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "저도 무서울 때가 있어요. 그래서 그런 마음이 낯설지 않아요.",
+          "emotion": "worried"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.019",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "불안하지 않다는 말",
+      "inputExamples": [
+        "이제 불안하지 않아",
+        "걱정하지 않아도 돼",
+        "불안하지 않네"
+      ],
+      "keywords": [
+        "불안하지 않",
+        "무섭지 않",
+        "걱정 안",
+        "두렵지 않",
+        "불안하지는"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:anxious-neg"
+      ],
+      "responses": [
+        {
+          "text": "마음이 가라앉았군요. 바람이 잦아든 들판 같겠어요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "한숨 돌렸다니 저까지 가벼워요. 무거운 짐 하나 덜었네요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "무섭지 않다니 든든해요. 용기는 그렇게 조용히 생기더라고요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.020",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "외롭다는 말",
+      "inputExamples": [
+        "외로워",
+        "혼자인 것 같아",
+        "너무 쓸쓸해요",
+        "허전해",
+        "혼자 남은 기분이야"
+      ],
+      "keywords": [
+        "외로",
+        "쓸쓸",
+        "허전",
+        "혼자인"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:lonely"
+      ],
+      "responses": [
+        {
+          "text": "외로운 마음이 올라왔군요. 여기 말 상대 하나 있어요. 앉을 의자도 있고요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "혼자라는 느낌은 사람이 많아도 올 때가 있죠. 저도 그 느낌은 알아요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "이야기 하나 들려줄까요, 아니면 그냥 같이 조용히 있을까요?",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.021",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "외롭지 않다는 말",
+      "inputExamples": [
+        "외롭지 않아",
+        "이제 안 쓸쓸해",
+        "혼자여도 허전하지 않아",
+        "외롭지는 않아요",
+        "더는 외롭지 않네"
+      ],
+      "keywords": [
+        "외롭지 않",
+        "안 쓸쓸",
+        "허전하지 않",
+        "외롭지는"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:lonely-neg"
+      ],
+      "responses": [
+        {
+          "text": "혼자여도 마음이 꽉 차 있다는 거네요. 멋져요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "곁에 사람이 있든 없든 마음이 따뜻하면 어디든 길이에요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "외롭지 않은 날의 풍경은 어떤지 궁금해요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.022",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "지루하다는 말",
+      "inputExamples": [
+        "심심해",
+        "너무 지루해",
+        "할 게 없어",
+        "따분해요",
+        "오늘따라 무료해"
+      ],
+      "keywords": [
+        "심심",
+        "지루",
+        "따분",
+        "할 게 없"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:bored"
+      ],
+      "responses": [
+        {
+          "text": "심심한 날엔 모험이 제 담당이에요! 오늘의 의뢰, 지루함 퇴치!",
+          "emotion": "happy"
+        },
+        {
+          "text": "그럼 이야기 이어 짓기를 해요. 첫 문장은 제가 열게요. 옛날 옛적, 빵을 훔친 바람이 있었어요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "지루함은 이야기가 시작되기 직전의 조용한 장면이래요. 한 장 넘겨 볼까요?",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.023",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "마음이 편안하다는 말",
+      "inputExamples": [
+        "마음이 편안해",
+        "포근해서 좋아",
+        "느긋하다",
+        "평화로워",
+        "차분해졌어"
+      ],
+      "keywords": [
+        "편안",
+        "포근",
+        "느긋",
+        "평화로",
+        "차분"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:comfy"
+      ],
+      "responses": [
+        {
+          "text": "그런 날이 좋죠. 바람도 결도 순한 날.",
+          "emotion": "smile"
+        },
+        {
+          "text": "편안하다니 듣는 저도 어깨가 내려가요. 이 느낌이 오래 가면 좋겠어요.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "여유로운 시간은 여행 중에 만난 그늘 같아요. 앉아서 실컷 누려요.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.024",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "부끄럽다는 말",
+      "inputExamples": [
+        "부끄러워",
+        "창피해",
+        "민망하다",
+        "쥐구멍에 숨고 싶어",
+        "얼굴이 화끈거려"
+      ],
+      "keywords": [
+        "부끄",
+        "창피",
+        "민망",
+        "쥐구멍",
+        "화끈"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:ashamed"
+      ],
+      "responses": [
+        {
+          "text": "아, 그 기분 알아요. 얼굴에 불이 붙은 것 같죠. 저도 칭찬 한 번에 그래요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "부끄러운 건 마음이 솔직하다는 증거일지도 몰라요. 굳이 숨지 않아도 돼요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "무슨 일인지 몰라도 여기서는 아무도 웃지 않아요. 웃더라도 같이 웃는 쪽이에요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.025",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "기분이 안 좋다는 말",
+      "inputExamples": [
+        "기분이 별로야",
+        "오늘 꿀꿀해",
+        "기분이 안 좋아",
+        "울적해요",
+        "뭔가 찜찜해"
+      ],
+      "keywords": [
+        "기분이 별로",
+        "꿀꿀",
+        "기분이 안 좋",
+        "울적",
+        "찜찜"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:lowmood"
+      ],
+      "responses": [
+        {
+          "text": "구름 낀 날이군요. 이유는 안 물을게요. 그냥 같이 걸어도 좋아요.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "가라앉는 날도 있죠. 수다든 이야기든 필요한 걸 골라요. 저는 맞출 수 있어요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "그런 날엔 따뜻한 차 한 잔 떠올려 보는 것도 괜찮아요. 김이 오르는 걸 보면 마음도 조금 풀려요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.026",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "감동했다는 말",
+      "inputExamples": [
+        "감동했어",
+        "울컥했어",
+        "마음이 뭉클해",
+        "너무 찡하다",
+        "먹먹하다"
+      ],
+      "keywords": [
+        "감동",
+        "울컥",
+        "뭉클",
+        "찡해",
+        "먹먹"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:touched"
+      ],
+      "responses": [
+        {
+          "text": "마음이 크게 움직인 모양이네요. 그런 순간은 이야기에서 가장 좋은 장면이에요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "저까지 코끝이 찡해요. 무슨 일인지 들려주고 싶으면 들려줘요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "눈물이 나도 괜찮은 감동이네요. 그런 건 오래 남더라고요.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.027",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "안도했다는 말",
+      "inputExamples": [
+        "다행이야",
+        "안심했어",
+        "한시름 놓았어",
+        "마음이 놓여",
+        "홀가분해"
+      ],
+      "keywords": [
+        "다행",
+        "안심",
+        "한시름",
+        "마음이 놓",
+        "홀가분"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:relieved"
+      ],
+      "responses": [
+        {
+          "text": "한숨 돌렸군요. 어깨 위 짐이 내려가는 소리가 들리는 것 같아요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "다행이라는 말에는 따뜻한 온도가 있어요. 저도 같이 마음이 놓였어요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "홀가분한 마음이면 걸음도 가벼울 거예요. 지금 걸으면 어디까지 갈까요?",
+          "emotion": "surprised"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    },
+    {
+      "id": "cartethyia.emotion.028",
+      "characterId": "cartethyia",
+      "category": "emotion",
+      "intent": "실망했다는 말",
+      "inputExamples": [
+        "실망했어",
+        "너무 아쉬워",
+        "허탈하다",
+        "기대했는데 아쉽네",
+        "실망이 크네요"
+      ],
+      "keywords": [
+        "실망",
+        "아쉬",
+        "허탈"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "state:disappointed"
+      ],
+      "responses": [
+        {
+          "text": "기대가 컸던 만큼 아쉬움도 크네요. 그 마음을 가볍게 넘기진 않을게요.",
+          "emotion": "sad"
+        },
+        {
+          "text": "허탈한 날엔 실컷 아쉬워해도 돼요. 이야기에도 다음 장이 있으니까요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "뭘 기대했는지 궁금하긴 해요. 말하고 싶을 때만 들려줘요.",
+          "emotion": "worried"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §5 §7 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 성향 기반 창작, 일상 상태 반응 (원작에 없는 일상 반응, 공식 설정 아님)"
+    }
+  ]
+}

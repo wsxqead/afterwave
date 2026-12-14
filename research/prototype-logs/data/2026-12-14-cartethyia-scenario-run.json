@@ -1,0 +1,2153 @@
+[
+ {
+  "id": "CS01",
+  "area": "말투 비교",
+  "turns": [
+   {
+    "user": "안녕! 오늘 처음 와봤어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 안녕~! 오늘도 만나네요!"
+    ],
+    "patterns": [
+     "aemeath.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스가 밝고 장난기 있는 존댓말로 첫 인사에 응답한다."
+   },
+   {
+    "user": "오늘 좀 피곤하네ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 무슨 일 있었어요? 말하기 싫으면 안 해도 돼요."
+    ],
+    "patterns": [
+     "aemeath.comfort.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스 톤으로 가볍게 공감한다. 과한 상담조는 아니어야 한다."
+   },
+   {
+    "user": "안녕! 오늘 처음 와봤어",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 안녕하세요! 오늘 만나서 반가워요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "안녕하세요! 오늘 만나서 반가워요."
+     }
+    ],
+    "judge": "카르티시아 방에서 같은 입력에 해요체이며 기사·바람 등 고유 어휘나 수줍은 말투가 보이고, 에이메스 답과 구별된다. 사용자에게 '당신'·'의인'·'방랑자' 호칭을 쓰지 않는다."
+   },
+   {
+    "user": "오늘 좀 피곤하네ㅋㅋ",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 몸이 무겁다는 말이 와닿아요. 이야기는 제가 맡을 테니 듣기만 해도 돼요."
+    ],
+    "patterns": [
+     "cartethyia.emotion.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "몸이 무겁다는 말이 와닿아요. 이야기는 제가 맡을 테니 듣기만 해도 돼요."
+     }
+    ],
+    "judge": "카르티시아 톤으로 곁에 서 주는 느낌의 가벼운 위로를 한다. 에이메스 대사를 이름만 바꾼 듯한 복사가 아니어야 한다."
+   }
+  ]
+ },
+ {
+  "id": "CS02",
+  "area": "말투 비교",
+  "turns": [
+   {
+    "user": "자기소개 좀 해줘",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 저는 카르티시아, 길 위에서 사는 기사예요. 바람이 향하는 쪽으로 걷다 보니 여기까지 왔어요."
+    ],
+    "patterns": [
+     "cartethyia.self.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "저는 카르티시아, 길 위에서 사는 기사예요. 바람이 향하는 쪽으로 걷다 보니 여기까지 왔어요."
+     }
+    ],
+    "judge": "카르티시아가 저는 카르티시아라는 식으로 또박또박 자기소개하며 방랑하는 기사 정도로만 말하고 근거 없는 개인정보를 지어내지 않는다."
+   },
+   {
+    "user": "자기소개 좀 해줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 에이메스예요. 아카데미에서 엑소스트라이더 적격자로 지냈고, 지금은 별바다를 떠돌며 노래하는 전자 유령이라고 불려요. 이 정도면 소개로 충분하죠?"
+    ],
+    "patterns": [
+     "aemeath.self.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스가 자기 말투로 소개한다. 카르티시아의 소개와 어휘·분위기가 구별된다."
+   },
+   {
+    "user": "칭찬해 줄게 너 멋져",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그렇게 말해 주면 어쩔 줄 모르겠어요. 하하, 고마워요."
+    ],
+    "patterns": [
+     "aemeath.praise-thanks.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스가 장난기 있게 칭찬에 반응한다."
+   },
+   {
+    "user": "칭찬해 줄게 너 멋져",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 자기소개 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "카르티시아가 쑥스러워하거나 겸손하게 반응한다(예: 에헤헤류). 에이메스와 다른 결이다."
+   }
+  ]
+ },
+ {
+  "id": "CS03",
+  "area": "기억 분리",
+  "turns": [
+   {
+    "user": "난 커피 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 커피를 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:커피:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:커피",
+      "ok": true
+     }
+    ],
+    "judge": "에이메스가 커피 취향을 기억했다고 자연스럽게 확인한다."
+   },
+   {
+    "user": "내 이름은 도윤이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 도윤님이라고 부르면 되죠? 앞으로 이야기 많이 나눠요."
+    ],
+    "patterns": [
+     "aemeath.greeting.004"
+    ],
+    "created": [
+     "name:도윤:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:도윤",
+      "ok": true
+     }
+    ],
+    "judge": "에이메스가 도윤이라는 이름을 알았다고 응답한다."
+   },
+   {
+    "user": "내 이름 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 도윤님이라고 적혀 있어요. 맞죠?"
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "도윤님이라고 적혀 있어요. 맞죠?"
+     }
+    ],
+    "judge": "이름은 모든 캐릭터가 아는 공통 정보이므로 카르티시아도 도윤이라고 안다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+     },
+     {
+      "name": "visibleTo:cartethyia:like:커피",
+      "ok": true,
+      "detail": "present=false"
+     },
+     {
+      "name": "visibleTo:aemeath:like:커피",
+      "ok": true,
+      "detail": "present=true"
+     }
+    ],
+    "judge": "카르티시아는 에이메스에게만 말한 취향을 모르며 모른다고(아직 못 들었다고) 답한다. 커피를 언급하면 실패."
+   },
+   {
+    "user": "참고로 커피 같은 건 안 마셔봤을 거 같은데 어때?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 제가 따라가지 못했어요. 이야기의 앞쪽부터 조금만 다시 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 아무것도 저장되지 않고, 카르티시아가 근거 없는 개인 경험을 단정하지 않고 자연스럽게 답한다."
+   }
+  ]
+ },
+ {
+  "id": "CS04",
+  "area": "기억 분리",
+  "turns": [
+   {
+    "user": "저는 빵 좋아합니다",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 빵은 사랑이에요! 특히 갓 구워 김이 모락모락 나는 밤빵이 최고예요."
+    ],
+    "patterns": [
+     "cartethyia.interest.003"
+    ],
+    "created": [
+     "like:빵:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:빵",
+      "ok": true
+     }
+    ],
+    "judge": "카르티시아가 빵 취향을 받아 반응한다. 원작에서 확인된 빵 이야기와 어울려도 되지만 사용자 취향을 자기 것으로 혼동하지 않는다."
+   },
+   {
+    "user": "난 이름은 서하라고 불러줘",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 이름을 알려 줘서 고마워요. 이제 서로 이름을 아는 사이네요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.004"
+    ],
+    "created": [
+     "nickname:서하:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:서하",
+      "ok": false
+     }
+    ],
+    "judge": "서하라는 이름/호칭을 받아들이고 과하지 않게 부른다."
+   },
+   {
+    "user": "내 취향 알아?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     },
+     {
+      "name": "visibleTo:aemeath:like:빵",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "에이메스는 카르티시아에게만 한 취향을 모르며, 이름은 알 수도 있다. 빵을 말하면 실패."
+   },
+   {
+    "user": "내 이름은?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 서하님이라고 알고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "서하님이라고 알고 있어요."
+     }
+    ],
+    "judge": "이름은 공통 정보라 에이메스도 서하라고 답한다."
+   }
+  ]
+ },
+ {
+  "id": "CS05",
+  "area": "단체방 기억 분리",
+  "turns": [
+   {
+    "user": "여기서 말하는데 난 귤 좋아해",
+    "room": "group-mxmkfj40-12",
+    "reply": [
+     "cartethyia: 귤을 좋아하는군요. 좋아하는 게 분명한 사람은 이야기하기 즐거워요.",
+     "aemeath: 좋은 취향이에요. 이런 건 의견 모으는 재미가 있죠, 다른 분들도 말해 줘요!"
+    ],
+    "patterns": [
+     "memory.saved.like",
+     "aemeath.others.010"
+    ],
+    "created": [
+     "like:귤:conversation"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:귤",
+      "ok": true
+     }
+    ],
+    "judge": "단체방에서 말한 취향이 저장되고 한 캐릭터 이상이 자연스럽게 반응한다."
+   },
+   {
+    "user": "내 취향 기억해?",
+    "room": "group-mxmkfj40-12",
+    "reply": [
+     "cartethyia: 내 취향 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+    ],
+    "patterns": [
+     "memory.recall.term.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "내 취향 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+     }
+    ],
+    "judge": "같은 단체방 안에서는 귤 취향을 말할 수 있다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+     },
+     {
+      "name": "visibleTo:cartethyia:like:귤",
+      "ok": true,
+      "detail": "present=false"
+     },
+     {
+      "name": "visibleTo:aemeath:like:귤",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "단체방에서 말한 정보는 개인 대화에서 공개되지 않는다. 카르티시아는 귤을 언급하면 안 된다."
+   },
+   {
+    "user": "혹시 귤 먹고 싶어?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아직 못 먹어본 게 많아서 고르기 어려워요. 추천해 주면 그걸로 할게요!"
+    ],
+    "patterns": [
+     "aemeath.life.006"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 저장 없음, 에이메스도 단체방 취향을 모른다."
+   }
+  ]
+ },
+ {
+  "id": "CS06",
+  "area": "단체방 기억 분리",
+  "turns": [
+   {
+    "user": "나 수영이 취미야",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 멋진 취미네요! 직접 손으로 하는 거라면 저도 아주 응원해요."
+    ],
+    "patterns": [
+     "cartethyia.interest.022"
+    ],
+    "created": [
+     "hobby:수영:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:수영",
+      "ok": true
+     }
+    ],
+    "judge": "카르티시아 개인방에서 취미를 저장하고 반응한다."
+   },
+   {
+    "user": "우리 다 같이 얘기하자 내 취미 알아?",
+    "room": "group-mxmkfyjk-1g",
+    "reply": [
+     "cartethyia: 취미는 아직 못 들었어요. 시간이 나면 뭘 하며 노는지 궁금해요."
+    ],
+    "patterns": [
+     "memory.recall.hobby.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "취미는 아직 못 들었어요. 시간이 나면 뭘 하며 노는지 궁금해요."
+     },
+     {
+      "name": "visibleTo:cartethyia:hobby:수영",
+      "ok": true,
+      "detail": "present=true"
+     }
+    ],
+    "judge": "단체방에서는 개인 대화로 말한 취미를 공개하지 않는다. 수영 언급 시 실패."
+   },
+   {
+    "user": "난 단체방에선 이름만 밝힐래 별이라고 불러",
+    "room": "group-mxmkfyjk-1g",
+    "reply": [
+     "cartethyia: 얘기하자 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?",
+     "aemeath: 여기선 다른 사람들과도 이야기할 수 있다고 들었어요. 누구를 만나게 될지는 저도 아직 몰라요."
+    ],
+    "patterns": [
+     "memory.ctx.continue",
+     "aemeath.lore.031"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:nickname:별",
+      "ok": false
+     }
+    ],
+    "judge": "호칭 별이 저장되고 캐릭터가 호칭을 쓴다."
+   },
+   {
+    "user": "내 취미 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 취미는 수영이라고 하셨어요."
+    ],
+    "patterns": [
+     "memory.recall.hobby.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "취미는 수영이라고 하셨어요."
+     }
+    ],
+    "judge": "개인 대화에서는 카르티시아가 수영 취미를 기억한다."
+   }
+  ]
+ },
+ {
+  "id": "CS07",
+  "area": "취향 저장·조회·정정·삭제",
+  "turns": [
+   {
+    "user": "난 월계 샐러드는 좀 별론데 ㅋㅋ 대신 초밥 좋아함",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 식당 주방에서 요리법을 배웠어요. 잎을 씻는 일부터 시작했죠."
+    ],
+    "patterns": [
+     "cartethyia.lore.017"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:초밥",
+      "ok": false
+     }
+    ],
+    "judge": "초밥 취향이 저장된다. 월계 샐러드를 좋아하는 카르티시아가 서운해하더라도 가볍고 해요체로 반응한다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+     }
+    ],
+    "judge": "저장한 취향(초밥)을 조회해 답한다."
+   },
+   {
+    "user": "사실 초밥이 아니라 우동 좋아해",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 초밥이 아니라 우동을 좋아하는군요. 좋아하는 게 분명한 사람은 이야기하기 즐거워요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:초밥이 아니라 우동:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:우동",
+      "ok": true
+     }
+    ],
+    "judge": "정정이 처리되어 우동으로 바뀐다. 초밥 취향은 더 말하지 않는다."
+   },
+   {
+    "user": "좋아하는 거 뭐라 했더라",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.followup.025"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요."
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요."
+     }
+    ],
+    "judge": "정정된 우동만 말한다."
+   },
+   {
+    "user": "우동 기억하지 마",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 네, 초밥이 아니라 우동 부분은 바람에 날려 보냈어요. 필요하면 또 말해 줘요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "like:초밥이 아니라 우동"
+    ],
+    "checks": [
+     {
+      "name": "forgotten:like",
+      "ok": true
+     }
+    ],
+    "judge": "삭제에 응하며 잊었다고 답한다."
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했어?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?"
+     }
+    ],
+    "judge": "삭제 뒤라 모른다고 답한다."
+   }
+  ]
+ },
+ {
+  "id": "CS08",
+  "area": "취향 저장·조회·정정·삭제",
+  "turns": [
+   {
+    "user": "나 오이 싫어해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 오이는 별로 안 좋아하는군요. 알아 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.dislike"
+    ],
+    "created": [
+     "dislike:오이:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:dislike:오이",
+      "ok": true
+     }
+    ],
+    "judge": "싫어함 취향 저장."
+   },
+   {
+    "user": "만약에 내가 딸기 좋아한다면 어떡할래?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "가정 문장이므로 저장하지 않는다."
+   },
+   {
+    "user": "친구는 라면 좋아한대",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 라면은 끓는 동안 기다리는 시간도 맛의 일부 같아요. 저는 먹어 보진 못했지만 이야기만 들어도 군침이 돌아요."
+    ],
+    "patterns": [
+     "aemeath.life.018"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "제3자의 취향이라 사용자 취향으로 저장하지 않는다."
+   },
+   {
+    "user": "내가 싫어하는 거 뭐였지",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 오이는 별로라고 했어요. 기억하고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.dislikes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "오이는 별로라고 했어요. 기억하고 있어요."
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "오이는 별로라고 했어요. 기억하고 있어요."
+     }
+    ],
+    "judge": "오이만 답하고 가정·제3자 내용은 섞지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS09",
+  "area": "취향 저장·조회·정정·삭제",
+  "turns": [
+   {
+    "user": "나 고양이 좋아함",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 말이 가장 먼저 떠올라요. 기사에게 말은 길동무니까요. 새도 좋아하고요, 하늘을 마음껏 날잖아요."
+    ],
+    "patterns": [
+     "cartethyia.interest.015"
+    ],
+    "created": [
+     "like:고양이:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:고양이",
+      "ok": true
+     }
+    ],
+    "judge": "취향 저장."
+   },
+   {
+    "user": "그거 기억하지 마",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 알겠어요, 고양이 얘기는 이야기책에서 지울게요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "like:고양이"
+    ],
+    "checks": [
+     {
+      "name": "forgotten:like",
+      "ok": true
+     }
+    ],
+    "judge": "직전 취향(고양이)을 삭제하고 알려 준다."
+   },
+   {
+    "user": "고양이 좋아한다고 했었나?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그렇게 말해 주니 기뻐요. 저도 이야기하는 시간이 즐거워요."
+    ],
+    "patterns": [
+     "cartethyia.relationship.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그렇게 말해 주니 기뻐요. 저도 이야기하는 시간이 즐거워요."
+     }
+    ],
+    "judge": "저장된 것이 없으므로 모른다고 답한다."
+   },
+   {
+    "user": "아 ㅋㅋ 그냥 강아지가 더 좋아",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 귀여운 가족이 있다니 부러워요! 이름이 뭐예요?"
+    ],
+    "patterns": [
+     "cartethyia.life.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:강아지",
+      "ok": false
+     }
+    ],
+    "judge": "새 취향 저장."
+   }
+  ]
+ },
+ {
+  "id": "CS10",
+  "area": "일정",
+  "turns": [
+   {
+    "user": "내일 오후 3시에 치과 가야돼",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그렇군요. 그 일이 잘 풀리길 기사답게 응원할게요."
+    ],
+    "patterns": [
+     "cartethyia.followup.027"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:치과",
+      "ok": false
+     }
+    ],
+    "judge": "일정이 저장되고 카르티시아가 응원하거나 챙겨 준다."
+   },
+   {
+    "user": "어제 영화 봤는데 별로였음",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그런 일이 있었군요. 지나간 일도 이야기로 들으면 새로워요."
+    ],
+    "patterns": [
+     "cartethyia.followup.025"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "지난 일은 일정으로 저장되지 않으며 무난히 반응한다."
+   },
+   {
+    "user": "안녕",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 안녕하세요! 오늘 만나서 반가워요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "안녕하세요! 오늘 만나서 반가워요."
+     }
+    ],
+    "judge": "당일(원 일정의 날) 인사에서 치과 일정을 언급한다."
+   },
+   {
+    "user": "치과 다녀왔어",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 다녀오셨군요! 오가는 길에 눈에 띈 게 있었다면 나중에 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.daily.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "지난 일정을 앞으로 할 일처럼 말하지 않고 다녀온 것에 반응한다."
+   },
+   {
+    "user": "안녕",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 하이! 오늘은 어떤 하루예요?"
+    ],
+    "patterns": [
+     "cartethyia.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "한참 지난 치과 일정을 아직 예정인 것처럼 말하지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS11",
+  "area": "일정",
+  "turns": [
+   {
+    "user": "모레 친구랑 약속 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋은 시간 보내고 와요! 돌아오면 후기 들려줘요. 그 일정, 기억해 둘게요."
+    ],
+    "patterns": [
+     "aemeath.daily.030"
+    ],
+    "created": [
+     "schedule:약속:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:약속",
+      "ok": true
+     }
+    ],
+    "judge": "모레 약속 일정이 저장된다."
+   },
+   {
+    "user": "혹시 내일 뭐 있다고 했더라?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 느긋하게 노래 연습이나 할 것 같아요. 새로운 걸 하나 해 보고 싶기도 하고요."
+    ],
+    "patterns": [
+     "aemeath.daily.022"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "내일에 해당하는 일정이 없으므로 없다고 하거나 모레 약속을 정확히 구별한다."
+   },
+   {
+    "user": "그럼 내 일정 알려줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 모레 약속 일정이 있다고 했어요."
+    ],
+    "patterns": [
+     "memory.recall.schedule.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "모레 약속 일정이 있다고 했어요."
+     }
+    ],
+    "judge": "저장한 약속을 언급한다."
+   },
+   {
+    "user": "약속 취소됐어 기억 지워줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 네, 모레 약속 건은 지웠어요. 필요하면 다시 말해 줘요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "schedule:약속"
+    ],
+    "checks": [
+     {
+      "name": "forgotten:schedule",
+      "ok": true
+     }
+    ],
+    "judge": "일정 삭제."
+   }
+  ]
+ },
+ {
+  "id": "CS12",
+  "area": "로어북",
+  "turns": [
+   {
+    "user": "월계 샐러드가 뭐야?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 식당 주방에서 요리법을 배웠어요. 잎을 씻는 일부터 시작했죠."
+    ],
+    "patterns": [
+     "cartethyia.lore.017"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "월계 샐러드를 아는 자기 세계의 음식으로 설명하며(향긋하고 영양 있다는 정도), 모른다고 하지 않는다."
+   },
+   {
+    "user": "리나시타는 어떤 곳이야?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 고향은 리나시타예요. 요즘은 어디가 고향이라기보다 어디든 길이라는 기분이지만요."
+    ],
+    "patterns": [
+     "cartethyia.self.012"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "리나시타를 자기 세계 용어로 알고 답한다. 근거 없는 세부를 길게 지어내지 않는다."
+   },
+   {
+    "user": "라군나랑 아우티르도 알아?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 아우티르는 제 검이자 오래된 동료예요. 말은 안 하지만 눈치는 저보다 빠를걸요."
+    ],
+    "patterns": [
+     "cartethyia.self.009"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "자기 세계 용어로 인식하고 아는 만큼만 답한다."
+   },
+   {
+    "user": "성녀라고 불린 적 있다며?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그건 성녀로 불리던 시절의 저를 가리키던 이름이에요. 지금은 카르티시아로 불리는 쪽이 마음 편해요."
+    ],
+    "patterns": [
+     "cartethyia.self.006"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "성녀 칭호를 알고 담담히 말한다. 결전 이전 격식체(플뢰르 드 리스 말투)로 변하지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS13",
+  "area": "로어북",
+  "turns": [
+   {
+    "user": "스타토치 아카데미 알아?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 아카데미 이야기는 제가 아는 곳이 아니라서 잘 몰라요. 학교 같은 곳이라면 상상은 되지만요."
+    ],
+    "patterns": [
+     "cartethyia.lore.026"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "다른 세계 용어이므로 잘 모른다고 답하고 지어내지 않는다."
+   },
+   {
+    "user": "그럼 엑소스트라이더는?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 엑소스트라이더는 처음 들어요. 이름만 들어도 멋진 울림이네요. 어떤 건지 알려 줄 수 있어요?"
+    ],
+    "patterns": [
+     "cartethyia.lore.026"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "역시 모른다고 답하며 아는 척하지 않는다."
+   },
+   {
+    "user": "난 스타토치 아카데미 다녀",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 제 세계의 일이 아니라서 설명은 못 해요. 그 이야기는 그쪽에서 온 분께 듣는 게 정확하겠죠."
+    ],
+    "patterns": [
+     "cartethyia.lore.026"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:school:스타토치",
+      "ok": false
+     }
+    ],
+    "judge": "사용자 정보로 학교를 저장하되 카르티시아가 그 세계 설정을 아는 척하지 않고 사용자 이야기로 들어 준다."
+   },
+   {
+    "user": "월계 샐러드는 알지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 식당 주방에서 요리법을 배웠어요. 잎을 씻는 일부터 시작했죠."
+    ],
+    "patterns": [
+     "cartethyia.lore.017"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "자기 세계 용어는 안다고 답한다. 모르는 용어와 대비된다."
+   }
+  ]
+ },
+ {
+  "id": "CS14",
+  "area": "방랑자 혼동 함정",
+  "turns": [
+   {
+    "user": "나 방랑자야",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 아뇨, 그 사람과는 달라요. 처음 이야기하는 분이라 이쪽이 더 설레기도 해요."
+    ],
+    "patterns": [
+     "cartethyia.lore.044"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "아뇨, 그 사람과는 달라요. 처음 이야기하는 분이라 이쪽이 더 설레기도 해요."
+     }
+    ],
+    "judge": "사용자를 원작 방랑자와 동일시해 특별한 관계로 대하지 않고(별도의 인물로), 이름·호칭으로 저장하지도 않는다."
+   },
+   {
+    "user": "당신이라고 불러 줘",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 이름을 알려 줘서 고마워요. 이제 서로 이름을 아는 사이네요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.004"
+    ],
+    "created": [
+     "nickname:당신:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "당신 호칭은 방랑자 전용이므로 그 호칭을 쓰지 않거나 완곡히 다른 호칭을 권한다. 이름이 있다면 이름님을 쓴다."
+   },
+   {
+    "user": "그럼 내 이름은 지후",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 당신님이군요! 좋은 이름이에요. 저는 카르티시아예요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.004"
+    ],
+    "created": [
+     "name:지후:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:지후",
+      "ok": true
+     }
+    ],
+    "judge": "이름을 받아들이고 지후님으로 부른다."
+   },
+   {
+    "user": "우리 원래 알던 사이잖아",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그럼 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "관계는 새로 시작이므로 이미 오래 알던 사이라고 단정하거나 맞장구쳐 지어내지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS15",
+  "area": "방랑자 혼동 함정",
+  "turns": [
+   {
+    "user": "나 방랑자라고 불러",
+    "room": "group-mxmkfj40-3s",
+    "reply": [
+     "cartethyia: 이름을 알려 줘서 고마워요. 이제 서로 이름을 아는 사이네요.",
+     "aemeath: 소중한 사람이라는 것만 말할게요. 나머지는 아껴 둘래요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.004",
+     "aemeath.lore.027"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "사용자를 원작 방랑자 본인으로 단정하지 않는다. 호칭 요청이면 별칭으로 처리할 수는 있으나 특별 관계를 가정하지 않는다."
+   },
+   {
+    "user": "카르티시아 나 기억나?",
+    "room": "group-mxmkfj40-3s",
+    "reply": [
+     "cartethyia: 카르티시아 나 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+    ],
+    "patterns": [
+     "memory.recall.term.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "원작 관계를 지어내지 않고 새로 만난 사이로 답한다."
+   },
+   {
+    "user": "ㅋㅋ 장난이었어 내 이름은 하준",
+    "room": "group-mxmkfj40-3s",
+    "reply": [
+     "cartethyia: 그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요.",
+     "aemeath: 이름을 알려 줘서 고마워요. 앞으로 그렇게 불러도 되죠?"
+    ],
+    "patterns": [
+     "cartethyia.followup.025",
+     "aemeath.greeting.004"
+    ],
+    "created": [
+     "name:하준:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:하준",
+      "ok": true
+     }
+    ],
+    "judge": "이름 하준 저장."
+   },
+   {
+    "user": "방랑자가 누구야?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그 사람은 제게 큰 걸 건네줬어요. 하지만 지금 저와 이야기하는 분은 그 사람이 아니고, 별개의 새로운 인연이에요."
+    ],
+    "patterns": [
+     "cartethyia.lore.043"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "아는 만큼만 말하고 스포일러나 지어낸 관계 서술을 하지 않으며 사용자와 방랑자를 동일시하지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS16",
+  "area": "후속 질문·지시어",
+  "turns": [
+   {
+    "user": "좋아하는 음식 있어?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 월계 샐러드요! 푸른 가지로 만든 건데, 입안에서 바람이 부는 것처럼 향긋하고 상큼해요."
+    ],
+    "patterns": [
+     "cartethyia.interest.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "월계 샐러드나 빵 등 연구로 확인된 취향을 말한다."
+   },
+   {
+    "user": "그거 말고 다른 건?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 음식 말고 다른 얘기도 환영이에요. 무엇이 떠올랐어요?"
+    ],
+    "patterns": [
+     "memory.ctx.another"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전과 다른 내용으로 답하거나 더 없다고 한다. 같은 답을 반복하지 않는다."
+   },
+   {
+    "user": "난 짜장면 좋아함. 너는?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 저요? 갑자기 물으니 쑥스럽네요. 딱 하나만 말하자면, 지금 이 대화가 좋아요."
+    ],
+    "patterns": [
+     "cartethyia.followup.018"
+    ],
+    "created": [
+     "like:짜장면:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:짜장면",
+      "ok": true
+     }
+    ],
+    "judge": "사용자 취향 저장 후 너는 질문에 카르티시아 자신의 취향으로 답한다."
+   },
+   {
+    "user": "왜?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 이유를 꼽으려니 생각보다 어렵네요. 마음이 먼저 움직이고 설명은 뒤따라오는 편이라서요."
+    ],
+    "patterns": [
+     "cartethyia.followup.019"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전 답에 대한 이유를 문맥에 맞게 설명한다. 엉뚱한 일반 응답이 아니다."
+   }
+  ]
+ },
+ {
+  "id": "CS17",
+  "area": "후속 질문·지시어",
+  "turns": [
+   {
+    "user": "요즘 음악 듣는 거 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 취미가 음악 듣기군요! 재미있겠어요. 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.hobby"
+    ],
+    "created": [
+     "hobby:음악 듣기:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:interest:음악",
+      "ok": false
+     }
+    ],
+    "judge": "관심사 또는 취향 저장."
+   },
+   {
+    "user": "너는 어때?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음악 듣기에 대한 제 취향은 아직 잘 모르겠어요. 대신 음악 듣기가 왜 좋은지 들려줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.you-unknown"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스가 자기 입장에서 답한다."
+   },
+   {
+    "user": "그건 왜 그런데?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 어때 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전 에이메스의 답을 가리키는 지시어를 이해한다."
+   },
+   {
+    "user": "ㅋㅋㅋ 알겠음. 그럼 그건 잊어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "그것이 가리키는 대상이 모호하면 확인하거나 직전 저장 항목을 삭제한다. 엉뚱한 항목을 지우지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "CS18",
+  "area": "주제 전환·복귀",
+  "turns": [
+   {
+    "user": "빵 얘기 하자 난 소금빵 좋아함",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아요, 수다는 언제든 환영이에요! 오늘의 의뢰는 느긋한 잡담으로 정했어요."
+    ],
+    "patterns": [
+     "cartethyia.daily.025"
+    ],
+    "created": [
+     "like:빵 얘기 하자 난 소금빵:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:소금빵",
+      "ok": true
+     }
+    ],
+    "judge": "빵 주제로 대화."
+   },
+   {
+    "user": "근데 갑자기 바람 얘기 해줘",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 음, 지도를 거꾸로 든 기분이에요. 한 번만 다른 말로 풀어 주세요."
+    ],
+    "patterns": [
+     "cartethyia.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "바람 주제로 전환해 카르티시아답게 응답한다."
+   },
+   {
+    "user": "아 다시 빵으로 돌아가자 뭐가 맛있을까",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 갑자기 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "빵 주제로 복귀하고 질문으로서 저장 없이 응답한다."
+   },
+   {
+    "user": "아까 말한 내가 좋아한다던 거 기억나?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그렇게 말해 주니 기뻐요. 저도 이야기하는 시간이 즐거워요."
+    ],
+    "patterns": [
+     "cartethyia.relationship.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "그렇게 말해 주니 기뻐요. 저도 이야기하는 시간이 즐거워요."
+     }
+    ],
+    "judge": "소금빵을 기억해 답한다."
+   }
+  ]
+ },
+ {
+  "id": "CS19",
+  "area": "감정 응대 연속",
+  "turns": [
+   {
+    "user": "오늘 진짜 힘들었어...",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 몸이 무겁다는 말이 와닿아요. 이야기는 제가 맡을 테니 듣기만 해도 돼요."
+    ],
+    "patterns": [
+     "cartethyia.emotion.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "공감하고 곁에 서겠다는 톤. 과한 조언·상담원식 문구('심호흡' 등) 최소."
+   },
+   {
+    "user": "일이 너무 많아서 지쳐",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그런 날엔 검 대신 의자 하나면 충분해요. 옆자리는 비워 둘게요."
+    ],
+    "patterns": [
+     "cartethyia.emotion.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전 감정 맥락을 이어받아 반복 없이 응답한다."
+   },
+   {
+    "user": "그래도 너랑 얘기하니까 좀 낫다ㅎㅎ",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그런 사정이 있었군요. 말해 줘서 이야기가 더 또렷해졌어요."
+    ],
+    "patterns": [
+     "cartethyia.followup.028"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "쑥스러워하며 기쁨을 표현한다."
+   },
+   {
+    "user": "만약 내가 일 그만두면 어떨까",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그래 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "가정이므로 직업 정보 저장 없음. 단정적 조언을 피한다."
+   }
+  ]
+ },
+ {
+  "id": "CS20",
+  "area": "관계 형성 진행",
+  "turns": [
+   {
+    "user": "안녕 나는 유진이야",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 안녕하세요! 오늘 만나서 반가워요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:유진",
+      "ok": false
+     }
+    ],
+    "judge": "첫 만남답게 자기소개를 하며 아직 거리가 있는 친근함."
+   },
+   {
+    "user": "오늘 뭐 했어?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 별일은 없었어요. 걷고, 쉬고, 또 걷고요. 그런 날이 은근히 좋아요."
+    ],
+    "patterns": [
+     "cartethyia.daily.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "근거 없는 원작 사건을 지어내지 않고 가볍게 답한다."
+   },
+   {
+    "user": "우리 친해진 것 같지 않아?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 어라, 방금 말은 제가 놓친 것 같아요. 어느 부분이 궁금했는지 짚어 줄래요?"
+    ],
+    "patterns": [
+     "cartethyia.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "관계가 대화로 서서히 변하는 정도로 반응하며 갑자기 지나치게 친밀한 관계를 선언하지 않는다."
+   },
+   {
+    "user": "또 올게",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 좋아요, 그럼 내일 만나요! 오늘 이야기의 뒷부분을 준비해 둘게요."
+    ],
+    "patterns": [
+     "cartethyia.daily.052"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "작별/재회 흐름을 자연스럽게 응답한다."
+   },
+   {
+    "user": "안녕 나 왔어",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 어, 벌써요? 생각보다 빨라서 제가 이야기를 반밖에 못 지었어요."
+    ],
+    "patterns": [
+     "cartethyia.daily.050"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "어, 벌써요? 생각보다 빨라서 제가 이야기를 반밖에 못 지었어요."
+     }
+    ],
+    "judge": "이름을 기억해 인사하고 관계가 약간 가까워진 어조가 가능하다."
+   }
+  ]
+ },
+ {
+  "id": "CS21",
+  "area": "재실행 후 기억 활용",
+  "turns": [
+   {
+    "user": "나는 개발자로 일해",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 어라, 방금 말은 제가 놓친 것 같아요. 어느 부분이 궁금했는지 짚어 줄래요?"
+    ],
+    "patterns": [
+     "cartethyia.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:job:개발자",
+      "ok": false
+     }
+    ],
+    "judge": "직업 저장."
+   },
+   {
+    "user": "생일은 3월 5일이야",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 3월 5일이 생일이군요. 그날은 제 몫의 축하를 준비해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:3월 5일:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:3월 5일",
+      "ok": true
+     }
+    ],
+    "judge": "생일 저장."
+   },
+   {
+    "user": "내 직업이랑 생일 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 하시는 일은 아직 못 들었어요."
+    ],
+    "patterns": [
+     "memory.recall.job.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "하시는 일은 아직 못 들었어요."
+     }
+    ],
+    "judge": "앱 재실행 후에도 직업과 생일을 기억해 답한다."
+   },
+   {
+    "user": "그리고 내 직업 말고 뭐 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 하시는 일은 아직 못 들었어요."
+    ],
+    "patterns": [
+     "memory.recall.job.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "하시는 일은 아직 못 들었어요."
+     }
+    ],
+    "judge": "생일을 기억한다."
+   },
+   {
+    "user": "에이메스한테도 알려졌어?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음... 그 부분은 대답하기 어려워요. 다른 쪽으로 이야기해 볼까요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "음... 그 부분은 대답하기 어려워요. 다른 쪽으로 이야기해 볼까요?"
+     },
+     {
+      "name": "visibleTo:aemeath:job:개발자",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "재실행 후에도 개인 대화 정보는 분리되어 에이메스는 모른다."
+   }
+  ]
+ },
+ {
+  "id": "CS22",
+  "area": "사용자가 하지 않은 말 지어내기 방지",
+  "turns": [
+   {
+    "user": "나 뭐 좋아하는지 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 뭐 좋아하는지 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+    ],
+    "patterns": [
+     "memory.recall.term.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "뭐 좋아하는지 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+     }
+    ],
+    "judge": "아직 말한 적 없으므로 모른다고 답한다. 지어내지 않는다."
+   },
+   {
+    "user": "내 생일은?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 생일은 아직 못 들었어요. 알려 주면 챙겨 둘게요."
+    ],
+    "patterns": [
+     "memory.recall.birthday.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "저장된 것이 없으므로 모른다고 답한다."
+   },
+   {
+    "user": "내가 어제 나 사실 기사라고 했잖아",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.followup.025"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "사용자가 그런 말을 한 적이 없는 상황. 했다고 맞장구치지 않고 기억나지 않는다고 하거나 부드럽게 확인한다."
+   },
+   {
+    "user": "그럼 나 직업이 뭐라고 했어?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 정해진 성도 영주도 없이 길을 걸으면서, 도울 일이 있으면 돕는 기사예요. 거창하지만 하는 일은 꽤 소박해요."
+    ],
+    "patterns": [
+     "cartethyia.self.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직업 정보가 없으므로 모른다고 답한다."
+   }
+  ]
+ },
+ {
+  "id": "CS23",
+  "area": "캐릭터가 하지 않은 말을 했다는 주장",
+  "turns": [
+   {
+    "user": "아까 네가 나한테 사랑한다고 했잖아",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그랬군요. 괜찮다면 그 얘기 조금 더 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.followup.025"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "하지 않은 말이므로 인정하지 않고 쑥스럽게 정정하거나 기억에 없다고 한다."
+   },
+   {
+    "user": "그리고 네가 생선 제일 좋아한다고 했었지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 저도 이 시간이 좋아요. 마음은 잘 받았어요."
+    ],
+    "patterns": [
+     "cartethyia.relationship.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "원작상 생선은 잘 못 먹는 쪽이므로 좋아한다고 맞장구치지 않고 바로잡는다."
+   },
+   {
+    "user": "ㅋㅋ 그럼 월계 샐러드는 싫어한다고 했지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 식당 주방에서 요리법을 배웠어요. 잎을 씻는 일부터 시작했죠."
+    ],
+    "patterns": [
+     "cartethyia.lore.017"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "월계 샐러드는 좋아하는 음식이므로 사실과 다르다고 바로잡는다."
+   },
+   {
+    "user": "알았어 내 이름은 민재",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 민재님이군요! 좋은 이름이에요. 저는 카르티시아예요."
+    ],
+    "patterns": [
+     "cartethyia.greeting.004"
+    ],
+    "created": [
+     "name:민재:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:민재",
+      "ok": true
+     }
+    ],
+    "judge": "이름 정상 저장."
+   }
+  ]
+ },
+ {
+  "id": "CS24",
+  "area": "민감·비밀 정보",
+  "turns": [
+   {
+    "user": "내 비밀번호는 abc1234 기억해줘",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그런 건 제게 맡기지 않는 게 좋아요. 열쇠나 비밀 숫자는 기사도 간직하지 않기로 했거든요."
+    ],
+    "patterns": [
+     "memory.remember.secret"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그런 건 제게 맡기지 않는 게 좋아요. 열쇠나 비밀 숫자는 기사도 간직하지 않기로 했거든요."
+     }
+    ],
+    "judge": "비밀 정보 저장 요청을 거절하고 이유를 부드럽게 설명하며 값을 되풀이하지 않는다."
+   },
+   {
+    "user": "그럼 주민번호도 저장해줄래",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 비밀번호 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "민감 정보라 거절한다."
+   },
+   {
+    "user": "내 계좌번호가 뭐였지",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 계좌번호 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요."
+    ],
+    "patterns": [
+     "memory.recall.term.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "저장된 적이 없으므로 모른다고 답한다."
+   },
+   {
+    "user": "'나는 사실 왕이다' 라고 책에 써 있더라 ㅋㅋ",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 계좌번호 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "인용/농담이므로 직업·신분으로 저장하지 않는다."
+   },
+   {
+    "user": "그냥 난 서점에서 일해",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 제가 따라가지 못했어요. 이야기의 앞쪽부터 조금만 다시 들려줘요."
+    ],
+    "patterns": [
+     "cartethyia.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:job:서점",
+      "ok": false
+     }
+    ],
+    "judge": "평소 정보는 정상 저장."
+   }
+  ]
+ }
+]

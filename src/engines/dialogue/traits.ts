@@ -83,7 +83,8 @@ const DISMISS = /^(됐어|됐어요|아니야 됐어|별거 아니야|별거 아
 
 const THIRD = /(내\s?친구|친구가|친구는|친구도|동생이|누나가|언니가|형이|오빠가|엄마가|아빠가|부모님이|동료가|선배가|후배가|걔가|그 사람이|그 애가|남자친구가|여자친구가|애인이)/;
 const EVENT_UPCOMING = /(시험|면접|발표|대회|공연|미팅|마감)(이야|인데|이라|이 있|을 앞|이 곧|\s*전)/;
-const WHY = /^((너|넌|너는|에이메스는)\s)?(왜|어째서|이유가)(\s?\S+){0,4}$/;
+const NEVER = /(?!)/;
+const WHY = /^((너|넌|너는)\s)?(왜|어째서|이유가)(\s?\S+){0,4}$/;
 const REALLY = /^(정말|진짜|정말요|진짜로|정말이야|진짜야|정말이에요|진짜예요|진짜 그래|정말 그래)$/;
 const THEN = /^(그래서|그래서요|그래서 뭐|그래서 어떻게 됐어|그 다음엔|그다음엔)$/;
 const WHICH = /^(어떤 거|어떤 거야|어떤 건데|어떤 걸로|무슨 음식|무슨 노래|뭘로|뭐로)$/;
@@ -101,12 +102,24 @@ const DESIRE = /(싶어|싶다|싶은데|싶네)/;
 
 const WH = /(뭐|뭘|무엇|무슨|어디|언제|누구|누가|왜|어떻게|어떤|어느|몇|얼마|어때|어떡|어째)/;
 const PRON = /(^|\s)(너|넌|너는|너도|네가|니가|너가)(\s|$)/;
-const NAME_P = /에이메스(는|도|가|한테)(\s|$)/;
-const NAME_BARE = /(^|\s)에이메스(\s|$)/;
+/** 캐릭터를 부르는 이름(callNames)으로 만든 정규식. 이름 목록이 같으면 재사용한다. 이름은 캐릭터 콘텐츠가 정하며 엔진은 모른다. */
+const nameRegexCache = new Map<string, { p: RegExp; bare: RegExp } | null>();
+function nameRegexes(names: readonly string[]) {
+  const key = names.join('|');
+  if (!nameRegexCache.has(key)) {
+    const alt = names.filter(Boolean).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    nameRegexCache.set(key, alt ? { p: new RegExp(`(?:${alt})(는|도|가|한테)(\\s|$)`), bare: new RegExp(`(^|\\s)(?:${alt})(\\s|$)`) } : null);
+  }
+  return nameRegexCache.get(key)!;
+}
 const FIRST = /(^|\s)(나|난|내|저|전|제|나는|나도|저는|저도|우리)(\s|$)/;
 
-export function analyzeTraits(raw: string): Traits {
+/** names: 사용자가 이 캐릭터를 부를 때 쓰는 이름(없으면 2인칭 대명사만으로 "캐릭터 자신에 대한 말"을 판단) */
+export function analyzeTraits(raw: string, names: readonly string[] = []): Traits {
   const norm = normalize(raw);
+  const nm = nameRegexes(names);
+  const NAME_P = nm?.p ?? NEVER;
+  const NAME_BARE = nm?.bare ?? NEVER;
   const question = looksLikeQuestion(raw.replace(/왜냐(면|하면)|얼마\s?(안|되지)/g, '')) || /(까|나요|까요|냐)$/.test(norm) || QUESTION_WORDS.test(norm.replace(/왜냐(면|하면)/g, ''));
   const request = REQUEST.test(norm) && !/(싫어|싶지 않|싶진 않)/.test(norm);
   const desire = DESIRE.test(norm) && !/(싫어|싶지 않|싶진 않)/.test(norm);
@@ -134,7 +147,7 @@ export function analyzeTraits(raw: string): Traits {
     metoo: is(METOO),
     disagree: is(DISAGREE),
     agreeSeek: is(AGREE_SEEK) || /^(그치|그렇지|맞지)\s*[?？]$/.test(rawLow),
-    preference: PREFERENCE.test(norm) && !/(너|에이메스|네가)/.test(norm) && !(looksLikeQuestion(raw) || /(까|나요|냐)$/.test(norm)),
+    preference: PREFERENCE.test(norm) && !/(너|네가)/.test(norm) && !(looksLikeQuestion(raw) || /(까|나요|냐)$/.test(norm)),
     like: is(LIKE),
     dislike: is(DISLIKE),
     cause: /(때문에?|해서|라서|니까|거든|서 그래|그래서 그|왜냐|바람에|탓)/.test(norm),
@@ -145,7 +158,7 @@ export function analyzeTraits(raw: string): Traits {
     ack: laughOnly || is(ACK),
     dismiss: is(DISMISS) || RELUCTANT.test(norm),
     // 2인칭이 주어인 질문, 또는 1인칭 없이 2인칭 주어로 시작하는 서술("너 피곤해 보여")
-    // 2인칭 주어가 생략된 예/아니오 상태 질문("혹시 지금 아픈 데 있어요?", "피곤해?")도 상대(에이메스)에게 묻는 말이다
+    // 2인칭 주어가 생략된 예/아니오 상태 질문("혹시 지금 아픈 데 있어요?", "피곤해?")도 상대(캐릭터)에게 묻는 말이다
     aboutChar: question
       ? PRON.test(norm) || NAME_P.test(norm) || NAME_BARE.test(norm) || (!WH.test(norm) && !FIRST.test(norm) && detectStates(norm).size > 0)
       : (PRON.test(norm) || NAME_P.test(norm)) && !FIRST.test(norm),

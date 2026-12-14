@@ -236,15 +236,15 @@ describe('단체방·Mock 분리', () => {
     expect(t.debug).toBeUndefined();
   });
   it('단체방에서는 에이메스만 패턴 응답, 나머지는 Mock', () => {
-    const turns = chat('group', { participants: ['aemeath', 'cartethyia', 'hsin'] }).ask('안녕하세요');
-    expect(turns.map((t) => t.speakerId)).toEqual(['aemeath', 'cartethyia', 'hsin']);
+    const turns = chat('group', { participants: ['aemeath', 'lily', 'hsin'] }).ask('안녕하세요');
+    expect(turns.map((t) => t.speakerId)).toEqual(['aemeath', 'lily', 'hsin']);
     expect(turns[0]!.mock).toBe(false);
     expect(turns[0]!.patternId).toBeTruthy();
     expect(turns[1]!.mock).toBe(true);
     expect(turns[2]!.mock).toBe(true);
   });
   it('단체방에서는 개인 전용 패턴(위로)을 쓰지 않는다', () => {
-    const d = chat('group', { participants: ['aemeath', 'cartethyia'], targetId: 'aemeath' }).ask('너무 피곤해')[0]!.debug!;
+    const d = chat('group', { participants: ['aemeath', 'lily'], targetId: 'aemeath' }).ask('너무 피곤해')[0]!.debug!;
     expect(d.patternId).not.toBe('aemeath.comfort.001');
     expect(d.matchFailed).toBe(true);
   });

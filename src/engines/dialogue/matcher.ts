@@ -117,7 +117,7 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
   const act = detectAct(norm);
   const conds = pattern.conditions;
   // 에이메스 자신에 대한 말("너 피곤해?")은 사용자 상태 패턴이 받지 않는다. 에이메스 상태 패턴은 subj:char를 명시한다.
-  if (traits.aboutChar && !conds.includes('subj:char') && conds.some((c) => /^state:/.test(c))) return ban('말의 대상이 에이메스 자신(사용자 상태 패턴 제외)');
+  if (traits.aboutChar && !conds.includes('subj:char') && conds.some((c) => /^state:/.test(c))) return ban('말의 대상이 캐릭터 자신(사용자 상태 패턴 제외)');
   for (const cond of pattern.conditions) {
     const time = /^time:([a-z]+)/.exec(cond);
     const prevPattern = /^prev_pattern:(.+)$/.exec(cond);
@@ -140,7 +140,7 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
         out.statePos = Math.max(out.statePos, h?.last ?? -1);
       }
     } else if (cond === 'subj:char') {
-      if (!traits.aboutChar) return ban('조건: subj:char 불충족(에이메스 자신에 대한 말이 아님)');
+      if (!traits.aboutChar) return ban('조건: subj:char 불충족(캐릭터 자신에 대한 말이 아님)');
       contextHits++;
     } else if (recentPattern) {
       if (!ctx.recent?.some((id) => recentPattern[1]!.split('|').includes(id))) return ban('조건: recent_pattern 불충족');

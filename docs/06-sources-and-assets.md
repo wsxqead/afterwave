@@ -46,6 +46,8 @@
 | 릴리 | 릴리 / Lily / 莉莉 / リリー | 회절·권총·5성 | 신 연방, 영혼 열차 | 3.8 (2026-11-12) | 김이안 | 본명 Lily Grace(위키). 위키 본문 내 출시일 서술 불일치 |
 | 파수인 | 파수인 / Shorekeeper / 守岸人 / ショアキーパー | 회절·증폭기·5성 | 검은 해안 | 1.3 (2024-09-29) | 김보나 | 칭호 "Second Instance" |
 
+**카르티시아(Phase 5-1)**: 출처 S01~S09와 접근 실패 목록은 [research.md §14](../research/characters/cartethyia/research.md). 공식 원문 확인 0건, 위키(wiki.gg)·나무위키 미러는 도구 요약 경유. 이미지 4장은 기존 사용자 제공본을 그대로 사용(권리 미확인, Git 제외).
+
 **미확인**: 모든 항목의 공식 원문 대조, 공식 영상·소개 페이지 URL(캐릭터별), 카르티시아·파수인의 한국어 공식 소개문, 일본어·중국어 표기의 공식성. 캐릭터 연구 상세는 research/characters/, 이미지 조사는 [research/assets/image-survey.md](../research/assets/image-survey.md).
 
 ### 이전 기록 정정

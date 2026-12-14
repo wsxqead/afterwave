@@ -12,7 +12,19 @@ export const ORIGINAL_LINES = ['제가 당신의 자랑이었으면 좋겠어요
 export const COUNSELOR = /천천히|편하게|무리하지|같이 정리|스스로에게|심호흡|숨 한 번|충분히 쉬어|자신을 탓하지|괜찮아질 거예요|감정을 느끼는 건 자연/;
 
 /** 패턴 목록의 구조·품질 문제를 문장으로 모아 반환한다(빈 배열이면 문제 없음). all은 중복 검사 대상 전체. */
-export function lintPatterns(mine: DialoguePattern[], all: DialoguePattern[], opts: { requireBasisTag?: boolean } = {}): string[] {
+export interface LintOptions {
+  requireBasisTag?: boolean;
+  /** 기본 aemeath */
+  characterId?: string;
+  /** 그 캐릭터의 원작 대사 복제 검사 목록(기본: 에이메스) */
+  originalLines?: readonly string[];
+  /** 사용자에게 쓰면 안 되는 호칭 등 추가 금지어 */
+  banned?: readonly string[];
+}
+
+export function lintPatterns(mine: DialoguePattern[], all: DialoguePattern[], opts: LintOptions = {}): string[] {
+  const cid = opts.characterId ?? 'aemeath';
+  const originals = opts.originalLines ?? ORIGINAL_LINES;
   const errs: string[] = [];
   const idCount = new Map<string, number>();
   for (const p of all) idCount.set(p.id, (idCount.get(p.id) ?? 0) + 1);
@@ -41,8 +53,8 @@ export function lintPatterns(mine: DialoguePattern[], all: DialoguePattern[], op
   for (const p of mine) {
     const at = (m: string) => errs.push(`${p.id}: ${m}`);
     if ((idCount.get(p.id) ?? 0) > 1) at('ID 중복');
-    if (!/^aemeath\.[a-z-]+\.\d{3}$/.test(p.id) || p.id.split('.')[1] !== p.category) at('ID 형식/분류 불일치');
-    if (p.characterId !== 'aemeath') at('characterId');
+    if (!new RegExp('^' + cid + '\\.[a-z-]+\\.\\d{3}$').test(p.id) || p.id.split('.')[1] !== p.category) at('ID 형식/분류 불일치');
+    if (p.characterId !== cid) at('characterId');
     if (p.review !== 'draft') at('review는 draft여야 함');
     if (!p.intent) at('intent 없음');
     if (!p.inputExamples?.length) at('입력 예시 없음');
@@ -59,7 +71,8 @@ export function lintPatterns(mine: DialoguePattern[], all: DialoguePattern[], op
       for (const m of r.text.matchAll(/\{([^}]*)\}/g)) if (m[1] !== 'userName') at(`템플릿 변수 오류: ${m[0]}`);
       if (/당신/.test(r.text)) at(`"당신" 사용(사용자에게 쓰지 않는다): 「${r.text}」`);
       if (/기억해 둘게|잊지 않을게|저장해 둘게|기억할게/.test(r.text)) at(`기억 약속: 「${r.text}」`);
-      for (const line of ORIGINAL_LINES) if (r.text.includes(line)) at(`원작 대사 복제 의심: ${line}`);
+      for (const line of originals) if (r.text.includes(line)) at(`원작 대사 복제 의심: ${line}`);
+      for (const w of opts.banned ?? []) if (r.text.includes(w)) at(`금지어 "${w}": 「${r.text}」`);
     }
     if (p.conditions.some((c) => c.startsWith('group:')) && p.scope.direct) at('group 조건 패턴은 scope.direct=false여야 함');
   }

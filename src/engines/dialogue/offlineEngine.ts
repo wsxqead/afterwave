@@ -3,7 +3,7 @@ import type { DialoguePattern } from '@/types/characterData';
 import type { DialogueEngine, DialogueRequest, DialogueTurn } from './types';
 import { pickMockResponders } from './mockEngine';
 import { MATCH_THRESHOLD, rank, scorePattern, timeOfDay, type MatchContext } from './matcher';
-import { extractUserName, hasNegation, looksLikeQuestion, normalize } from './normalize';
+import { compact, extractUserName, hasNegation, looksLikeQuestion, normalize } from './normalize';
 import { analyzeTraits, endsWithPrompt, splitClauses } from './traits';
 import { reaskedSlot, withoutReask } from './reask';
 import { fallbackKind, type FallbackKind } from './fallback';
@@ -37,6 +37,11 @@ export function stripAddress(input: string, names: readonly string[]): string {
   return normalize(t).length >= 2 ? t.trim() : input;
 }
 
+const CLAIM = /(.{0,12}?)\s*['"“‘「](.{2,40}?)['"”’」]\s*(?:라고|이라고|고)\s*(?:했|말했|그랬|적었)/;
+/** 따옴표 없이 "너 ~한다고 했잖아" */
+const CLAIM_PLAIN = /^(.{0,12}?)\s*(?:아까|전에|예전에|분명히)?\s*(.{3,40}?)\s*(?:라고|이라고|다고|한다고|좋아한다고|싫어한다고)\s*(?:했|말했|그랬)/;
+const SELF_REF = /(?:^|\s)(?:너|넌|네가|니가|너는|너도)(?:\s|$)/;
+const compactText = (t: string) => normalize(t).replace(/\s+/g, '');
 const fillTemplate = (text: string, name: string | null) => text.replace(/\{userName\}/g, name ?? '');
 
 function pickResponse(
@@ -154,14 +159,26 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
     const evaluate = (input: string) => {
       const text = stripAddress(input, names);
       // 말의 대상(에이메스 자신인지)은 호칭을 떼기 전 입력으로 판단한다("에이메스 졸려?"는 에이메스에게 묻는 말)
-      const traits = { ...analyzeTraits(text), aboutChar: analyzeTraits(input).aboutChar };
+      const traits = { ...analyzeTraits(text, names), aboutChar: analyzeTraits(input, names).aboutChar };
       return rank(pool.map((p) => scorePattern(p, text, ctx, traits)));
     };
 
     let ranked = evaluate(raw);
     const notes: string[] = [];
+    // "○○가 '…'라고 했잖아": 캐릭터가 한 적 없는 말을 했다고 주장하면 수긍하지 않는다(실제로 한 말이면 일반 흐름)
+    if (tpl) {
+      const claim = CLAIM.exec(raw) ?? CLAIM_PLAIN.exec(raw);
+      if (claim && (SELF_REF.test(claim[1] ?? '') || (opts.callNames?.[speakerId] ?? []).some((n) => (claim[1] ?? '').includes(n)) || /^(너|네가|니가|넌)\s/.test(raw.trim()))) {
+        const quoted = compactText(claim[2]!);
+        const said = quoted.length >= 2 && mine.some((m) => compactText(m.text).includes(quoted));
+        if (!said) {
+          const t = templateTurn('claim.unsupported', {}, '캐릭터가 한 말이라는 사용자 주장을 지난 대화에서 찾을 수 없어 수긍하지 않음');
+          if (t) return t;
+        }
+      }
+    }
     // 생략·지시어 입력("너는?", "그것도 좋아해?")은 문맥으로 풀어 쓴 문장으로 다시 평가한다. 원문보다 낮거나 임계값 미만이면 쓰지 않는다.
-    const ell: Ellipsis | null = opts.legacy ? null : resolveEllipsis(raw, cctx, prior);
+    const ell: Ellipsis | null = opts.legacy ? null : resolveEllipsis(raw, cctx, prior, opts.callNames?.[speakerId] ?? []);
     if (ell?.kind === 'return' && tpl) {
       const fact = ell.subject;
       const t = templateTurn(fact ? 'ctx.return.fact' : 'ctx.return', { topic: ell.term ?? (ell.topic ? TOPICS[ell.topic].label : undefined), subject: fact ?? undefined }, '이전 주제로 복귀');
@@ -306,7 +323,12 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       const lastUserText = cctx.lastUser;
       if (tpl && !ell && lastUserText && raw.length <= 40 && prev?.patternId !== 'memory.ctx.continue') {
         const term = focusTerm(lastUserText, names);
-        if (term) {
+        // 직전 이야기와 무관한 새 질문(의문사가 있고 지시어도, 직전 중심 단어도 없음)은 이어 말하기로 보지 않는다
+        const anaphoric = /(^|\s)(그|그거|그것|그건|그게|그럼|그러면|그래서|거기|걔|아까|방금|이거|이건|저거)(\s|$|[은는이가도를을])/.test(raw);
+        const newTopicQuestion = looksLikeQuestion(raw) && !anaphoric && !(term && raw.includes(term));
+        // 짧은 이어 말하기·지시어 입력에만 쓴다(새 이야기를 억지로 직전 주제에 잇지 않는다)
+        const shortFollow = anaphoric || compact(normalize(raw)).length <= 9 || (!!term && raw.includes(term));
+        if (term && !newTopicQuestion && shortFollow) {
           const t = templateTurn('ctx.continue', { term }, `직전 이야기(「${lastUserText}」)의 중심 단어「${term}」를 짚어 이어 가기를 되물음`);
           if (t) return t;
         }
@@ -326,8 +348,8 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
         reason = 'fallback-low-score';
       }
       notes.push(`최고 점수 ${score.toFixed(2)} < 임계값 ${MATCH_THRESHOLD}`);
-      fbKind = fallbackKind(normalized, analyzeTraits(stripAddress(raw, names)), !!ctx.prev, looksLikeQuestion(raw));
-      fbKind = analyzeTraits(raw).aboutChar && looksLikeQuestion(raw) && fbKind === 'plain' ? 'char' : fbKind;
+      fbKind = fallbackKind(normalized, analyzeTraits(stripAddress(raw, names), names), !!ctx.prev, looksLikeQuestion(raw));
+      fbKind = analyzeTraits(raw, names).aboutChar && looksLikeQuestion(raw) && fbKind === 'plain' ? 'char' : fbKind;
       notes.push(`매칭 실패 종류: ${fbKind}`);
     }
 

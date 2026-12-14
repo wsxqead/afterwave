@@ -86,13 +86,15 @@ export interface Ellipsis {
 const bare = (raw: string) => raw.replace(/[~!?.,…ㅋㅎ\s]+$/g, '').replace(/^[,\s]+/, '').trim();
 
 /** 생략·지시어 입력을 감지하고 문맥으로 풀어쓴다. 새 주제가 분명한(생략이 아닌) 입력은 건드리지 않는다. */
-export function resolveEllipsis(raw: string, ctx: ConvContext, history: readonly ChatMessage[] = []): Ellipsis | null {
+export function resolveEllipsis(raw: string, ctx: ConvContext, history: readonly ChatMessage[] = [], callNames: readonly string[] = []): Ellipsis | null {
   const s = bare(raw);
   const topic = ctx.topics[0] ?? null;
   const fact = ctx.fact;
   const subj = fact && (fact.kind === 'like' || fact.kind === 'dislike' || fact.kind === 'hobby' || fact.kind === 'interest') ? fact.subject : null;
 
-  if (/^(?:그럼\s*|그러면\s*)?(?:너는|넌|너도|에이메스는|에이메스도|너는\s*어때|넌\s*어때|너는\s*어떠|너는요|너는\s*어떻게\s*생각해)$/.test(s)) {
+  const callAlt = callNames.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  const youToo = new RegExp(`^(?:그럼\\s*|그러면\\s*)?(?:너는|넌|너도${callAlt ? `|(?:${callAlt})(?:는|도)` : ''}|너는\\s*어때|넌\\s*어때|너는\\s*어떠|너는요|너는\\s*어떻게\\s*생각해)$`);
+  if (youToo.test(s)) {
     let resolved: string | null = null;
     if (fact && subj) resolved = fact.kind === 'dislike' ? `너는 ${subj} 싫어해?` : `너는 ${subj} 좋아해?`;
     else if (ctx.state && STATE_ASK[ctx.state]) resolved = `너는 ${STATE_ASK[ctx.state]}?`;

@@ -56,7 +56,7 @@ describe('에이메스 패턴 500개 (draft-500.json)', () => {
   });
   it('앱의 에이메스 콘텐츠는 draft-500 하나뿐이고 과거 파일(30·100·250)이 로딩되지 않는다', () => {
     expect(PATTERN_CONTENT.aemeath).toHaveLength(500);
-    expect(Object.keys(PATTERN_CONTENT)).toEqual(['aemeath']);
+    expect(Object.keys(PATTERN_CONTENT)).toEqual(['aemeath', 'cartethyia']);
     const src = require('node:fs').readFileSync('src/engines/dialogue/content.ts', 'utf8');
     expect(src).toContain('draft-500.json');
     expect(src).not.toMatch(/draft-(30|100|250)\.json/);

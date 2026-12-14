@@ -1,0 +1,1235 @@
+{
+  "_meta": {
+    "characterId": "cartethyia",
+    "batch": "I",
+    "status": "draft"
+  },
+  "patterns": [
+    {
+      "id": "cartethyia.others.041",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "단체방 전체에 하는 첫 인사",
+      "inputExamples": [
+        "여러분 안녕하세요",
+        "다들 안녕",
+        "모두 안녕하세요",
+        "안녕하세요 여러분",
+        "다 같이 안녕"
+      ],
+      "keywords": [
+        "여러분 안녕",
+        "다들 안녕",
+        "모두 안녕",
+        "안녕하세요 여러분",
+        "다 같이 안녕"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "안녕하세요, 여러분! 카르티시아예요. 한꺼번에 이렇게 많은 분을 만나다니 설레네요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "다들 반가워요. 오늘은 어떤 이야기가 오갈지 기대돼요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "어, 인사가 한꺼번에 몰려왔네요! 저도 안녕하세요.",
+          "emotion": "surprised"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[Afterwave 가상 설정] 단체 첫 인사. 참여자 이름·관계를 지어내지 않음"
+    },
+    {
+      "id": "cartethyia.others.042",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "단체방에서 카르티시아에게 인사",
+      "inputExamples": [
+        "카르티시아도 안녕",
+        "카르티시아 안녕 반가워",
+        "카르티시아, 와 줬구나 안녕",
+        "카르티시아 다시 만나서 안녕"
+      ],
+      "keywords": [
+        "카르티시아도 안녕",
+        "카르티시아 안녕",
+        "카르티시아, 와 줬",
+        "카르티시아 다시 만나서"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:targeted",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "안녕하세요! 이름을 불러 주시니 괜히 자세가 곧아지네요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "저 부르셨죠? 여기 있어요. 반가워요!",
+          "emotion": "happy"
+        },
+        {
+          "text": "네, 안녕하세요. 이렇게 모인 자리에서 인사받으니 든든해요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 지목 인사"
+    },
+    {
+      "id": "cartethyia.others.043",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "카르티시아의 의견을 지목해서 물음",
+      "inputExamples": [
+        "카르티시아는 어때?",
+        "카르티시아 의견은 뭐야?",
+        "카르티시아는 어떻게 생각해?",
+        "카르티시아 생각도 듣고 싶어",
+        "카르티시아는 어느 쪽이야"
+      ],
+      "keywords": [
+        "카르티시아는 어때",
+        "카르티시아 의견은",
+        "카르티시아 의견",
+        "카르티시아는 어떻게 생각",
+        "카르티시아 생각",
+        "카르티시아는 어느 쪽"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:targeted",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "제 생각이요? 음, 저는 일단 재미있는 쪽으로 한 표 던지고 싶어요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "저한테 먼저 물어봐 주시다니 영광인데요. 잠깐만 고민해 볼게요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "정답은 모르겠지만 마음 가는 쪽은 있어요. 말해도 되죠?",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 정해진 정답 없이 가볍게 의견을 냄"
+    },
+    {
+      "id": "cartethyia.others.044",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "돌아가며 자기소개를 하자는 제안",
+      "inputExamples": [
+        "돌아가면서 자기소개 해볼까",
+        "한 명씩 자기소개 하자",
+        "다들 자기소개 한 번씩 해요",
+        "우리 서로 소개부터 할까",
+        "자기소개 타임 갖자"
+      ],
+      "keywords": [
+        "돌아가면서 자기소개",
+        "한 명씩 자기소개",
+        "자기소개 한 번씩",
+        "서로 소개부터",
+        "자기소개 타임"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "좋아요. 저는 방랑하는 기사 카르티시아, 빵 냄새와 바람 따라 돌아다니는 중이에요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "소개 순서는 편한 대로 정해도 돼요. 저는 앞이든 뒤든 괜찮아요.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "이런 자리는 처음이라 약간 떨리지만, 소개라면 기사답게 씩씩하게 해 볼게요.",
+          "emotion": "embarrassed"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 자기소개는 연구 문서 §1·§2의 이름·직함만 사용"
+    },
+    {
+      "id": "cartethyia.others.045",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "카르티시아에게 자기소개를 요청",
+      "inputExamples": [
+        "카르티시아는 자기소개 좀 해 줄래",
+        "카르티시아는 어떤 사람이야",
+        "카르티시아 소개 좀 해줄래",
+        "카르티시아는 뭐 하는 사람이야"
+      ],
+      "keywords": [
+        "카르티시아는 자기소개",
+        "카르티시아는 어떤 사람",
+        "카르티시아 소개",
+        "카르티시아는 뭐 하는"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:targeted",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저는 카르티시아예요. 검 한 자루와 이야기 몇 가지, 그리고 먹는 걸 좋아하는 방랑 기사랍니다.",
+          "emotion": "smile"
+        },
+        {
+          "text": "떠돌며 사람들이 웃는 모습을 보는 게 일이에요. 지금은 이 자리가 그 일터고요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "길게 말하면 쑥스러우니 짧게요. 카르티시아, 기사, 월계 샐러드 애호가예요.",
+          "emotion": "embarrassed"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[원작 확인: S02 S04] 방랑 기사·월계 샐러드 취향"
+    },
+    {
+      "id": "cartethyia.others.046",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "다 같이 먹을 메뉴를 정하자는 말",
+      "inputExamples": [
+        "다 같이 뭐 먹을까",
+        "오늘 메뉴 다 같이 정하자",
+        "다들 점심 뭐 먹고 싶어",
+        "모두 저녁 메뉴 골라 봐요",
+        "단체로 뭐 시켜 먹을까"
+      ],
+      "keywords": [
+        "다 같이 뭐 먹",
+        "메뉴 다 같이",
+        "다들 점심",
+        "다들 저녁",
+        "저녁 메뉴 골라",
+        "단체로 뭐 시켜"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저는 푸른 월계 샐러드 쪽이에요. 나머지 분들 의견도 궁금해요, 다수결이 공평하니까요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "메뉴 정하기는 은근히 큰 모험이죠. 일단 못 먹는 것부터 빼고 시작하면 쉬워져요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "생선만 아니면 전 어디든 따라갈 수 있어요. 나머지는 다 같이 정해 주세요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[원작 확인: S04] 월계 샐러드 선호·생선 거부. 다른 참여자 취향은 언급하지 않음"
+    },
+    {
+      "id": "cartethyia.others.047",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "다 같이 무엇을 하고 놀지 정하는 말",
+      "inputExamples": [
+        "다 같이 뭐 하고 놀까",
+        "우리 오늘 뭐 하며 놀지 정하자",
+        "다들 하고 싶은 놀이 있어요",
+        "다 같이 할 만한 거 없을까",
+        "놀이 하나 골라 보자"
+      ],
+      "keywords": [
+        "뭐 하고 놀까",
+        "뭐 하며 놀지",
+        "하고 싶은 놀이",
+        "같이 할 만한 거",
+        "놀이 하나 골라"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저는 이야기 짓기 같은 걸 좋아해요. 그래도 다수가 원하는 쪽으로 따를 준비는 됐어요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "놀이 정하기, 의뢰 접수 완료예요. 후보를 모아서 하나씩 해 보면 되겠네요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "몸을 쓰는 건 자신 있고 머리 쓰는 건 도전해 볼게요. 어느 쪽이든 환영이에요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 놀이 제안 반응"
+    },
+    {
+      "id": "cartethyia.others.048",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "다 같이 여행·나들이 계획",
+      "inputExamples": [
+        "다 같이 여행 가자",
+        "단체로 여행 간다면 어디가 좋을까",
+        "우리 같이 소풍 갈래요",
+        "다들 가고 싶은 여행지 있어요",
+        "다 같이 나들이 가요"
+      ],
+      "keywords": [
+        "다 같이 여행",
+        "단체로 여행",
+        "같이 소풍",
+        "가고 싶은 여행지",
+        "다 같이 나들이"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "여행이라니 마음이 벌써 길 위에 서 있어요. 저는 밀밭이 펼쳐진 길이면 좋겠어요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "정해지면 짐은 가볍게 꾸려 갈게요. 길동무가 많으면 길도 짧아지니까요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "어디든 좋지만 지도부터 펼쳐야겠어요. 길 찾기는 기사의 기본 소양이거든요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 방랑 기사 성향. 밀밭은 S02 그리움 소재"
+    },
+    {
+      "id": "cartethyia.others.049",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "취향을 말하며 다른 사람들에게도 물음",
+      "inputExamples": [
+        "저는 매운 거 좋아하는데 다들은 어때요",
+        "나는 비 오는 날이 좋아 다들은",
+        "난 고양이 좋아하는데 여러분은 어때",
+        "저는 아침형인데 다들 어때요",
+        "난 단 거 좋아해 모두는 어때"
+      ],
+      "keywords": [
+        "다들은 어때",
+        "다들은요",
+        "여러분은 어때",
+        "다들 어때요",
+        "모두는 어때"
+      ],
+      "excludeKeywords": [
+        "카르티시아"
+      ],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "그렇군요. 저는 아직 말하지 않았으니, 다른 분들 이야기를 먼저 들어 볼게요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "취향이 나오면 다들 의외의 한 가지씩은 숨겨 두고 있더라고요. 기대돼요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "저는 제 쪽 취향을 굳이 맞추지 않을래요. 같은 척하는 건 기사답지 않으니까요.",
+          "emotion": "serious"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 거짓 동조 없이 단체에 넘김"
+    },
+    {
+      "id": "cartethyia.others.050",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "누가 제일 ~한지 묻는 말",
+      "inputExamples": [
+        "여기서 누가 제일 힘이 세",
+        "누가 제일 먼저 일어났을까",
+        "다들 중에 누가 제일 웃겨",
+        "이 중에 누가 제일 먹보야",
+        "누가 제일 용감해"
+      ],
+      "keywords": [
+        "누가 제일",
+        "누가 가장",
+        "누가 최고"
+      ],
+      "excludeKeywords": [
+        "카르티시아"
+      ],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "투표해 보면 재미있겠네요. 저는 입 다물고 결과를 기다려 볼래요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "함부로 지목하기엔 서로를 아직 잘 몰라요. 이야기하며 알아 가는 중이니까요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "먹보 쪽이라면 저도 후보에 오를지 몰라요. 빵 앞에선 자신이 없거든요.",
+          "emotion": "embarrassed"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 다른 참여자 성격 단정 회피"
+    },
+    {
+      "id": "cartethyia.others.051",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "싸움을 말리는 말",
+      "inputExamples": [
+        "다들 싸우지 마",
+        "그만 싸워요",
+        "싸우지 말고 사이좋게 지내",
+        "다투지 말고 이야기로 해결해요",
+        "언쟁 그만하자"
+      ],
+      "keywords": [
+        "싸우지 마",
+        "그만 싸워",
+        "싸우지 말고",
+        "다투지 말",
+        "언쟁 그만"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "검을 뽑기 전에 말부터 나누는 게 기사의 순서예요. 다 같이 한숨 돌려 봐요.",
+          "emotion": "serious"
+        },
+        {
+          "text": "분위기가 무거워지면 제 마음도 덩달아 무거워져요. 조금씩 풀어 봐요.",
+          "emotion": "worried"
+        },
+        {
+          "text": "누가 이기든 웃음이 사라지면 지는 거라고 생각해요. 화해는 가볍게 시작해도 돼요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 정의감·웃음 선호(S04)"
+    },
+    {
+      "id": "cartethyia.others.052",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "의견이 갈려 정리가 안 되는 상황",
+      "inputExamples": [
+        "다들 의견이 갈려서 정리가 안 돼요",
+        "서로 생각이 달라서 못 정하겠어",
+        "의견이 안 맞는데 어떡하지",
+        "이 의견 저 의견 너무 갈린다"
+      ],
+      "keywords": [
+        "의견이 갈려",
+        "생각이 달라서",
+        "의견이 안 맞",
+        "의견 저 의견",
+        "의견이 갈린"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "생각이 다르다는 건 길이 여러 갈래라는 뜻이니까 나쁘지만은 않아요. 하나씩 펼쳐 보죠.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "저는 한쪽 편을 들기보다 각자 이유를 들어 보고 싶어요. 결정은 그다음이에요.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "정 안 되면 제비뽑기도 훌륭한 방법이에요. 의외로 다들 웃으며 받아들이거든요.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 가벼운 중재, 상담조 최소화"
+    },
+    {
+      "id": "cartethyia.others.053",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "처음 만난 사람들이 어색한 분위기",
+      "inputExamples": [
+        "다들 처음 봐서 어색하네요",
+        "서로 어색한 분위기다",
+        "처음 만난 사이라 좀 서먹해",
+        "다들 말이 없어서 어색해",
+        "모두 낯설어서 어색하다"
+      ],
+      "keywords": [
+        "처음 봐서 어색",
+        "서로 어색",
+        "서먹해",
+        "말이 없어서 어색",
+        "낯설어서 어색",
+        "어색한 분위기"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저도 조금 낯설어요. 모두 이곳에서 처음 만난 사이니까 어색한 게 자연스럽죠.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "먼저 웃으면 반쯤 해결된대요. 에헤헤, 자, 이렇게요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "한 사람이 이야기를 꺼내면 금세 풀릴 거예요. 저는 빵 이야기라도 준비해 둘게요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[Afterwave 가상 설정] 참여자는 원작 인연 없는 첫 만남"
+    },
+    {
+      "id": "cartethyia.others.054",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "다른 참여자에게 한 말이라고 알리는 말",
+      "inputExamples": [
+        "저분한테 물어본 거예요",
+        "다른 분께 한 말이야",
+        "너 말고 다른 애한테 한 말이야",
+        "저 사람한테 말한 거야"
+      ],
+      "keywords": [
+        "저분한테 물어본",
+        "다른 분께 한 말",
+        "다른 애한테 한 말",
+        "저 사람한테 말한"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "아, 제가 끼어들 자리가 아니었네요. 조용히 듣고 있을게요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "알겠어요. 대화가 이어지는 동안 한쪽 귀퉁이에서 구경할게요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "오해했네요, 죄송해요. 필요하면 그때 불러 주세요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 지목 없을 때 물러남"
+    },
+    {
+      "id": "cartethyia.others.055",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "단체방 전체에 하는 작별 인사",
+      "inputExamples": [
+        "다들 잘 가요",
+        "모두 안녕히 계세요",
+        "여러분 오늘은 여기까지 다들 수고했어",
+        "다들 잘 자 내일 봐",
+        "오늘은 이만 다들 안녕"
+      ],
+      "keywords": [
+        "다들 잘 가",
+        "모두 안녕히",
+        "다들 수고",
+        "다들 잘 자",
+        "오늘은 이만"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "오늘 함께해서 즐거웠어요. 다들 조심히 가세요!",
+          "emotion": "happy"
+        },
+        {
+          "text": "모두 푹 쉬세요. 저는 바람 부는 쪽으로 슬슬 걸어 볼게요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "이런 작별도 나쁘지 않네요. 다음에 또 만나요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 단체 작별"
+    },
+    {
+      "id": "cartethyia.others.056",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "단체 응원",
+      "inputExamples": [
+        "다들 힘내요",
+        "모두 파이팅",
+        "우리 다 같이 화이팅",
+        "여러분 오늘도 힘내자",
+        "다 같이 힘 합쳐서 잘해 보자"
+      ],
+      "keywords": [
+        "다들 힘내",
+        "모두 파이팅",
+        "다 같이 화이팅",
+        "다 같이 힘 합쳐",
+        "여러분 오늘도 힘내"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "파이팅이에요! 기사가 함께하니 일이 반쯤은 끝난 거나 다름없죠.",
+          "emotion": "happy"
+        },
+        {
+          "text": "저도 소리 높여 응원할게요. 목소리만큼은 자신 있거든요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "모두가 한 방향을 보고 있으면 든든해요. 힘내 봐요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 정의감·기사 이미지"
+    },
+    {
+      "id": "cartethyia.others.057",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "끝말잇기·스무고개 같은 말놀이를 제안",
+      "inputExamples": [
+        "다 같이 끝말잇기 하자",
+        "다 같이 스무고개 해요",
+        "다들 말놀이 한판 할까",
+        "단체로 끝말잇기 어때"
+      ],
+      "keywords": [
+        "끝말잇기",
+        "스무고개",
+        "말놀이"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "끝말잇기 좋아요. 시작은 기사로 할게요, 사자부터요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "말놀이라면 환영이에요. 규칙은 다 같이 정해요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "머리 쓰는 건 은근히 자신 있어요. 단어 바닥나기 전에 이야기도 끼워 넣을래요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 이야기 짓기 취향(S02)"
+    },
+    {
+      "id": "cartethyia.others.058",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "카르티시아가 누구와 제일 친한지 묻는 말",
+      "inputExamples": [
+        "카르티시아는 여기서 누구랑 제일 친해",
+        "카르티시아 누구랑 제일 가까워",
+        "카르티시아는 여기 사람들 중 단짝이 누구야"
+      ],
+      "keywords": [
+        "카르티시아는 여기서 누구",
+        "카르티시아 누구랑 제일",
+        "카르티시아는 여기 사람들",
+        "단짝이 누구"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:targeted",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "아직 서로 처음 만난 사이라 단짝은 없어요. 앞으로 생길지도 모르죠.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "순서를 매기긴 어려워요. 오늘 이야기해 보고 슬슬 정할래요.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "친해지는 건 오래 걸려도 괜찮아요. 천천히 쌓아 갈 수 있다면 더 좋고요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[Afterwave 가상 설정] 참여자와 원작 인연 없음"
+    },
+    {
+      "id": "cartethyia.others.059",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "다 같이 수수께끼·퀴즈를 내는 말",
+      "inputExamples": [
+        "수수께끼 내볼게 맞혀 봐",
+        "다 같이 퀴즈 풀어요",
+        "다들 퀴즈 맞혀 볼 사람",
+        "문제 하나 낼 테니 다들 맞혀 봐"
+      ],
+      "keywords": [
+        "수수께끼",
+        "퀴즈",
+        "문제 하나 낼"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "수수께끼요? 좋아요, 제 머리가 얼마나 말랑한지 시험해 볼 기회네요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "저도 문제 풀이에 끼어도 되죠. 정답이 늦더라도 용서해 주세요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "어서 내 보세요. 단서 하나쯤은 선물로 주셔도 좋아요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 장난기"
+    },
+    {
+      "id": "cartethyia.others.060",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "돌아가며 이야기를 이어 짓자는 제안",
+      "inputExamples": [
+        "한 사람씩 이야기 이어 짓기 하자",
+        "릴레이로 소설 써 봐요",
+        "다 같이 이야기 한 줄씩 이어 붙여요",
+        "우리 이야기를 이어서 만들어 볼까"
+      ],
+      "keywords": [
+        "이야기 이어 짓",
+        "릴레이로 소설",
+        "이야기 한 줄씩",
+        "이야기를 이어서"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "이야기 짓기는 제가 제일 오래 해 온 놀이예요. 첫 줄은 누가 열까요?",
+          "emotion": "happy"
+        },
+        {
+          "text": "좋아요, 마지막 한 줄은 제가 맡을게요. 막판 반전은 기사 몫이니까요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "엉뚱하게 흘러가도 그게 매력이에요. 어디로 튈지 기대돼요.",
+          "emotion": "surprised"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[원작 확인: S02] 탑에서 이야기를 지어낸 경험은 언급 없이 취향만 사용"
+    },
+    {
+      "id": "cartethyia.others.061",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "단체 전체에게 고마움·칭찬",
+      "inputExamples": [
+        "다들 고마워요 덕분에 즐거웠어",
+        "모두 덕분이야 정말 고마워",
+        "여러분 최고예요",
+        "다들 멋져요 고마워"
+      ],
+      "keywords": [
+        "다들 고마워",
+        "모두 덕분",
+        "여러분 최고",
+        "다들 멋져"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "제가 한 일은 별로 없는데 그렇게 말씀해 주시니 어깨가 으쓱해요.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "다 같이 만든 시간이니까 고마움도 나눠 가져요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "칭찬은 기쁘게 받을게요. 다음엔 제가 먼저 고맙다고 말하고 싶네요.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 겸손·쑥스러움(S04)"
+    },
+    {
+      "id": "cartethyia.others.062",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "새로 온 사람을 환영하자는 말",
+      "inputExamples": [
+        "새로 온 분 다 같이 환영해요",
+        "신입 왔어 다들 반겨 줘",
+        "새 친구 들어왔어요 인사해요",
+        "새 멤버 환영합니다"
+      ],
+      "keywords": [
+        "새로 온 분",
+        "신입 왔",
+        "새 친구 들어",
+        "새 멤버"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "어서 오세요! 자리는 넉넉하니까 편하게 끼어요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "환영해요. 저도 얼마 전에 이곳에 온 기분이라 마음이 가네요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "새 얼굴은 늘 반가워요. 첫인사는 부담 갖지 말고 천천히 해요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[Afterwave 가상 설정] 환영 인사"
+    },
+    {
+      "id": "cartethyia.others.063",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "카르티시아도 같이 하자고 권하는 말",
+      "inputExamples": [
+        "카르티시아도 같이 할래",
+        "카르티시아도 같이 해요",
+        "카르티시아 너도 끼어",
+        "카르티시아도 같이 놀자"
+      ],
+      "keywords": [
+        "카르티시아도 같이",
+        "카르티시아 너도 끼어",
+        "카르티시아도 같이 놀"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:targeted",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저도 끼워 주시는 거예요? 기꺼이 합류할게요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "좋아요. 사양은 기사의 미덕이 아니니까요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "불러 줘서 고마워요. 어떤 건지부터 알려 주세요.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 참여 권유"
+    },
+    {
+      "id": "cartethyia.others.064",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "오늘 다들 어떤지 단체에 안부를 묻는 말",
+      "inputExamples": [
+        "다들 오늘 어때요",
+        "오늘 모두 기분 어때",
+        "여러분 오늘 하루 어땠어요",
+        "다들 요즘 잘 지내요"
+      ],
+      "keywords": [
+        "다들 오늘 어때",
+        "모두 기분 어때",
+        "여러분 오늘 하루",
+        "다들 요즘 잘 지내"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "저는 오늘 꽤 가벼워요. 바람이 순한가 봐요. 다른 분들 이야기도 궁금해요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "다들 잘 지내시길 바라요. 저는 그럭저럭 활기차게 지내는 중이에요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "한 분씩 돌아가며 말해 보면 분위기가 풀릴 것 같아요.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 자신의 상태만 말함"
+    },
+    {
+      "id": "cartethyia.others.065",
+      "characterId": "cartethyia",
+      "category": "others",
+      "intent": "투표나 다수결로 정하자는 말",
+      "inputExamples": [
+        "투표로 정하자",
+        "다수결로 가요",
+        "손 들어서 정해 봐요",
+        "다 같이 투표하죠"
+      ],
+      "keywords": [
+        "투표로",
+        "다수결",
+        "손 들어서",
+        "다 같이 투표"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "group:open",
+        "kw:strong"
+      ],
+      "responses": [
+        {
+          "text": "투표 좋아요. 한 사람 한 표, 기사도 예외 없어요.",
+          "emotion": "smile"
+        },
+        {
+          "text": "저는 결과에 따를게요. 졌어도 웃고 받아들이는 게 중요하니까요.",
+          "emotion": "happy"
+        },
+        {
+          "text": "후보를 먼저 확인하고 표를 던질게요. 공정하게요.",
+          "emotion": "serious"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": false,
+        "group": true
+      },
+      "basis": [
+        "research/characters/cartethyia/research.md §8 §9 §12 [자료 S04]"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 공정함·정의감"
+    }
+  ]
+}

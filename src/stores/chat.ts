@@ -3,7 +3,7 @@ import type { ChatMessage, Conversation, ViewMode } from '@/types';
 import { persist } from '@/storage/writer';
 import { getActiveCharacter } from '@/features/characters';
 import { isValidGroupSize } from '@/features/chat/policy';
-import { appEngine, typingDelay, type DialogueEngine } from '@/engines/dialogue';
+import { appEngine, CALL_NAMES, typingDelay, type DialogueEngine } from '@/engines/dialogue';
 import { processUserMessage } from '@/memory/manager';
 import type { MemoryEvent } from '@/memory/types';
 import { DEFAULT_NICKNAME, useSettings } from './settings';
@@ -198,6 +198,7 @@ export const useChat = create<ChatState>((set, get) => {
         conv,
         prevUser: prevUser ? { id: prevUser.id, text: prevUser.text } : undefined,
         autoSave: useSettings.getState().memoryAutoSave,
+        callNames: conv.participantIds.flatMap((pid) => CALL_NAMES[pid] ?? []),
         memories: mem.memories,
         pending: mem.pending,
         newId: () => uid('mem'),

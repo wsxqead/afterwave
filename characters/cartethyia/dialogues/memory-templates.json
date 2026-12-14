@@ -1,0 +1,160 @@
+{
+  "_meta": {
+    "characterId": "cartethyia",
+    "status": "draft",
+    "schema": 1,
+    "note": "기억·문맥 응답 템플릿(Phase 5-1). 대화 패턴과 별개의 캐릭터 데이터(패턴 수에 불포함). 엔진은 키만 알고 문장은 여기에 있다. {slot}은 값이 있을 때만 선택되고 {slot|은는}처럼 조사를 자동으로 붙인다(은는·이가·을를·과와·이라·으로·에). 카르티시아의 어조(해요체, 기사·바람·빵 비유, 쑥스러움)로 새로 썼고 에이메스 템플릿과 문장·비유를 공유하지 않는다. 원작 보이스를 복제하지 않았다(research/characters/cartethyia/speech-analysis.md).",
+    "slots": "value subject list previous when title topic term kindLabel to"
+  },
+  "templates": {
+    "remember.ok": [
+      { "text": "맡겨 주세요. {value}, 제 이야기책에 적어 둘게요.", "emotion": "smile" },
+      { "text": "알겠어요. {value} 말이죠? 검자루만큼 단단히 쥐고 있을게요.", "emotion": "happy" }
+    ],
+    "remember.empty": [
+      { "text": "적어 두겠다고 큰소리부터 쳤는데, 무엇을 적을지 아직 못 들었어요. 한 번만 다시 말해 줄래요?", "emotion": "embarrassed" }
+    ],
+    "remember.secret": [
+      { "text": "그런 건 제게 맡기지 않는 게 좋아요. 열쇠나 비밀 숫자는 기사도 간직하지 않기로 했거든요.", "emotion": "serious" }
+    ],
+    "forget.ok": [
+      { "text": "알겠어요, {value} 얘기는 이야기책에서 지울게요.", "emotion": "neutral" },
+      { "text": "네, {value} 부분은 바람에 날려 보냈어요. 필요하면 또 말해 줘요.", "emotion": "smile" }
+    ],
+    "forget.none": [
+      { "text": "지울 만한 이야기가 눈에 안 띄어요. 어느 쪽을 말하는 건지 알려 줄래요?", "emotion": "thoughtful" }
+    ],
+    "forget.ambiguous": [
+      { "text": "{list} 중에 어느 쪽인지 헷갈려요. 지울 걸 하나만 짚어 줘요.", "emotion": "thoughtful" }
+    ],
+    "correct.ok": [
+      { "text": "아, 제가 잘못 적었군요. {subject|은는} {value|으로} 고쳐 둘게요.", "emotion": "embarrassed" },
+      { "text": "알려 줘서 다행이에요. {value|으로} 바로잡을게요.", "emotion": "smile" }
+    ],
+    "correct.switch": [
+      { "text": "그렇군요, {subject|은는} {value} 쪽으로 고쳐 적을게요. 사람 마음은 계절처럼 바뀌는 법이니까요.", "emotion": "smile" }
+    ],
+    "correct.past": [
+      { "text": "예전과는 달라졌군요. 이제는 {value|이가} 더 좋은 쪽이라고 적어 둘게요.", "emotion": "smile" }
+    ],
+    "confirm.ask": [
+      { "text": "{previous|이라}고 적혀 있는데, {value|으로} 바꿀까요? 확인부터 하고 싶어요.", "emotion": "thoughtful" }
+    ],
+    "confirm.ask.switch": [
+      { "text": "{subject|은는} {previous} 쪽이라고 적혀 있어요. {to} 쪽으로 바꿀까요?", "emotion": "thoughtful" }
+    ],
+    "confirm.applied": [
+      { "text": "좋아요, {value|으로} 고쳐 둘게요.", "emotion": "smile" }
+    ],
+    "confirm.declined": [
+      { "text": "알겠어요, 원래대로 둘게요. 확인하길 잘했네요.", "emotion": "neutral" }
+    ],
+    "saved.name": [
+      { "text": "{value}님이군요! 그 이름으로 부를게요. 저는 카르티시아예요.", "emotion": "happy" }
+    ],
+    "saved.nickname": [
+      { "text": "{value}라고 부르면 되죠? 알겠어요, 그렇게 부를게요.", "emotion": "smile" }
+    ],
+    "saved.birthday": [
+      { "text": "{value|이가} 생일이군요. 그날은 제 몫의 축하를 준비해 둘게요.", "emotion": "happy" }
+    ],
+    "saved.like": [
+      { "text": "{subject|을를} 좋아하는군요. 좋아하는 게 분명한 사람은 이야기하기 즐거워요.", "emotion": "smile" },
+      { "text": "{subject|이가} 취향이시군요. 알아 둘게요!", "emotion": "happy" }
+    ],
+    "saved.dislike": [
+      { "text": "{subject|은는} 영 별로군요. 저한테도 손이 먼저 물러나는 게 있어서 그 기분 알 것 같아요.", "emotion": "smile" }
+    ],
+    "saved.hobby": [
+      { "text": "{subject|이가} 취미군요! 이야깃거리가 많겠어요.", "emotion": "happy" }
+    ],
+    "saved.interest": [
+      { "text": "요즘 {subject|에} 마음이 가 있군요. 어떤 점이 끌려요?", "emotion": "smile" }
+    ],
+    "saved.job": [
+      { "text": "{value}라니, 멋진 일이에요. 적어 둘게요.", "emotion": "smile" }
+    ],
+    "saved.school": [
+      { "text": "{value}에 다니는군요. 알아 둘게요.", "emotion": "smile" }
+    ],
+    "saved.schedule": [
+      { "text": "{when} {title|이가} 있군요. 그날은 마음속으로 응원할게요!", "emotion": "smile" }
+    ],
+    "saved.plan": [
+      { "text": "{when} {title}이라니, 설레는 일정이네요. 적어 둘게요.", "emotion": "happy" }
+    ],
+    "saved.duplicate": [
+      { "text": "{subject} 얘기는 이미 이야기책에 있어요. 정말 마음에 드는 모양이네요.", "emotion": "smile" }
+    ],
+    "ack.birthday": [{ "text": "생일은 책에 적어 둘게요.", "emotion": "smile" }],
+    "ack.schedule": [{ "text": "그 일정도 적어 둘게요.", "emotion": "smile" }],
+    "ack.plan": [{ "text": "그 계획도 적어 둘게요.", "emotion": "smile" }],
+    "recall.name.found": [{ "text": "{value}님이라고 적혀 있어요. 맞죠?", "emotion": "smile" }],
+    "recall.name.none": [{ "text": "아직 이름을 못 들었어요. 뭐라고 불러야 할까요?", "emotion": "thoughtful" }],
+    "recall.birthday.found": [{ "text": "{value|이라}고 하셨어요. 책에 또박또박 적혀 있어요.", "emotion": "happy" }],
+    "recall.birthday.none": [{ "text": "생일은 아직 못 들었어요. 알려 주면 챙겨 둘게요.", "emotion": "thoughtful" }],
+    "recall.likes.found": [{ "text": "{list|을를} 좋아한다고 하셨어요. 제대로 적었죠?", "emotion": "smile" }],
+    "recall.likes.none": [{ "text": "좋아하는 건 아직 못 들었어요. 어떤 걸 좋아해요?", "emotion": "thoughtful" }],
+    "recall.dislikes.found": [{ "text": "{list|은는} 별로라고 하셨어요. 기억하고 있어요.", "emotion": "neutral" }],
+    "recall.dislikes.none": [{ "text": "싫어하는 쪽 이야기는 아직 못 들었어요.", "emotion": "thoughtful" }],
+    "recall.hobby.found": [{ "text": "취미는 {list|이라}고 하셨어요.", "emotion": "smile" }],
+    "recall.hobby.none": [{ "text": "취미는 아직 못 들었어요. 시간이 나면 뭘 하며 노는지 궁금해요.", "emotion": "thoughtful" }],
+    "recall.job.found": [{ "text": "{value|이라}고 하셨다고 적어 뒀어요.", "emotion": "smile" }],
+    "recall.job.none": [{ "text": "하시는 일은 아직 못 들었어요.", "emotion": "thoughtful" }],
+    "recall.schedule.found": [{ "text": "{list} 일정이 있다고 하셨어요.", "emotion": "smile" }],
+    "recall.schedule.none": [{ "text": "일정은 아직 못 들었어요. 있으면 말해 줘요, 곁에서 응원할게요.", "emotion": "thoughtful" }],
+    "recall.generic.found": [{ "text": "{kindLabel|은는} {list|이라}고 적혀 있어요.", "emotion": "smile" }],
+    "recall.generic.none": [{ "text": "{kindLabel|은는} 아직 못 들었어요.", "emotion": "thoughtful" }],
+    "recall.term.found": [{ "text": "{list} 얘기라면 적혀 있어요.", "emotion": "smile" }],
+    "recall.term.none": [{ "text": "{term} 얘기는 아직 못 들었어요. 말해 주면 귀 기울일게요.", "emotion": "thoughtful" }],
+    "recall.all.found": [{ "text": "지금까지 적어 둔 건 이래요: {list}. 틀린 곳이 있으면 짚어 줘요.", "emotion": "smile" }],
+    "recall.all.none": [{ "text": "아직 적어 둔 이야기가 거의 없어요. 들려주는 만큼 채워 갈게요.", "emotion": "smile" }],
+    "recall.recent.found": [{ "text": "방금 {value} 얘기를 했죠. 기억하고 있어요.", "emotion": "smile" }],
+    "recall.recent.none": [{ "text": "방금 얘기는 따로 적어 둔 게 없어요. 어떤 거였어요?", "emotion": "thoughtful" }],
+    "schedule.today": [{ "text": "아, 오늘 {title|이가} 있다고 하셨죠. 오늘만큼은 제가 바람을 등 뒤로 보낼게요!", "emotion": "happy" }],
+    "schedule.soon": [
+      { "text": "그러고 보니 {when} {title|이가} 있다고 하셨죠. 준비는 잘 돼 가요?", "emotion": "smile" },
+      { "text": "{when} {title} 말이에요. 기사 이야기라면 큰일을 앞둔 날엔 든든히 먹는 법이에요.", "emotion": "happy" }
+    ],
+    "schedule.past": [
+      { "text": "참, {title|은는} 어떻게 됐어요? 결말이 궁금했어요.", "emotion": "smile" },
+      { "text": "{title} 날이 지났네요. 어땠는지 이야기해 줄래요?", "emotion": "thoughtful" }
+    ],
+    "ctx.you-unknown": [
+      { "text": "{subject|에} 대한 제 쪽 이야기는 아직 정리가 안 됐어요. 먼저 {subject|이가} 왜 좋은지 들려줄래요?", "emotion": "thoughtful" },
+      { "text": "{subject|은는} 제게는 아직 낯설어서 좋다 싫다 말하기가 어려워요. 어떤 점이 좋아요?", "emotion": "smile" }
+    ],
+    "ctx.you-unknown.topic": [
+      { "text": "{topic} 얘기였죠? 제 쪽 이야기는 아직 정리가 안 돼서 말을 아낄게요. 먼저 들려줄래요?", "emotion": "thoughtful" }
+    ],
+    "ctx.that": [
+      { "text": "{subject} 말이군요. 그건 저도 잘 몰라요. 같이 이야기하다 보면 알게 되겠죠.", "emotion": "thoughtful" }
+    ],
+    "ctx.why": [
+      { "text": "{topic} 얘기를 하고 있었죠. 어느 대목이 궁금한지 짚어 주면 제대로 답할게요.", "emotion": "thoughtful" }
+    ],
+    "ctx.another": [
+      { "text": "{topic} 말고 다른 얘기도 환영이에요. 무엇이 떠올랐어요?", "emotion": "smile" }
+    ],
+    "ctx.continue": [
+      { "text": "{term} 얘기를 이어 가는 거죠? 어느 대목이 궁금한지 조금만 더 말해 줄래요?", "emotion": "thoughtful" },
+      { "text": "{term} 얘기였군요. 이어서 하고 싶은 말을 들려줘요.", "emotion": "smile" }
+    ],
+    "ctx.ambiguous": [
+      { "text": "무슨 얘기인지 아직 못 짚었어요. 조금만 더 알려 줄래요?", "emotion": "thoughtful" }
+    ],
+    "ctx.return": [
+      { "text": "{topic} 얘기, 다시 이어 가요! 어디까지 갔더라…", "emotion": "smile" }
+    ],
+    "ctx.return.fact": [
+      { "text": "{topic} 얘기죠! {subject|을를} 좋아한다고 한 것도 기억나요. 어디까지 갔더라…", "emotion": "happy" }
+    ],
+    "claim.unsupported": [
+      { "text": "그건 제가 한 말로 기억나지 않아요. 확인도 안 하고 맞다고 하는 건 기사답지 않으니까요.", "emotion": "serious" },
+      { "text": "저는 그렇게 말한 적이 없는 것 같아요. 다른 자리에서 들은 얘기 아닐까요?", "emotion": "thoughtful" }
+    ],
+    "lore.unknown": [
+      { "text": "{term|은는} 제가 아는 이야기가 아니에요. 지어내서 아는 척하지는 않을래요.", "emotion": "neutral" }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 import type { ConversationKind } from '@/types';
-import { detectIntent, extractCandidates, isNonAssertion, isSecret, type Candidate, type ForgetTarget } from './extract';
+import { detectIntent, extractCandidates, isNonAssertion, isSecret, setCharacterNames, type Candidate, type ForgetTarget } from './extract';
 import { scopeForNew, visibleMemories } from './policy';
 import { SINGLETON_KINDS, type Memory, type MemoryEvent, type MemoryKind, type PendingConfirm } from './types';
 
@@ -16,6 +16,8 @@ export interface ProcessInput {
   /** 이 대화방에서 바로 앞의 사용자 메시지("이건 기억해 줘"가 가리키는 문장) */
   prevUser?: { id: string; text: string };
   autoSave: boolean;
+  /** 이 대화의 캐릭터들을 부르는 이름(그 이름이 주어인 문장은 사용자 정보로 저장하지 않는다) */
+  callNames?: readonly string[];
   memories: readonly Memory[];
   pending: PendingConfirm | null;
   newId: () => string;
@@ -175,6 +177,7 @@ function candidatesForRequest(text: string, now: number): Candidate[] {
  */
 export function processUserMessage(input: ProcessInput): ProcessResult {
   const out: ProcessResult = { upserts: [], deletedIds: [], pending: input.pending, events: [] };
+  setCharacterNames(input.callNames ?? []);
   const set = workingSet(input);
   const intent = detectIntent(input.text);
 
