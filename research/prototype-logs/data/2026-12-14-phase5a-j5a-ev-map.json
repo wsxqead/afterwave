@@ -1,0 +1,65 @@
+{
+ "single": {},
+ "convo": {
+  "aemeath:N01": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "aemeath:N02": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "aemeath:N03": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "aemeath:N04": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "aemeath:N05": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "cartethyia:N06": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "cartethyia:N07": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "cartethyia:N08": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "cartethyia:N09": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "cartethyia:N10": {
+   "X": "E5A-B",
+   "Y": "E5A-A4"
+  },
+  "hsin:N11": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "hsin:N12": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "hsin:N13": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "hsin:N14": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  },
+  "hsin:N15": {
+   "X": "E5A-A4",
+   "Y": "E5A-B"
+  }
+ }
+}

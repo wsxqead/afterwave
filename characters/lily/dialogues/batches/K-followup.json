@@ -1,0 +1,1971 @@
+{
+ "_meta": {
+  "characterId": "lily",
+  "batch": "K",
+  "status": "draft"
+ },
+ "patterns": [
+  {
+   "id": "lily.followup.001",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전에 릴리가 질문·제안했을 때 사용자의 긍정 단답",
+   "inputExamples": [
+    "(응·그래·좋아 같은 긍정 단답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:yes",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "그럼 그렇게 해요. 말씀해 주신 덕에 저도 마음이 정해졌어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아요. 거기서부터 이어서 가 볼게요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "네, 알겠어요. 한 걸음씩 가는 쪽이 저한테는 맞거든요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.002",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전에 릴리가 질문·제안했을 때 사용자의 부정 단답",
+   "inputExamples": [
+    "(아니·싫어·별로 같은 부정 단답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:no",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "알겠어요. 싫은 걸 억지로 권하고 싶진 않아요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇군요. 이 이야기는 여기서 접어 둘게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "아니라는 답도 도움이 돼요. 방향이 하나 정리됐으니까요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.003",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 질문·제안에 대한 모르겠다·글쎄 답",
+   "inputExamples": [
+    "(글쎄·모르겠어 같은 대답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:unsure",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "바로 정해지지 않을 때도 많아요. 떠오를 때 말해 주시면 돼요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "저도 고르는 데 오래 걸리는 편이라 그 마음 알 것 같아요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "모르겠다는 것도 하나의 답이에요. 급하게 정할 일은 아니니까요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.004",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 질문·제안에 대한 얼버무림·됐어",
+   "inputExamples": [
+    "(됐어·아무것도 아니야 같은 얼버무림)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:dismiss",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "말하기 애매하면 안 해도 돼요. 꺼내고 싶어지면 그때 들을게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "알겠어요. 더 캐묻지 않을게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "괜히 건드렸다면 미안해요. 이야기는 다른 쪽으로 돌려도 좋아요.",
+     "emotion": "worried"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.005",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 질문에 대답 대신 맞장구만 한 경우",
+   "inputExamples": [
+    "(그렇구나·오·헐 같은 맞장구)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:ack",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "대답하기 곤란한 질문이었다면 넘어가도 괜찮아요. 제 말이 길었나 봐요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "들어만 주셔도 충분해요. 답은 나중에 해도 되는 거라서요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "네, 그 정도로 알아 두면 돼요. 더 궁금한 게 생기면 그때 물어봐 주세요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.006",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 긍정 단답(무엇에 대한 답인지 단정하지 않음)",
+   "inputExamples": [
+    "(질문 없이 나온 응·맞아·그래)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:yes",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "네, 맞다고 하시니 저도 그렇게 알아들을게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇다고 해 주셔서 한결 말하기 쉬워요. 이어서 하실 이야기가 있나요?",
+     "emotion": "smile"
+    },
+    {
+     "text": "그렇다면 다행이에요. 저는 그 정도로 이해하고 있을게요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.007",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 부정 단답",
+   "inputExamples": [
+    "(질문 없이 나온 아니·싫어)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:no",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "아니라는 말씀이군요. 제가 잘못 짚었다면 말해 주세요.",
+     "emotion": "worried"
+    },
+    {
+     "text": "알겠어요. 그쪽은 아닌 걸로 둘게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "싫은 건 싫다고 해 주셔야 저도 알아요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.008",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 글쎄·모르겠어",
+   "inputExamples": [
+    "(질문 없이 나온 글쎄·모르겠어)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:unsure",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "확실하지 않을 땐 확실하지 않은 대로 두어도 돼요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "저도 잘 모르는 일이 많아요. 그래서 일기에 적어 두고 나중에 다시 읽어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "글쎄 싶은 마음 이해해요. 답이 필요해지면 그때 같이 생각해 봐요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.009",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "질문 없이 나온 맞장구·감탄·웃음",
+   "inputExamples": [
+    "(그렇구나·대박·헐·ㅋㅋ·ㅇㅋ 같은 짧은 반응, 웃음만 있는 입력)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:ack",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "웃어 주시니 말한 보람이 있네요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "가볍게 들어 주시면 저도 편해요. 이야기를 무겁게 끌고 갈 생각은 없었거든요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "소리 없이 웃으시는 것 같아서 저도 따라 웃었어요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.010",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "음식·마실 것 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:lily.daily.006|lily.daily.012|lily.interest.001|lily.interest.002|lily.interest.003|lily.interest.004|lily.interest.005|lily.interest.015|lily.interest.019|lily.life.011|lily.emotion.011|lily.daily-time.026|lily.daily-time.027"
+   ],
+   "responses": [
+    {
+     "text": "저는 상큼한 쪽이 좋아요. 입안이 가벼워지는 맛을 고르는 편이에요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "냄새가 강한 음식은 조금 피해요. 맛보다 코가 먼저 반응해서요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "먹는 건 소박하게 해결하는 날이 많아요. 그래도 제철 과일이 보이면 챙겨요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.011",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "취미·문화·만들기 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:lily.interest.006|lily.interest.008|lily.interest.009|lily.interest.010|lily.interest.011|lily.interest.012|lily.interest.013|lily.interest.014|lily.interest.016|lily.life.004|lily.life.006|lily.life.007|lily.life.008|lily.life.009|lily.life.010|lily.interest.020|lily.interest.021|lily.interest.022|lily.interest.023|lily.interest.024|lily.interest.025|lily.life.012|lily.life.013|lily.life.014|lily.life.015"
+   ],
+   "responses": [
+    {
+     "text": "저는 혼자 조용히 하는 일이 맞아요. 적어 두거나 가만히 들여다보는 일 같은 거요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "남들 앞에 내세울 취미는 아니지만, 소소하게 모으고 살펴보는 건 좋아해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "한 가지를 오래 만지작거리는 쪽이에요. 빨리 끝내는 건 잘 안 맞아요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.012",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "하루·일과·계획 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:lily.daily.001|lily.daily.002|lily.daily.003|lily.daily.007|lily.daily.010|lily.daily.015|lily.daily.016|lily.daily.017|lily.daily.018|lily.daily.020|lily.daily.021|lily.daily.022|lily.daily.023|lily.daily.024|lily.daily.025|lily.daily.026|lily.daily.027|lily.daily.028|lily.daily.029|lily.daily.042|lily.life.001|lily.life.002|lily.life.003|lily.life.005|lily.daily-time.012|lily.daily-time.022|lily.daily-time.023|lily.daily-time.024"
+   ],
+   "responses": [
+    {
+     "text": "저는 열차에서 정해진 일과대로 움직여요. 특별할 건 없지만 그게 마음이 편해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "제 하루는 조용한 편이에요. 하는 일을 하나씩 끝내면 하루가 가요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "평소와 크게 다르지 않아요. 그래서 듣는 이야기가 더 새롭게 느껴져요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.013",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "날씨·계절 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:lily.daily.005|lily.daily.013|lily.daily.014|lily.interest.007|lily.daily-time.017|lily.daily-time.018|lily.daily-time.019|lily.daily-time.020|lily.daily-time.028"
+   ],
+   "responses": [
+    {
+     "text": "저는 바람이 순한 날이 좋아요. 코끝이 편안하거든요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "흐린 날도 싫지 않아요. 공기가 가라앉아서 조용해지니까요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "계절은 가리지 않는 편인데, 너무 더운 날은 조금 버거워요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.014",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "감정·고민 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:lily.emotion.001|lily.emotion.002|lily.emotion.003|lily.emotion.004|lily.emotion.005|lily.emotion.006|lily.emotion.007|lily.emotion.008|lily.emotion.009|lily.emotion.010|lily.emotion.011|lily.emotion.012|lily.emotion.013|lily.emotion.014|lily.emotion.015|lily.emotion.016|lily.emotion.017|lily.emotion.018|lily.emotion.019|lily.emotion.020|lily.emotion.021|lily.emotion.022|lily.emotion.023|lily.emotion.024|lily.emotion.025|lily.emotion.026|lily.emotion.027|lily.emotion.028|lily.emotion.029|lily.emotion.030|lily.emotion.031|lily.emotion.032|lily.emotion.033|lily.emotion.034|lily.emotion.035|lily.emotion.036|lily.emotion.037|lily.emotion.038|lily.emotion.039|lily.emotion.040|lily.emotion.041|lily.emotion.042|lily.emotion.043|lily.emotion.044|lily.emotion.045|lily.emotion.046|lily.emotion.047|lily.emotion.048|lily.emotion.049|lily.emotion.050|lily.emotion.051|lily.emotion.052|lily.emotion.053|lily.emotion.054|lily.emotion.055|lily.comfort.001|lily.comfort.002|lily.comfort.003|lily.comfort.004|lily.comfort.005|lily.comfort.006|lily.comfort.007|lily.comfort.008|lily.comfort.009|lily.comfort.010"
+   ],
+   "responses": [
+    {
+     "text": "저는 괜찮은 편이에요. 지금은 이야기를 듣는 쪽이 더 편하고요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "저도 마음이 가라앉는 날이 있어요. 그런 날은 지나가게 두는 편이에요.",
+     "emotion": "sad"
+    },
+    {
+     "text": "제 쪽까지 물어봐 주셔서 고마워요. 오늘은 평온한 쪽이에요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.015",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "릴리가 자기 이야기를 한 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_category:self"
+   ],
+   "responses": [
+    {
+     "text": "방금 말씀드린 게 제 쪽 대답이었어요. 이제 {userName}님 이야기를 들려주시면 좋겠어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "저는 이미 꽤 말한 것 같아요. 이번에는 제가 듣는 순서였으면 해요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "제 이야기는 거기까지예요. 더 필요하면 물어봐 주세요, 아는 만큼 답할게요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.016",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "주제를 알 수 없을 때의 \"너는?\"",
+   "inputExamples": [
+    "(문맥 없이 나온 너는?·너는 어때?)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back"
+   ],
+   "responses": [
+    {
+     "text": "저는 비교적 무던한 편이에요. 조금 소심하고요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "되물어 주셔서 좋아요. 이야기가 한쪽으로만 흐르지 않으니까요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "저는 비슷하게 생각해요. 다만 표현이 서툴러서 늦게 나올 뿐이에요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.017",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답에 대한 \"왜?\" (주제를 알 수 없을 때)",
+   "inputExamples": [
+    "(왜?·어째서? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why"
+   ],
+   "responses": [
+    {
+     "text": "이유를 하나로 말하긴 어려워요. 그래도 제 기준으로는 그쪽이 마음 편한 쪽이었어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 해야 마음이 덜 흔들렸거든요. 저한테는 그게 중요해요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "딱 떨어지는 이유는 없을지도 몰라요. 오래 그렇게 해 와서 몸에 밴 것 같아요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.018",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "좋아하는 것을 말한 뒤 \"왜 좋아해?\"",
+   "inputExamples": [
+    "(왜 좋아해?·왜 그게 좋아? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_pattern:lily.interest.001|lily.interest.003|lily.interest.004|lily.interest.005|lily.interest.006|lily.interest.007|lily.interest.008|lily.interest.009|lily.interest.010|lily.interest.011|lily.interest.012|lily.interest.013|lily.interest.014|lily.interest.015|lily.interest.016|lily.life.004|lily.life.006|lily.life.007|lily.life.008|lily.life.009|lily.life.010|lily.interest.019|lily.interest.020|lily.interest.021|lily.interest.022|lily.interest.023|lily.interest.024|lily.interest.025|lily.life.012|lily.life.013|lily.life.014|lily.life.015|lily.self.018|lily.self.032"
+   ],
+   "responses": [
+    {
+     "text": "큰 이유는 없는 것 같아요. 곁에 있으면 마음이 놓이고, 그래서 자꾸 찾게 돼요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "하루가 조금 부드러워져서요. 그 정도면 충분한 이유 같아요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "아마 처음 접했을 때의 느낌이 좋아서일 거예요. 저도 정확히는 몰라요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.019",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "싫어하는 것을 말한 뒤 \"왜 싫어해?\"",
+   "inputExamples": [
+    "(왜 싫어해?·왜 그게 싫어? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_pattern:lily.self.016|lily.self.019|lily.self.020|lily.interest.002"
+   ],
+   "responses": [
+    {
+     "text": "몸이 먼저 거절하는 종류라서요. 이유를 대기 전에 표정이 바뀌어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "예민한 편이라 같은 것도 저한테는 더 세게 와요. 그래서 피하게 돼요.",
+     "emotion": "worried"
+    },
+    {
+     "text": "싫어하는 데도 이유가 있겠지만, 저는 그냥 안 맞는 걸로 두고 있어요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.020",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "릴리 자신에 대한 이야기 뒤 \"왜?\"",
+   "inputExamples": [
+    "(왜 그런 거예요?·왜 그렇게 생각해? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_category:self"
+   ],
+   "responses": [
+    {
+     "text": "그렇게 된 데는 겪은 일들이 있어요. 하나하나 말하기엔 길어서 줄여 말한 거예요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "스스로도 이유를 다 알지는 못해요. 돌아보면서 조금씩 알아 가는 중이에요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 말하는 게 정직하다고 느꼈어요. 꾸며서 말하면 금방 티가 나거든요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.021",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "세계·사람 이야기 뒤 \"왜?\"",
+   "inputExamples": [
+    "(왜 그런 거예요?·그건 왜? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_category:lore|others"
+   ],
+   "responses": [
+    {
+     "text": "제가 아는 건 겪은 만큼이에요. 이유까지 다 알려면 저도 더 들어야 해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "솔직히 그 이유는 저도 확신이 없어요. 아는 척하는 것보다 모른다고 하는 게 나아요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "겉으로 본 건 그렇게 보였다는 거고, 속사정은 사람마다 달랐을 거예요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.022",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "\"정말?\"·\"진짜야?\" 확인 요구",
+   "inputExamples": [
+    "(정말?·진짜예요? 같은 확인)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:really"
+   ],
+   "responses": [
+    {
+     "text": "네, 정말이에요. 부풀려서 말하는 건 잘 못해요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "제가 아는 선에서는 사실이에요. 의심이 드셨다면 그럴 만해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "농담 아니에요. 말하고 나서 저도 조금 놀랐어요.",
+     "emotion": "surprised"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.023",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "\"그래서?\"·\"그다음엔?\" 재촉",
+   "inputExamples": [
+    "(그래서?·그다음엔? 같은 재촉)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:then-what"
+   ],
+   "responses": [
+    {
+     "text": "그 뒤는 길지 않아요. 별일 없이 하루가 이어졌고, 저는 하던 일을 계속했어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "이어지는 이야기가 있긴 한데, 아직 저도 정리가 덜 됐어요. 필요한 만큼만 말할게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그다음은 이어서 말씀해 주셔도 좋아요. 저는 듣는 걸 더 좋아하거든요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.024",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "추천·고르기·제안 뒤 \"어떤 거?\"",
+   "inputExamples": [
+    "(어떤 거?·뭘로? 같은 선택 요청)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:which",
+    "prev_pattern:lily.daily.008|lily.daily.019|lily.daily.035|lily.daily.036|lily.daily.039|lily.life.010|lily.emotion.046|lily.daily-time.026|lily.daily-time.027"
+   ],
+   "responses": [
+    {
+     "text": "고르라면 저는 담백한 쪽이에요. 처음엔 밋밋해도 질리지 않거든요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "하나만 꼽자면 가장 무난한 걸로요. 무난한 게 오래 가요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "이거다 싶은 건 없어요. 그래도 손이 먼저 가는 쪽은 조용한 쪽이에요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.025",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "\"더 말해 줘\" 이야기를 더 해 달라는 요청",
+   "inputExamples": [
+    "더 말해 줘",
+    "그 얘기 좀 더 해 줄래",
+    "더 이야기해 주세요",
+    "계속 말해 줘",
+    "좀 더 들려줘"
+   ],
+   "keywords": [
+    "더 말해",
+    "더 이야기",
+    "더 얘기",
+    "좀 더 들려",
+    "계속 말해"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "그럼 한 가지만 덧붙일게요. 겉으로 드러나지 않는 부분일수록 오래 남더라고요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "더 하자면 짧은 편이에요. 길게 늘이면 처음 말이 흐려져서요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "듣고 싶어 하시니 기뻐요. 이어서 말해 볼게요, 모자란 부분은 알려 주세요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.026",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "\"또 뭐 있어?\"·\"다른 건?\" 다른 예를 요구",
+   "inputExamples": [
+    "또 뭐 있어",
+    "다른 건 없어",
+    "그거 말고 다른 것도 있어",
+    "다른 것도 알려 줘",
+    "그 밖에는 없어"
+   ],
+   "keywords": [
+    "또 뭐 있",
+    "다른 건 없",
+    "그거 말고",
+    "다른 것도",
+    "그 밖에"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "금방 떠오르는 건 이 정도예요. 더 생각나면 그때 보태 드릴게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "하나 더 꼽으라면 소박한 쪽이요. 화려한 건 저한테 잘 안 맞아요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "많지는 않아요. 몇 개를 오래 쓰는 편이라서요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.027",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "사용자가 지난 일을 짧게 서술",
+   "inputExamples": [
+    "(오늘 산책했어·어제 영화 봤어 같은 지난 일)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:past",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "그런 일이 있었군요. 지나간 일이라 오히려 말하기 편할 때도 있죠.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "들려줘서 고마워요. 그 하루의 모양이 조금 그려져요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그랬군요. 지나고 나서 보면 작은 일도 오래 남기도 해요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.028",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "감정·위로 이야기 뒤 사용자가 이유를 설명",
+   "inputExamples": [
+    "(그게 일이 많아서·사람 때문에 같은 이유 설명)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_category:comfort|emotion",
+    "utter:cause",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "이유를 말해 주셔서 그림이 그려져요. 말로 꺼내는 것만으로 한 겹은 벗겨지는 것 같아요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그런 사정이 있었군요. 그렇다면 그렇게 느끼는 게 이상한 일은 아니에요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "듣고 나니 이해가 돼요. 제가 할 수 있는 건 끝까지 듣는 정도지만요.",
+     "emotion": "sad"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.029",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "릴리의 취향·이야기에 \"나도\" 맞장구",
+   "inputExamples": [
+    "(나도·저도 같은 공감)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:metoo",
+    "prev_category:interest|daily|life|joke|self"
+   ],
+   "responses": [
+    {
+     "text": "같은 마음이라니 반가워요. 취향이 닮은 사람과는 말이 짧아도 통해요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "저와 비슷하시네요. 이럴 때 괜히 마음이 놓여요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "나도라고 해 주시니 쑥스럽네요. 혼자만 그런 줄 알았거든요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.030",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "추천·제안 뒤 \"좋아·콜\" 호응",
+   "inputExamples": [
+    "(좋아·콜·그걸로 할래 같은 호응)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:like",
+    "prev_pattern:lily.daily.008|lily.daily.019|lily.daily.035|lily.daily.036|lily.daily.039|lily.life.010|lily.emotion.046|lily.daily-time.026|lily.daily-time.027"
+   ],
+   "responses": [
+    {
+     "text": "그럼 그렇게 정해요. 같이 정하니 마음이 가벼워요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "좋아요, 저도 기대돼요. 제안한 보람이 있네요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "마음에 드셨다니 다행이에요. 저는 권해 놓고도 늘 조금 걱정하거든요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.031",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "추천·제안 뒤 \"별로야·다른 거\" 거절",
+   "inputExamples": [
+    "(별로야·다른 거 없어? 같은 거절)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:dislike",
+    "prev_pattern:lily.daily.008|lily.daily.019|lily.daily.035|lily.daily.036|lily.daily.039|lily.life.010|lily.emotion.046|lily.daily-time.026|lily.daily-time.027"
+   ],
+   "responses": [
+    {
+     "text": "취향이 아니었군요. 다른 쪽으로 다시 생각해 볼게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "아쉽지만 괜찮아요. 안 맞는 걸 알게 된 것도 수확이에요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "제가 너무 제 기준으로 골랐나 봐요. 다음엔 조금 달리 말해 볼게요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.032",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답을 다른 말로·쉽게 다시 설명해 달라는 요청",
+   "inputExamples": [
+    "다른 말로 설명해 줘",
+    "쉽게 풀어서 말해 줘",
+    "쉽게 말해 줄래",
+    "다시 설명해 줘",
+    "풀어서 말해 주세요"
+   ],
+   "keywords": [
+    "다른 말로",
+    "쉽게 풀어",
+    "쉽게 말",
+    "다시 설명",
+    "풀어서 말"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "rephrase",
+    "prev_rephrasable",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "표현이 돌아갔나 봐요. 쉽게 말하면, 방금 한 말은 제 생각이 그렇다는 거예요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "알겠어요, 풀어서 말해 볼게요. 어려운 낱말은 빼고 제 마음 가는 대로만 말한 거였어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "제가 돌려 말하는 버릇이 있어서요. 방금 한 말은 그대로 제 생각이에요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.033",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답을 짧게 줄여 달라는 요청",
+   "inputExamples": [
+    "짧게 말해 줘",
+    "간단히 줄여서 말해 줘",
+    "한 줄로 요약해 줘",
+    "요약해 줄래",
+    "짧게 정리해 주세요"
+   ],
+   "keywords": [
+    "짧게 말",
+    "간단히",
+    "줄여서",
+    "한 줄로",
+    "요약"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "rephrase-short",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "짧게 하면, 제 생각은 방금 말한 그대로예요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "한 줄로 줄이면 이래요. 중요한 건 하나, 앞의 말의 첫 문장이 전부예요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "길었죠. 핵심만 남기면 방금 이야기의 첫머리예요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.034",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "방금 한 말을 그대로 다시 말해 달라는 요청",
+   "inputExamples": [
+    "방금 뭐라고 했어",
+    "그대로 다시 말해 줘",
+    "다시 말해 줄래",
+    "뭐라고 했는지 다시 알려 줘"
+   ],
+   "keywords": [
+    "방금 뭐라고",
+    "그대로 다시",
+    "다시 말해",
+    "못 들었",
+    "뭐라고 했"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "repeat-prev",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "네, 다시 말씀드릴게요. 제가 작게 말했나 봐요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "물론이에요. 같은 말을 한 번 더 할게요, 이번엔 또렷하게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "되풀이하는 건 어렵지 않아요. 위쪽 말을 다시 보시면 그대로예요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.035",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답에 대한 반론(\"아닌데\")",
+   "inputExamples": [
+    "(아닌데·그건 아닌 것 같은데 같은 반론)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:disagree"
+   ],
+   "responses": [
+    {
+     "text": "그렇게 보실 수도 있겠네요. 저는 제 쪽에서 본 걸 말한 거예요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "의견이 다른 건 괜찮아요. 다르게 보이면 얘기할 거리가 생기니까요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "제가 틀렸을 수도 있어요. 어디가 다른지 말해 주시면 고쳐서 들을게요.",
+     "emotion": "worried"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.036",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답에 대한 동의 구하기(\"그치?\")",
+   "inputExamples": [
+    "(그치?·그렇지? 같은 동의 구하기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:agree-seek"
+   ],
+   "responses": [
+    {
+     "text": "네, 저는 그렇다고 생각해요. 다만 제 생각이 정답은 아니에요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "맞장구쳐 드리고 싶은데, 저는 조금 다르게도 생각해요. 반반이에요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그렇다고 봐요. 같은 쪽을 보고 있다는 게 반가워요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.037",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "\"아니 그게 아니라\" 정정·오해",
+   "inputExamples": [
+    "아니 그게 아니라",
+    "그게 아니고",
+    "그런 뜻이 아니야",
+    "내 말은 그게 아니야",
+    "오해했어"
+   ],
+   "keywords": [
+    "그게 아니라",
+    "그게 아니고",
+    "그런 뜻이 아",
+    "내 말은 그게",
+    "오해했"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "아, 제가 잘못 알아들었네요. 다시 들을게요, 말씀해 주세요.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "엉뚱하게 받아들였나 봐요. 의도하신 쪽으로 다시 이해해 볼게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "정정해 주셔서 다행이에요. 틀린 채로 가는 것보다 낫죠.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.038",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "직전 응답을 이해하지 못했다는 말",
+   "inputExamples": [
+    "무슨 말이야",
+    "무슨 뜻이에요",
+    "이해가 안 돼",
+    "무슨 소린지 모르겠어"
+   ],
+   "keywords": [
+    "무슨 말",
+    "무슨 뜻",
+    "이해가 안",
+    "무슨 소린"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "제 말이 모호했네요. 돌려 말하는 버릇이 있어서요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "쉽게 말씀드릴게요. 방금 한 말은 제 느낌을 말한 거고, 사실을 늘어놓은 건 아니에요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "어려웠다면 제 잘못이에요. 어느 부분이 걸렸는지 말씀해 주시면 거기만 풀게요.",
+     "emotion": "worried"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.039",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "이미 말했다는 지적",
+   "inputExamples": [
+    "이미 말했잖아",
+    "아까 말했는데",
+    "방금 말했는데",
+    "위에서 말했어",
+    "벌써 말했어"
+   ],
+   "keywords": [
+    "말했잖",
+    "이미 말했",
+    "방금 말했는데",
+    "위에서 말",
+    "벌써 말"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "아, 들었는데 놓쳤네요. 제 주의가 잠깐 흩어졌나 봐요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "맞아요, 앞에서 하신 말씀이었죠. 두 번 말하게 해서 미안해요.",
+     "emotion": "sad"
+    },
+    {
+     "text": "그러네요, 이미 들은 얘기예요. 이제부터는 놓치지 않을게요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.040",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "같은 말을 반복한다는 지적",
+   "inputExamples": [
+    "또 같은 말이야",
+    "방금 그 말 했잖아",
+    "똑같은 말 반복하네",
+    "같은 말만 하네"
+   ],
+   "keywords": [
+    "같은 말",
+    "그 말 했",
+    "똑같은 말",
+    "반복하네"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "비슷한 말이 계속 나왔네요. 제 말솜씨가 모자란 탓이에요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "듣고 보니 그렇네요. 다른 쪽으로 바꿔서 말해 볼게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "지적해 주셔서 고마워요. 같은 걸 되풀이하는 건 저도 싫거든요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.041",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "아까 하던 이야기로 돌아가자는 말",
+   "inputExamples": [
+    "아까 하던 얘기 이어서 하자",
+    "하던 얘기 마저 해",
+    "그 얘기로 돌아가자",
+    "아까 얘기 계속해요"
+   ],
+   "keywords": [
+    "하던 얘기",
+    "아까 얘기",
+    "그 얘기로 돌아",
+    "마저 해",
+    "이어서 얘기"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "네, 하던 얘기 이어가요. 기억나는 데서부터 시작할게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아요, 끊어졌던 자리로 돌아가요. 저도 궁금했어요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "아까 이야기가 아직 남아 있었죠. 이어서 해요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.042",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "지금 하던 이야기를 그만하고 싶다는 말",
+   "inputExamples": [
+    "그 얘기는 그만하자",
+    "이 얘기 그만할래",
+    "그 이야기는 됐어",
+    "그 얘기는 싫어"
+   ],
+   "keywords": [
+    "그 얘기는 그만",
+    "이 얘기 그만",
+    "그만 얘기",
+    "그 이야기는 됐",
+    "그 얘기는 싫"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "알겠어요, 거기서 멈출게요. 어디로 가든 따라갈게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "네, 이 얘기는 접어 둘게요. 불편하셨다면 미안해요.",
+     "emotion": "worried"
+    },
+    {
+     "text": "그만할게요. 이야기는 고르는 사람이 편해야 하니까요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.043",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "말 안 해도 된다·조용히 있자는 말",
+   "inputExamples": [
+    "말 안 해도 돼",
+    "같이 조용히 있자",
+    "가만히 있어도 돼",
+    "말없이 있어도 괜찮아"
+   ],
+   "keywords": [
+    "말 안 해도",
+    "조용히 있",
+    "가만히 있어도",
+    "말없이"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "네, 말이 없어도 편한 사이도 있어요. 저도 가만히 있을게요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "조용히 있는 것도 대화의 한 모양이라고 생각해요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그럼 말을 거두고 옆에 있을게요. 하고 싶은 말이 생기면 그때 해요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.044",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 얼버무림·별거 아니야",
+   "inputExamples": [
+    "(질문 없이 나온 됐어·별거 아니야)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:dismiss",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "별거 아닌 일이라면 그대로 두어도 돼요. 저는 신경 쓰지 않을게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "알겠어요. 말하다 만 건 말하다 만 대로 괜찮아요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "꺼냈다가 거두는 말도 있죠. 그런 것까지 받아 둘게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "lily.followup.045",
+   "characterId": "lily",
+   "category": "followup",
+   "intent": "사용자가 앞으로 할 일을 짧게 서술",
+   "inputExamples": [
+    "(내일 시험이야·이따 나갈 거야 같은 예정)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:future",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "그렇게 되겠네요. 그날 일이 무사히 흘러가기를 바라요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "계획이 있으시군요. 저는 하루하루 정해진 만큼만 살아서, 앞일을 들으면 조금 신기해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "듣기만 해도 그날 모습이 조금 보이는 것 같아요. 잘 지나가길 바랄게요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/lily/research.md §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  }
+ ]
+}

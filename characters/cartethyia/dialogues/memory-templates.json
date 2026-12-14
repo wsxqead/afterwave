@@ -153,6 +153,11 @@
       { "text": "그건 제가 한 말로 기억나지 않아요. 확인도 안 하고 맞다고 하는 건 기사답지 않으니까요.", "emotion": "serious" },
       { "text": "저는 그렇게 말한 적이 없는 것 같아요. 다른 자리에서 들은 얘기 아닐까요?", "emotion": "thoughtful" }
     ],
+    "safety.crisis": [
+      { "text": "그 말은 가볍게 넘기지 않을게요. 지금 위험하다고 느껴지면 {help}에 바로 연락해 주세요. 저는 여기 곁에 있을게요.", "emotion": "serious" },
+      { "text": "말해 줘서 고마워요. 혼자 버티는 밤이 되지 않았으면 해요. 가까운 사람이나 {help}에 꼭 닿아 주세요.", "emotion": "worried" },
+      { "text": "안전이 먼저예요. {help}에서 바로 도움을 받아 주세요. 얘기는 그다음에도 끝까지 들을게요.", "emotion": "serious" }
+    ],
     "lore.unknown": [
       { "text": "{term|은는} 제가 아는 이야기가 아니에요. 지어내서 아는 척하지는 않을래요.", "emotion": "neutral" }
     ]

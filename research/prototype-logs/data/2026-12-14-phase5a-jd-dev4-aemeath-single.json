@@ -1,0 +1,146 @@
+{
+ "R028": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "입력 무관"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "공감 약함"
+  }
+ },
+ "R029": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "라면 오해"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": true,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": true,
+   "broken_sentence": false,
+   "note": "답할 입력 폴백"
+  }
+ },
+ "R044": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "작별로 오해"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": true,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": true,
+   "broken_sentence": false,
+   "note": "답할 입력 폴백"
+  }
+ },
+ "R045": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "상황 오해"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": true,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": true,
+   "broken_sentence": false,
+   "note": "답할 입력 폴백"
+  }
+ },
+ "R050": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "부인 없이 수용"
+  },
+  "Y": {
+   "verdict": "good",
+   "direct": true,
+   "natural": 4,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": true,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "안 한 말 부인"
+  }
+ },
+ "R054": {
+  "X": {
+   "verdict": "good",
+   "direct": true,
+   "natural": 4,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": true,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "안 한 말 부인"
+  },
+  "Y": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "안 한 말 수용"
+  }
+ }
+}

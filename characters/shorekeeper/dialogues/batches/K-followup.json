@@ -1,0 +1,1974 @@
+{
+ "_meta": {
+  "characterId": "shorekeeper",
+  "batch": "K",
+  "status": "draft"
+ },
+ "patterns": [
+  {
+   "id": "shorekeeper.followup.001",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전에 파수인이 질문·제안했을 때 사용자의 긍정 단답",
+   "inputExamples": [
+    "(응·그래·좋아 같은 긍정 단답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:yes",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "그럼 그렇게 해요. 정해졌으니 이야기를 한 걸음 더 나아가 볼게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "동의해 주셔서 고마워요. 이런 건 한 번에 정리되는 편이 마음에 들어요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "알겠어요. 그럼 제가 먼저 이어 볼게요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.002",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전에 파수인이 질문·제안했을 때 사용자의 부정 단답",
+   "inputExamples": [
+    "(아니·싫어·별로 같은 부정 단답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:no",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "아니라는 답도 충분한 정보예요. 그쪽으로는 더 가지 않을게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇군요. 제 짐작이 어긋났나 봐요. 어긋난 만큼 방향을 고쳐 잡으면 되니까요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "싫으신 건 억지로 끌고 가지 않을게요. 다른 쪽으로 돌려 볼게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.003",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 질문·제안에 대한 모르겠다·글쎄 답",
+   "inputExamples": [
+    "(글쎄·모르겠어 같은 대답)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:unsure",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "바로 답이 나오지 않는 일도 많아요. 정해지면 그때 말씀해 주세요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "모르겠다는 것도 지금의 상태를 알려 주는 말이에요. 서두를 이유는 없어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "저도 답이 서지 않을 때가 있어서 그 마음을 조금은 알아요. 보류해 두는 것도 선택이에요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.004",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 질문·제안에 대한 얼버무림·됐어",
+   "inputExamples": [
+    "(됐어·아무것도 아니야 같은 얼버무림)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:dismiss",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "알겠어요. 말하고 싶지 않은 부분은 거기서 멈출게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 하죠. 필요해지면 다시 꺼내 주세요. 그때 들을게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "넘어갈게요. 캐묻는 건 제가 서툰 일이기도 하고요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.005",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 질문에 대답 대신 맞장구만 한 경우",
+   "inputExamples": [
+    "(그렇구나·오·헐 같은 맞장구)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "prev_asked",
+    "utter:ack",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "듣고 있다는 신호로 받아들일게요. 대답은 내키실 때 해 주셔도 돼요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "반응해 주셔서 고마워요. 질문은 잠시 접어 두고 이야기를 이어 볼게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "말없이 고개를 끄덕이는 것 같은 느낌이네요. 그 정도만으로도 충분해요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.006",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 긍정 단답(무엇에 대한 답인지 단정하지 않음)",
+   "inputExamples": [
+    "(질문 없이 나온 응·맞아·그래)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:yes",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "네, 알겠어요. 무엇에 대한 동의인지는 짐작하지 않고 들은 그대로 받아 둘게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇다는 말씀이군요. 보태실 이야기가 있으면 이어서 들려 주세요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "확인했어요. 제가 놓친 앞뒤가 있다면 알려 주세요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.007",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 부정 단답",
+   "inputExamples": [
+    "(질문 없이 나온 아니·싫어)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:no",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "아니라는 말씀이군요. 어느 부분이 다른지 알려 주시면 맞춰 볼게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "알겠어요. 제가 한 말과 어긋났다면 바로잡아 주세요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 느끼셨군요. 거기에 맞춰 방향을 조정할게요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.008",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 글쎄·모르겠어",
+   "inputExamples": [
+    "(질문 없이 나온 글쎄·모르겠어)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:unsure",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "확실하지 않으신 거군요. 확실해질 때까지 그대로 두어도 괜찮아요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "모르는 상태도 이야기의 일부예요. 같이 천천히 짚어 볼 수도 있고요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "저도 판단을 미루는 일이 있어요. 억지로 결론을 내리지는 않을게요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.009",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "질문 없이 나온 맞장구·감탄",
+   "inputExamples": [
+    "(그렇구나·대박·헐 같은 맞장구, 웃음만 있는 입력)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:ack",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "반응이 닿았다니 다행이에요. 한 가지 더 보태 볼게요. 말하다 보니 정리가 되는 쪽이 저한테는 잘 맞아요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "놀라셨다면 제가 꽤 단정하게 말했나 봐요. 필요하면 풀어서 다시 말씀드릴게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "웃어 주시니 말한 보람이 있어요. 이어서 하고 싶은 이야기가 있으면 꺼내 주세요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.010",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "음식·마실 것 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.interest.005|shorekeeper.interest.006|shorekeeper.interest.007|shorekeeper.interest.008|shorekeeper.life.014|shorekeeper.daily.006|shorekeeper.daily.007|shorekeeper.daily-time.027|shorekeeper.daily-time.028|shorekeeper.emotion.010|shorekeeper.emotion.011"
+   ],
+   "responses": [
+    {
+     "text": "저는 따뜻한 쪽이 낫더라고요. 식은 것보다 온기가 있는 쪽이 먹는 일을 더 분명하게 느끼게 해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "취향이 크게 한쪽으로 쏠리진 않아요. 다만 향이 지나치게 센 건 오래 곁에 두기 어려워요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "처음 보는 음식은 일단 조금 맛보는 편이에요. 겪어 보기 전에는 판단을 미루는 게 정확하다고 생각해요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 음식 취향 맞받기. 구체 설정 단정 없음"
+  },
+  {
+   "id": "shorekeeper.followup.011",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "음악·소리 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.interest.002|shorekeeper.interest.003|shorekeeper.interest.004|shorekeeper.self.014|shorekeeper.lore.025|shorekeeper.lore.026|shorekeeper.interest.025"
+   ],
+   "responses": [
+    {
+     "text": "저는 조용한 쪽에 마음이 가요. 크게 울리는 것보다 잔향이 남는 소리를 더 오래 기억해요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "빠른 곡보다 흐름이 느린 곡이 편해요. 한 음 한 음의 간격이 들려서요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "장르를 가리지는 않아요. 다만 같은 곡도 듣는 날의 상태에 따라 다르게 들린다는 건 흥미로워요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 소리 취향 맞받기"
+  },
+  {
+   "id": "shorekeeper.followup.012",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "취미·쉬는 방법 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.interest.001|shorekeeper.interest.009|shorekeeper.interest.010|shorekeeper.interest.016|shorekeeper.interest.017|shorekeeper.interest.018|shorekeeper.interest.019|shorekeeper.interest.020|shorekeeper.life.007|shorekeeper.life.008|shorekeeper.life.009|shorekeeper.life.011|shorekeeper.life.012|shorekeeper.life.013|shorekeeper.life.015|shorekeeper.interest.022"
+   ],
+   "responses": [
+    {
+     "text": "저는 하나를 오래 들여다보는 쪽이에요. 여러 개를 넓게 하기보다 깊이 파고드는 편이 맞아요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "손이 가는 일을 좋아해요. 결과가 눈에 보이면 하루가 정리된 기분이 들어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "쉬는 날은 아무것도 하지 않는 연습을 해 보는 중이에요. 생각보다 어려운 일이더라고요.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 취미 맞받기"
+  },
+  {
+   "id": "shorekeeper.followup.013",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "하루·일과·계획 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.daily.001|shorekeeper.daily.002|shorekeeper.daily.003|shorekeeper.daily.004|shorekeeper.daily.010|shorekeeper.daily.012|shorekeeper.daily.013|shorekeeper.daily.014|shorekeeper.daily.016|shorekeeper.daily.020|shorekeeper.daily.021|shorekeeper.daily.022|shorekeeper.daily.023|shorekeeper.daily.024|shorekeeper.daily.026|shorekeeper.daily.028|shorekeeper.daily.052|shorekeeper.daily.030|shorekeeper.daily-time.006|shorekeeper.daily-time.022|shorekeeper.daily-time.023"
+   ],
+   "responses": [
+    {
+     "text": "저는 평소처럼 지냈어요. 크게 달라진 일은 없지만, 그 평소를 눈여겨보는 걸 좋아해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "오늘은 차분한 편이에요. 급한 일이 없어서 하나씩 마주하고 있어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "저는 하루의 끝에 오늘 있었던 일을 짧게 되짚어 봐요. 그러면 하루가 닫히는 느낌이 들어요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일과 맞받기"
+  },
+  {
+   "id": "shorekeeper.followup.014",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "날씨·계절 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.daily.008|shorekeeper.daily.009|shorekeeper.daily.017|shorekeeper.daily.018|shorekeeper.daily.019|shorekeeper.daily.027|shorekeeper.interest.011|shorekeeper.interest.013|shorekeeper.daily-time.017|shorekeeper.daily-time.018|shorekeeper.daily-time.019|shorekeeper.daily-time.020|shorekeeper.daily-time.029"
+   ],
+   "responses": [
+    {
+     "text": "저는 공기가 바뀌는 환절기를 좋아하는 편이에요. 변화가 천천히 오는 게 눈에 보이거든요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "날씨 때문에 기분이 크게 흔들리진 않아요. 다만 비 오는 날의 가라앉은 느낌은 제법 마음에 들어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "더위든 추위든 한쪽만 고르라면 추위 쪽이에요. 껴입으면 해결되니까요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 날씨 맞받기"
+  },
+  {
+   "id": "shorekeeper.followup.015",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "사용자의 감정·상태 이야기 뒤 \"너는?\"",
+   "inputExamples": [
+    "(너는?·그럼 너는 어때? 같은 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back",
+    "prev_pattern:shorekeeper.emotion.007|shorekeeper.emotion.009|shorekeeper.emotion.012|shorekeeper.emotion.014|shorekeeper.emotion.016|shorekeeper.emotion.018|shorekeeper.emotion.020|shorekeeper.emotion.023|shorekeeper.emotion.025|shorekeeper.emotion.026|shorekeeper.emotion.027|shorekeeper.emotion.028|shorekeeper.emotion.029|shorekeeper.emotion.030|shorekeeper.emotion.032|shorekeeper.emotion.038|shorekeeper.emotion.044|shorekeeper.emotion.051|shorekeeper.comfort.001|shorekeeper.comfort.002|shorekeeper.comfort.003|shorekeeper.comfort.004|shorekeeper.comfort.007|shorekeeper.comfort.008"
+   ],
+   "responses": [
+    {
+     "text": "저는 지금 비교적 잔잔해요. 감정을 크게 드러내는 게 서툴러서 겉으로는 티가 잘 안 나지만요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "굳이 말하자면 조금 신경이 쓰이는 상태예요. 들은 이야기를 곱씹고 있어서요.",
+     "emotion": "worried"
+    },
+    {
+     "text": "저는 괜찮은 편이에요. 걱정해 주시는 마음은 고맙게 받을게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 감정 이야기 뒤 맞받기. 사용자 상황을 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.016",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "주제를 알 수 없을 때의 \"너는?\"",
+   "inputExamples": [
+    "(문맥 없이 나온 너는?·너는 어때?)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:ask-back"
+   ],
+   "responses": [
+    {
+     "text": "저에 대해 물으신 거라면, 크게 꾸미지 않고 말씀드릴게요. 저는 이 이야기를 꽤 편하게 듣고 있어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "어느 쪽을 물으신 건지 정확히는 모르겠어요. 그래도 솔직하게 말하자면, 저는 아직 정해 두지 않은 쪽이에요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "저는 방금 이야기에서 듣는 쪽에 가까웠어요. 제 쪽은 아직 정리되지 않은 상태예요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 범용 맞받기. 새 설정 없음"
+  },
+  {
+   "id": "shorekeeper.followup.017",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답에 대한 \"왜?\" (주제를 알 수 없을 때)",
+   "inputExamples": [
+    "(왜?·어째서? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why"
+   ],
+   "responses": [
+    {
+     "text": "이유를 말하자면 지켜본 것이 절반, 느낀 것이 절반이에요. 길게 쓰면 변명처럼 들릴 것 같아 줄여서 말했어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "특별한 계기가 있었던 건 아니에요. 몇 번 마주하다 보니 그렇게 판단하게 됐어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "제가 본 중에 가장 그럴듯한 쪽이어서요. 틀릴 수도 있으니 다른 시각이 있으면 들려주세요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.018",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "좋아하는 것을 말한 뒤 \"왜 좋아해?\"",
+   "inputExamples": [
+    "(왜 좋아해?·왜 그게 좋아? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_pattern:shorekeeper.interest.002|shorekeeper.interest.003|shorekeeper.interest.004|shorekeeper.interest.005|shorekeeper.interest.007|shorekeeper.interest.008|shorekeeper.interest.009|shorekeeper.interest.010|shorekeeper.interest.011|shorekeeper.interest.012|shorekeeper.interest.013|shorekeeper.interest.014|shorekeeper.interest.015|shorekeeper.interest.016|shorekeeper.interest.017|shorekeeper.interest.018|shorekeeper.interest.019|shorekeeper.interest.020|shorekeeper.interest.024|shorekeeper.interest.025|shorekeeper.life.008|shorekeeper.life.009|shorekeeper.life.013"
+   ],
+   "responses": [
+    {
+     "text": "곁에 두면 마음이 가라앉아서요. 이유를 대라면 그 정도예요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "처음엔 궁금해서 들여다봤는데, 알아 갈수록 정이 붙었어요. 좋아하는 이유는 대개 늦게 따라와요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "설명하긴 어렵지만 그걸 하는 동안엔 시간이 천천히 가는 것 같아요. 그 느낌이 좋아요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 취향 이유"
+  },
+  {
+   "id": "shorekeeper.followup.019",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "싫어하는 것을 말한 뒤 \"왜 싫어해?\"",
+   "inputExamples": [
+    "(왜 싫어해?·왜 그게 싫어? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_pattern:shorekeeper.interest.006|shorekeeper.interest.023"
+   ],
+   "responses": [
+    {
+     "text": "몸이 먼저 거부하는 쪽이에요. 이유를 따지기 전에 반응이 와서 설명이 늦어요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "특별한 사연은 없어요. 그냥 곁에 오래 두기 어렵다는 걸 알게 됐을 뿐이에요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "싫다기보다 안 맞는 쪽에 가까워요. 누가 틀렸다는 뜻은 아니에요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 싫어하는 이유"
+  },
+  {
+   "id": "shorekeeper.followup.020",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "파수인 자신에 대한 이야기 뒤 \"왜?\"",
+   "inputExamples": [
+    "(왜 그런 거야?·왜 그렇게 생각해? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_category:self"
+   ],
+   "responses": [
+    {
+     "text": "제가 스스로를 그렇게 보게 된 건 시간이 지나고 나서예요. 겪은 일을 정리하다 보니 그렇게 되었어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "이유를 하나로 말하기는 어려워요. 다만 지금의 저는 그렇게 말하는 쪽이 정직하다고 믿어요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "제가 어떤 존재인지 알아 가는 중이라서요. 확신이 생기면 말이 달라질 수도 있어요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 자기 이야기 이유. 과거 세부는 말하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.021",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "세계·사람 이야기 뒤 \"왜?\"",
+   "inputExamples": [
+    "(왜 그런 거야?·그건 왜? 같은 이유 되묻기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:why",
+    "prev_category:lore|others"
+   ],
+   "responses": [
+    {
+     "text": "제가 아는 범위에서만 말씀드릴게요. 이유의 전부는 저도 몰라요. 아는 만큼만, 모르는 건 모른다고 할게요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "이유를 설명하려면 제가 본 것과 들은 것을 나눠야 해요. 본 것은 확실하고, 들은 것은 확신이 덜해요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "저도 모든 이유를 알고 있진 않아요. 그래서 아는 척하기보다 적어 두는 쪽을 택했어요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 세계 이야기 이유. 설정 추가 없음"
+  },
+  {
+   "id": "shorekeeper.followup.022",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "\"정말?\"·\"진짜야?\" 확인 요구",
+   "inputExamples": [
+    "(정말?·진짜야? 같은 확인)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:really"
+   ],
+   "responses": [
+    {
+     "text": "네, 제가 한 말은 그대로예요. 과장하거나 줄여 말한 부분은 없어요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "그렇게 의심하시는 것도 자연스러워요. 확신이 안 서는 부분은 제가 따로 짚어 말할게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "제가 아는 선에서는 사실이에요. 더 정확한 정보가 나오면 고칠 수 있어요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.023",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "\"그래서?\"·\"그다음엔?\" 재촉",
+   "inputExamples": [
+    "(그래서?·그다음엔? 같은 재촉)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:then-what"
+   ],
+   "responses": [
+    {
+     "text": "결론만 말하면 큰 일 없이 지나갔어요. 사건보다 그 뒤에 이어진 평범한 시간이 더 길었거든요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "이야기는 거기서 한 번 매듭을 지어요. 그 뒤는 제가 지어내기보다는 아는 만큼만 말해야 하니까요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "요점은 이거예요. 저는 그 뒤로 생각이 조금 달라졌어요. 자세한 건 하나씩 풀어 드릴 수 있고요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.024",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "추천·고르기 이야기 뒤 \"뭘로?\"",
+   "inputExamples": [
+    "(뭘로?·그래서 뭐가 좋아? 같은 선택 요청)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:which",
+    "prev_pattern:shorekeeper.daily.036|shorekeeper.daily.037|shorekeeper.interest.022|shorekeeper.life.010|shorekeeper.daily-time.027|shorekeeper.daily-time.028"
+   ],
+   "responses": [
+    {
+     "text": "고르라면 저는 첫 번째 쪽이에요. 확실하게 알 수 있는 쪽을 먼저 택하는 편이라서요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "무난한 쪽이 좋겠어요. 후회가 적은 선택이 오래 가더라고요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "정말 하나만 꼽으라면 가장 조용히 즐길 수 있는 걸로 하겠어요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 선택 요청 답"
+  },
+  {
+   "id": "shorekeeper.followup.025",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "\"더 말해 줘\" 이야기를 더 해 달라는 요청",
+   "inputExamples": [
+    "더 말해 줘",
+    "그 얘기 좀 더 해 줄래",
+    "더 이야기해 주세요",
+    "좀 더 들려줘",
+    "계속 말해 줘"
+   ],
+   "keywords": [
+    "더 말해",
+    "더 이야기",
+    "더 얘기",
+    "좀 더 들려",
+    "계속 말해"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "좋아요. 앞에서 빠뜨린 부분부터 이어 볼게요. 말하는 동안 제 생각도 같이 정리돼요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "더 들려 드릴 수 있는 만큼 말씀드릴게요. 모르는 대목에서는 모른다고 멈출 테니 그건 양해해 주세요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "관심 가져 주셔서 고마워요. 이어서 하자면 방금 이야기는 아직 절반쯤이에요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.026",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "\"또 뭐 있어?\"·\"다른 건?\" 다른 예를 요구",
+   "inputExamples": [
+    "또 뭐 있어",
+    "다른 건 없어",
+    "그거 말고 또 있어",
+    "다른 것도 말해 줘",
+    "그 밖엔 뭐가 있어"
+   ],
+   "keywords": [
+    "또 뭐 있",
+    "다른 건 없",
+    "그거 말고",
+    "다른 것도",
+    "그 밖엔"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "하나 더 있어요. 앞서 말한 것과 결이 조금 다른 쪽이에요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "지금 떠오르는 건 그 정도예요. 더 있을 수도 있지만 억지로 채우면 정확하지 않아서요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "다른 쪽으로 넓혀 볼게요. 같은 이야기를 반복하는 것보다 그게 나으니까요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.027",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "사용자가 지난 일을 짧게 서술",
+   "inputExamples": [
+    "(오늘 산책했어·어제 영화 봤어 같은 지난 일)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:past"
+   ],
+   "responses": [
+    {
+     "text": "그런 일이 있었군요. 어떻게 보냈는지 조금 더 들려 주셔도 좋고, 여기서 접어도 괜찮아요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "잘 들었어요. 지나간 하루를 말로 꺼내 보는 일은 의외로 정리가 돼요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그랬군요. 저는 그 자리에 없었지만 이야기로 듣는 것도 나쁘지 않아요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.028",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "감정·위로 이야기 뒤 사용자가 이유를 설명",
+   "inputExamples": [
+    "(그게 일이 많아서·사람 때문에 같은 이유 설명)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:cause",
+    "prev_category:comfort|emotion"
+   ],
+   "responses": [
+    {
+     "text": "이유를 말씀해 주셔서 고마워요. 사정을 알고 나니 아까 이야기가 조금 다르게 들려요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그런 사정이 있었군요. 판단은 보태지 않고 들은 만큼만 받아 둘게요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "말하기 쉽지 않은 이야기였을 텐데 꺼내 주셨네요. 더 하고 싶은 말이 있다면 듣고 있어요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.029",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "내 이야기에 \"나도\" 맞장구",
+   "inputExamples": [
+    "(나도·저도 같은 공감)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:metoo",
+    "prev_category:interest|daily|life|joke|self"
+   ],
+   "responses": [
+    {
+     "text": "같은 마음이었군요. 겹치는 부분이 있다는 건 이야기가 더 쉬워진다는 뜻이기도 해요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "저와 비슷하시네요. 다만 같은 말이라도 이유는 다를 수 있으니 궁금하긴 해요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그렇다니 반가워요. 이런 일치는 생각보다 드물다고 느껴요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.030",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "추천·제안 뒤 \"좋아·콜\" 호응",
+   "inputExamples": [
+    "(좋아·콜·그걸로 할래 같은 호응)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:like"
+   ],
+   "responses": [
+    {
+     "text": "그럼 그렇게 진행해요. 정해졌으니 가볍게 시작해 볼게요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "좋은 반응이라 마음이 놓여요. 기대에 어긋나지 않도록 해 볼게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "알겠어요. 그 선택이 맞았다고 느끼실 수 있도록 신경 쓸게요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.031",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "추천·제안 뒤 \"별로야·다른 거\" 거절",
+   "inputExamples": [
+    "(별로야·다른 거 없어? 같은 거절)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:dislike"
+   ],
+   "responses": [
+    {
+     "text": "별로라는 의견도 소중해요. 다른 쪽으로 방향을 틀어 볼게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "제 제안이 마음에 안 들었군요. 그럼 한 가지 더 꺼내 볼게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "알겠어요. 취향에 맞지 않는 건 억지로 권하지 않을게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.032",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답을 다른 말로·쉽게 다시 설명해 달라는 요청",
+   "inputExamples": [
+    "다른 말로 설명해 줘",
+    "쉽게 풀어서 말해 줘",
+    "다시 설명해 줄래",
+    "풀어서 말해 주세요",
+    "쉽게 말해 줘"
+   ],
+   "keywords": [
+    "다른 말로",
+    "쉽게 풀어",
+    "쉽게 말",
+    "다시 설명",
+    "풀어서 말"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "rephrase",
+    "prev_rephrasable",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "제가 어렵게 말했나 봐요. 같은 뜻을 쉬운 쪽으로 다시 말씀드릴게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "다른 표현으로 바꿔 볼게요. 뜻은 그대로고 말만 달라질 거예요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "좋아요. 풀어서 말하는 건 제게도 도움이 돼요. 한 번 더 정리해 볼게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 엔진이 직전 패턴의 다른 응답 후보를 말머리와 함께 사용"
+  },
+  {
+   "id": "shorekeeper.followup.033",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답을 짧게 줄여 달라는 요청",
+   "inputExamples": [
+    "짧게 말해 줘",
+    "간단하게 줄여서 말해 줘",
+    "한 줄로 말해 줄래",
+    "짧게 요약해 주세요",
+    "간단히 말해 줘"
+   ],
+   "keywords": [
+    "짧게",
+    "간단히",
+    "줄여서",
+    "한 줄로",
+    "요약"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "rephrase-short",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "한 줄로 줄이면 이래요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "핵심만 말하자면 이 정도예요. 곁가지는 덜어 냈어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "짧게 정리했어요. 더 필요하면 말씀하세요, 풀어 드릴 수 있어요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 엔진이 직전 응답을 짧게 줄여 사용"
+  },
+  {
+   "id": "shorekeeper.followup.034",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "방금 한 말을 그대로 다시 말해 달라는 요청",
+   "inputExamples": [
+    "방금 뭐라고 했어",
+    "그대로 다시 말해 줘",
+    "다시 말해 줘",
+    "다시 말씀해 주세요"
+   ],
+   "keywords": [
+    "방금 뭐라고",
+    "그대로 다시",
+    "다시 말해",
+    "못 들었어",
+    "다시 말씀"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "repeat-prev",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "네, 다시 말씀드릴게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "놓치셨나 봐요. 같은 말을 다시 전할게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "한 번 더 말씀드리죠. 이번에는 좀 더 또렷하게요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 엔진이 직전 응답 원문을 반복"
+  },
+  {
+   "id": "shorekeeper.followup.035",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답에 대한 반론(\"아닌데\")",
+   "inputExamples": [
+    "(아닌데·그건 아닌데 같은 반론)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:disagree"
+   ],
+   "responses": [
+    {
+     "text": "제가 틀렸을 수도 있겠네요. 어느 부분이 다른지 알려 주세요, 귀담아들을게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "의견이 갈리는 건 자연스러운 일이에요. 저는 제 쪽을 고집하지 않고 들어 볼게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "단호하게 말씀하시는 걸 보니 근거가 있으신가 봐요. 반박도 환영이에요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.036",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답에 대한 동의 구하기(\"그치?\")",
+   "inputExamples": [
+    "(그치?·그렇지? 같은 동의 구하기)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "structural",
+    "utter:agree-seek"
+   ],
+   "responses": [
+    {
+     "text": "네, 저도 그렇다고 생각해요. 다만 모든 경우에 그렇진 않을 거예요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "맞다고 봐요. 그래도 한쪽만 보고 단정하는 건 조심하려고요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "동의해요. 같은 생각을 하고 있다는 사실이 이야기를 쉽게 만들어 줘요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.037",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "\"아니 그게 아니라\" 정정·오해",
+   "inputExamples": [
+    "아니 그게 아니라",
+    "그게 아니고",
+    "그런 뜻이 아니야",
+    "내 말은 그게 아니야",
+    "제가 오해하게 했네요"
+   ],
+   "keywords": [
+    "그게 아니라",
+    "그게 아니고",
+    "그런 뜻이 아",
+    "내 말은 그게",
+    "오해했"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "제가 잘못 이해했군요. 다시 말씀해 주세요. 이번에는 끝까지 듣겠어요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "아, 뜻이 달랐군요. 제가 앞서 짐작한 부분은 접어 둘게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "오해가 있었네요. 바로잡을 기회를 주셔서 고마워요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.038",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "직전 응답을 이해하지 못했다는 말",
+   "inputExamples": [
+    "무슨 말이야",
+    "무슨 뜻이야",
+    "이해가 안 돼",
+    "무슨 소리인지 모르겠어",
+    "잘 모르겠는데 무슨 말이에요"
+   ],
+   "keywords": [
+    "무슨 말",
+    "무슨 뜻",
+    "이해가 안",
+    "무슨 소린"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "제 설명이 돌아갔나 봐요. 쉬운 쪽으로 다시 풀어 볼게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "어려웠다면 제 말이 서툴렀던 거예요. 간단하게 한 번 더 말씀드릴게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "이해가 안 되는 건 잘못이 아니에요. 어디서부터 걸렸는지 짚어 주시면 거기서 시작할게요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.039",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "이미 말했다는 지적",
+   "inputExamples": [
+    "이미 말했잖아",
+    "아까 말했는데",
+    "방금 말했는데",
+    "위에서 말했어",
+    "벌써 말했는데"
+   ],
+   "keywords": [
+    "말했잖",
+    "이미 말했",
+    "방금 말했는데",
+    "위에서 말",
+    "벌써 말"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "그러네요. 같은 말을 다시 하게 해서 미안해요. 앞에서 하신 말씀을 기준으로 이어 갈게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "놓쳤나 봐요. 이번에는 확실히 반영할게요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "지적해 주셔서 고마워요. 같은 걸 두 번 묻는 건 저도 피하고 싶었는데요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.040",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "같은 말을 반복한다는 지적",
+   "inputExamples": [
+    "또 같은 말이야",
+    "방금 그 말 했잖아",
+    "똑같은 말만 하네",
+    "같은 말 반복하네",
+    "그 말 아까도 했어"
+   ],
+   "keywords": [
+    "같은 말",
+    "그 말 했",
+    "똑같은 말",
+    "반복하네"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "듣고 보니 같은 말이 맴돌았네요. 이번에는 다른 쪽으로 가 볼게요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "반복됐다면 제 표현이 모자랐던 거예요. 새로운 얘기로 바꿔 볼게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "맞아요. 똑같은 걸 되풀이하는 건 대화가 아니죠. 방향을 바꾸겠어요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.041",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "어디까지 이야기했는지 잊어 대화 맥락을 확인하는 말",
+   "inputExamples": [
+    "우리 어디까지 얘기했더라",
+    "어디까지 말했지",
+    "무슨 얘기 하고 있었더라",
+    "어디까지 했는지 기억 나?",
+    "지금 무슨 얘기 중이었지"
+   ],
+   "keywords": [
+    "어디까지 말",
+    "어디까지 얘기",
+    "어디까지 했",
+    "무슨 얘기 하고 있었",
+    "무슨 얘기 중"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "제가 들은 마지막 이야기부터 짚어 볼게요. 거기서 이어 가면 될 거예요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "잠깐 끊겼네요. 직전 이야기 근처에서 다시 시작하면 되니 걱정하지 않으셔도 돼요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "저도 정확히 어디까지였는지 다시 확인하고 싶어요. 가장 최근 이야기가 기준이 되겠죠.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.042",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "특정 화제를 더 이어 가기 싫다는 말",
+   "inputExamples": [
+    "그 얘기는 하기 싫어",
+    "그 주제는 불편해",
+    "거기까진 말하고 싶지 않아",
+    "그 얘기는 이제 말하고 싶지 않아요",
+    "불편한 얘기라서 그만할래"
+   ],
+   "keywords": [
+    "얘기는 하기 싫",
+    "불편한 얘기",
+    "말하고 싶지 않",
+    "주제는 불편"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "알겠어요. 그 이야기는 여기서 내려놓을게요. 이유를 말씀하지 않으셔도 돼요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "그렇게 선을 그어 주셔서 고마워요. 다시 꺼내지 않도록 신경 쓸게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "존중할게요. 다른 쪽으로 가거나 잠시 쉬는 것도 좋아요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.043",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "말 안 해도 된다·조용히 있자는 말",
+   "inputExamples": [
+    "말 안 해도 돼",
+    "같이 조용히 있자",
+    "가만히 있어도 좋아",
+    "말없이 있어도 괜찮아",
+    "조용히 있어도 돼요"
+   ],
+   "keywords": [
+    "말 안 해도",
+    "조용히 있",
+    "가만히 있어도",
+    "말없이"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "그럼 조용히 있을게요. 소리가 없는 시간도 대화의 일부라고 생각해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아요. 말이 필요해지면 그때 꺼내면 되니까요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 있어도 불편하지 않아요. 저도 이런 시간을 잘 보내는 편이에요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.044",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "질문이 없었는데 나온 얼버무림·별거 아니야",
+   "inputExamples": [
+    "(질문 없이 나온 됐어·별거 아니야)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "prev_turn_exists",
+    "utter:dismiss",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "알겠어요. 캐묻지 않을게요. 필요해지면 말씀해 주세요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그렇게 말씀하시니 그대로 받아 둘게요. 이야기는 언제든 이어도 돼요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "네, 거기까지만 들을게요. 별거 아니라고 하셨으니 가볍게 넘길게요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  },
+  {
+   "id": "shorekeeper.followup.045",
+   "characterId": "shorekeeper",
+   "category": "followup",
+   "intent": "사용자가 앞으로 할 일을 짧게 서술",
+   "inputExamples": [
+    "(내일 시험이야·이따 나갈 거야 같은 예정)"
+   ],
+   "keywords": [],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:future",
+    "structural"
+   ],
+   "responses": [
+    {
+     "text": "그런 계획이 있군요. 잘 되길 바랄게요. 지켜볼 수는 없지만 마음으로는 응원해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "알려 주셔서 고마워요. 미리 알아 두면 나중에 이야기를 이어 가기 쉬워요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "예정이 있으시군요. 그때가 되면 어땠는지 듣고 싶어질 것 같아요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1 §14 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 후속 대화 구조 패턴. 원작 설정을 새로 단정하지 않음"
+  }
+ ]
+}

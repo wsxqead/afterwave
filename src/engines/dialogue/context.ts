@@ -1,6 +1,5 @@
 import type { ChatMessage } from '@/types';
 import { extractCandidates, type Candidate } from '@/memory/extract';
-import { NOUN_END_I } from '@/memory/extract';
 import { searchLore } from '@/lorebook';
 import { normalize } from './normalize';
 import { detectStates, type StateName } from './states';
@@ -118,7 +117,6 @@ export function resolveEllipsis(raw: string, ctx: ConvContext, history: readonly
   return null;
 }
 
-const TIME_OR_PRONOUN = /^(오늘|어제|내일|모레|요즘|요새|지금|아까|방금|이번|다음|나는|난|나도|내가|나|너|너는|넌|우리|저|제가|좀|진짜|정말|너무|그냥|근데|그런데|그래서|그리고|아니|응|네|그|이|저|그거|이거|그게|이게|그건|이건|뭐|왜|어떻게|혹시|아직|이제|벌써|또)$/;
 /** 서술어 꼴(…했어·…있어·…하는·…싶어 등)로 끝나는 어절은 중심 단어에서 뺀다 */
 const PREDICATE_FORM = /(?:봤어|했어|있어|없어|같아|싶어|거든|인데|하는|했는|할까|해야|해요|했다|한다|이야|이에요|예요|인가|던데|는데|어서|아서|으니|니까|라며|이라며|다며|하나|하고|해서|어요|았어|었어|해|돼|야|요|다)$/;
 
@@ -128,17 +126,11 @@ const PREDICATE_FORM = /(?:봤어|했어|있어|없어|같아|싶어|거든|인�
  */
 export function focusTerm(text: string, exclude: readonly string[] = []): string | null {
   const facts = extractCandidates(text, 0).filter((c) => !c.sensitive);
-  if (facts[0] && facts[0].kind !== 'name') return facts[0].subject.length <= 8 ? facts[0].subject : null;
-  const content = (raw: string): string | null => {
-    const t = NOUN_END_I.test(raw) ? raw : raw.replace(/(?:에서|에게|한테|으로|이랑|하고|에는|에도|이|가|은|는|을|를|에|와|과|도|만|의|로|랑)$/, '');
-    if (t.length < 2 || TIME_OR_PRONOUN.test(t) || exclude.includes(t) || PREDICATE_FORM.test(t)) return null;
-    return t;
-  };
+  if (facts[0] && facts[0].kind !== 'name' && !exclude.includes(facts[0].subject)) return facts[0].subject.length >= 2 && facts[0].subject.length <= 8 && /[가-힣A-Za-z0-9]/.test(facts[0].subject) && !/^[ㄱ-ㅎㅏ-ㅣ]+$/.test(facts[0].subject) && !PREDICATE_FORM.test(facts[0].subject) ? facts[0].subject : null;
   const lore = searchLore(text)[0];
   if (lore) return lore.term;
-  for (const raw of normalize(text).split(' ')) {
-    const t = content(raw);
-    if (t) return t;
-  }
-  return null;
+  // Phase 5-A: 문장의 첫 내용어를 그대로 잘라 쓰면 "ㅎㅇ 얘기"·"좋아하 얘기"·"그럼 얘기" 같은 깨진 말이 나온다.
+  // 추출된 사실·로어북 용어가 없으면 인식된 대화 주제의 이름(음식·음악 …)만 쓰고, 그것도 없으면 짚지 않는다.
+  const topic = detectTopics(text)[0];
+  return topic ? TOPICS[topic].label : null;
 }

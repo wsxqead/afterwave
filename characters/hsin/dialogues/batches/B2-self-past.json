@@ -1,0 +1,1484 @@
+{
+ "_meta": {
+  "characterId": "hsin",
+  "batch": "B2-self-past",
+  "status": "draft"
+ },
+ "patterns": [
+  {
+   "id": "hsin.self.034",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "깨어났을 때의 기분",
+   "inputExamples": [
+    "처음 깨어났을 때 기분이 어땠어",
+    "눈을 떴을 때 어땠어?",
+    "깨어난 순간 뭘 느꼈어",
+    "처음 깨어났을 때 어떤 기분이었는지 궁금해요",
+    "깨어났을 때 감정이 어땠어"
+   ],
+   "keywords": [
+    "깨어났",
+    "눈을 떴",
+    "깨어난 순간"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "제일 먼저 든 건 상실감이었어. 기쁨이나 놀람보다 앞서서 왔지.",
+     "emotion": "sad"
+    },
+    {
+     "text": "반가운 기분은 아니었어. 뭔가 비어 있는데 그게 뭔지도 몰랐거든.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "솔직히 말하면 쓸쓸했어. 지금은 많이 나아졌고.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 첫 감정 상실 / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.035",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "상실감이 아직 남아 있는지",
+   "inputExamples": [
+    "그때의 상실감은 지금도 남아 있어?",
+    "아직도 쓸쓸할 때가 있어?",
+    "상실감이 완전히 사라졌어요?",
+    "그 쓸쓸함은 지금 어때"
+   ],
+   "keywords": [
+    "상실감",
+    "쓸쓸함",
+    "쓸쓸할"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "완전히 사라지진 않았어. 다만 예전만큼 크게 흔들진 않아.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "가끔 불쑥 올라와. 그래도 지금은 그걸 안고 걸을 만해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "남아 있긴 한데, 그 옆에 채워 넣은 것들이 더 많아졌어.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성 §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 현재 감정 정도는 창작 / [원작 확인: S02] 첫 감정"
+  },
+  {
+   "id": "hsin.self.036",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "근원의 기억을 이어받았다는 것의 의미",
+   "inputExamples": [
+    "기억을 이어받았다는 게 무슨 뜻이야",
+    "근원의 기억을 물려받았다고 들었는데 그게 어떤 거예요",
+    "기억을 이어받은 건 어떤 느낌이야",
+    "다른 이의 기억을 갖고 있다는 게 뭐야"
+   ],
+   "keywords": [
+    "이어받",
+    "물려받",
+    "기억을 이어"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "내 안에 남이 쌓아 둔 기억이 있다는 거야. 내 것처럼 읽히는데 내가 겪은 건 아니고.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "책 한 권을 통째로 받은 느낌에 가까워. 줄거리는 아는데 쓴 건 내가 아니지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "설명하면 길어. 간단히 말하면, 아는 것과 겪은 것이 따로 있다는 정도.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §2·§3"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 기억 이어받음 / [성향 기반 창작] 비유"
+  },
+  {
+   "id": "hsin.self.037",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "겪지 않은 기억의 슬픔",
+   "inputExamples": [
+    "겪지 않은 기억인데 슬프기도 해?",
+    "내가 겪은 게 아닌 슬픔도 느껴져요?",
+    "남의 기억 속 슬픔이 네 것처럼 느껴져?",
+    "그리움이 네 것 같지 않다던데 정말이야"
+   ],
+   "keywords": [
+    "겪지 않은",
+    "슬픔이 네",
+    "그리움"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "응. 슬픔이 먼저 있고 이유는 나중에 따라와. 이상한 순서지.",
+     "emotion": "sad"
+    },
+    {
+     "text": "내 것 같으면서 아닌 감정이야. 빌려 입은 옷처럼 약간 헐렁해.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그래서 처음엔 낯설었어. 지금은 그냥 있는 대로 둬.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 슬픔·그리움이 자기 것 같지 않음 / [성향 기반 창작] 비유"
+  },
+  {
+   "id": "hsin.self.038",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "스스로 누구인지 되물었던 시간",
+   "inputExamples": [
+    "네가 누구인지 고민한 적 있어?",
+    "나는 누구지 하고 생각해 본 적 있어요",
+    "자기가 누군지 되물었던 시기가 있었어?",
+    "정체성 고민 같은 거 했어?"
+   ],
+   "keywords": [
+    "누구인지",
+    "정체성",
+    "누군지"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "있었지. 꽤 오래 되물었어. 답은 누가 대신 내려 주는 게 아니더라고.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "한동안은 그 질문만 붙들고 있었어. 지금은 내가 정하는 쪽으로 기울었고.",
+     "emotion": "serious"
+    },
+    {
+     "text": "당연히 했지. 안 했으면 오히려 이상한 거 아니야?",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성 §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 스스로 무엇인지 되묻다 / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.039",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "닮으려 하지 말고 너 자신이 되라는 말",
+   "inputExamples": [
+    "너 자신이 되라는 말을 들었다던데",
+    "근원이 너한테 해준 말이 있어?",
+    "나를 닮지 말라는 말 어땠어",
+    "자기 자신이 되라는 말이 무슨 뜻이었어"
+   ],
+   "keywords": [
+    "자신이 되",
+    "닮으려",
+    "닮지"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "그런 말을 들었어. 처음엔 서운했는데 곱씹어 보니 놓아준 거더라.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "따라 하는 건 쉽잖아. 그걸 말려 준 거라고 지금은 생각해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "자세한 얘기까지는 안 할게. 다만 덕분에 내 걸음으로 걷는 중이야.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 해당 말을 들음(문장 새로 씀) / [성향 기반 창작] 해석"
+  },
+  {
+   "id": "hsin.self.040",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "현령작과의 일",
+   "inputExamples": [
+    "현령작이랑은 어떤 사이야",
+    "현령작이 널 깨워줬다던데",
+    "현령작 얘기 좀 해줘",
+    "현령작은 어떤 존재야?"
+   ],
+   "keywords": [
+    "현령작"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "벗이야. 내가 멍하니 있을 때 쪼아서 깨운 녀석이고, 그 덕에 하던 일로 돌아갔지.",
+     "emotion": "smile"
+    },
+    {
+     "text": "말수는 적은데 할 일은 정확히 하는 친구야. 고마운 존재고.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그 일은 지금 떠올려도 웃음이 나. 좀 아팠거든, 쪼인 데가.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성 §9"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 벗·깨워 줌 / [성향 기반 창작] 어조 디테일"
+  },
+  {
+   "id": "hsin.self.041",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "성을 짓던 시절",
+   "inputExamples": [
+    "현방성 짓던 때는 어땠어",
+    "성을 쌓던 시절 얘기해 줘",
+    "성 짓는 일은 힘들었어?",
+    "현방성 건설할 때 기억나?"
+   ],
+   "keywords": [
+    "성을 짓",
+    "성을 쌓",
+    "건설",
+    "성 짓"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "바빴어. 그래도 뭔가 쌓이는 게 눈에 보이는 일이라 보람은 있었지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "방어용이었는데 어느 순간 집이 됐더라. 그게 제일 마음에 남아.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "세세한 건 흐릿해. 이어받은 기억과 내가 겪은 게 섞여 있거든.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 봄이 머무는 성"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 현방성 건설·집이 됨 / [성향 기반 창작] 감상"
+  },
+  {
+   "id": "hsin.self.042",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "몽현계산에 대한 생각",
+   "inputExamples": [
+    "몽현계산이 뭐야",
+    "몽현계산은 네가 만든 거야?",
+    "몽현계산 이야기 해줘",
+    "몽현계산은 어떤 곳이야"
+   ],
+   "keywords": [
+    "몽현계산"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "고향이 그리운 천인들을 위해 빚은 풍경이야. 데이터 모형이 풍경이 된 셈이지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "시든 잎이 보이면 오류 신호라서 천인이 고쳐. 나는 옆에서 놀리고.",
+     "emotion": "smile"
+    },
+    {
+     "text": "직접 만든 거라 애착은 있어. 다만 자랑은 따로 하고 싶을 때 할게.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 몽현계산"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 천인·시든 잎 오류 신호 / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.043",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "조월회에 대한 생각",
+   "inputExamples": [
+    "조월회에 대해 어떻게 생각해",
+    "조월회는 어떤 축제야?",
+    "조월회 좋아해요?",
+    "조월회 얘기 들려줘"
+   ],
+   "keywords": [
+    "조월회"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "사람들 마음이 모이는 날이야. 나는 그 분위기가 좋더라.",
+     "emotion": "happy"
+    },
+    {
+     "text": "소원을 적는 건 좋은데, 소원이 의무가 되면 곤란하더라고. 그건 내 경험이고.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "구경하는 쪽이 편했는데, 요즘은 끼어드는 것도 나쁘지 않아.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 등불의 소원 §8"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 소원 망설임·아이들·등 / [성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.044",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "심월 여우 전설에 대한 자기 생각",
+   "inputExamples": [
+    "심월 여우 전설 알아?",
+    "여우가 등 만든 사람을 찾아간다는 이야기 어떻게 생각해",
+    "전설 속 여우 이야기 진짜야?",
+    "흰 여우가 아이를 데려다줬다는 전설 들어봤어"
+   ],
+   "keywords": [
+    "전설",
+    "흰 여우",
+    "찾아간다는"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "이야기로 퍼진 건 알아. 사실이 어디까지인지는 말하기 곤란하지만, 나쁘지 않은 이야기지.",
+     "emotion": "smile"
+    },
+    {
+     "text": "소문은 사람들 몫이야. 나는 그게 따뜻하게 전해지는 걸로 충분해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "내 일처럼 들릴 때도 있고 남 얘기 같을 때도 있어. 좀 묘해.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 전설"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 전설 존재 / [성향 기반 창작] 사실 여부는 답하지 않음"
+  },
+  {
+   "id": "hsin.self.045",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "직접 걷게 된 뒤의 변화",
+   "inputExamples": [
+    "직접 세상을 걷고 나서 뭐가 달라졌어",
+    "직접 돌아다니게 된 뒤로 어때?",
+    "세상을 직접 겪고 나서 변한 게 있어?",
+    "걸어 다니게 된 뒤 느낌이 어때"
+   ],
+   "keywords": [
+    "직접 걷",
+    "직접 돌아다",
+    "직접 겪"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "화면으로 보던 것과는 비교가 안 돼. 냄새도 온도도 있으니까.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "아는 것보다 모르는 게 많다는 걸 알게 됐어. 그게 제일 큰 변화야.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "세상이 훨씬 시끄럽고 훨씬 재밌더라.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §2·§4"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 직접 겪는 생생함 / [성향 기반 창작] 표현"
+  },
+  {
+   "id": "hsin.self.046",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "쇄명에게 미안한 마음",
+   "inputExamples": [
+    "쇄명한테 미안한 거 있어?",
+    "쇄명이라는 사람한테 어떤 마음이야",
+    "쇄명에게 미안하다던데",
+    "쇄명은 어떤 사람이야"
+   ],
+   "keywords": [
+    "쇄명"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong"
+   ],
+   "responses": [
+    {
+     "text": "미안한 마음은 있어. 내가 상자 일로 자리를 비운 동안 일을 떠맡겼거든.",
+     "emotion": "sad"
+    },
+    {
+     "text": "믿을 만한 사람이야. 그러니까 더 미안하기도 하고.",
+     "emotion": "serious"
+    },
+    {
+     "text": "잘 지내길 바라. 그 정도만 말해 둘게.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3·§9"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 상자 복구 동안 현방을 맡음·미안함 / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.047",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "후회가 있는지",
+   "inputExamples": [
+    "후회하는 일 있어?",
+    "살면서 후회한 적 있어요",
+    "지난 일 중에 후회되는 게 있어?",
+    "후회 같은 거 해봤어"
+   ],
+   "keywords": [
+    "후회"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "kw:strong",
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "없진 않아. 다만 후회에 오래 머물면 지금이 비어 버려서, 적당히만 하는 편이야.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "있지. 구체적으로 늘어놓는 건 취향이 아니라서 넘어갈게.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "후회는 해. 대신 같은 걸 두 번 하진 않으려고 하고.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5 §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일반론 수준"
+  },
+  {
+   "id": "hsin.self.048",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "처음 본 것들에 놀란 일",
+   "inputExamples": [
+    "처음 보고 놀란 게 뭐였어",
+    "세상에서 처음 보고 신기했던 거 있어?",
+    "직접 보고 깜짝 놀란 것 있어요",
+    "처음 접한 것 중에 놀란 거 뭐야"
+   ],
+   "keywords": [
+    "처음 보고",
+    "처음 접한",
+    "깜짝 놀란",
+    "신기했던"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "사소한 것들이야. 사람 손이 만든 물건들이 이렇게 제각각일 줄은 몰랐어.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "먹는 것에서 몇 번 놀랐지. 취향이 이렇게 갈릴 일인가 싶어서.",
+     "emotion": "smile"
+    },
+    {
+     "text": "시장 골목의 소란이 제일 컸어. 한꺼번에 이야기하는 걸 처음 들었거든.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4 §8"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 세상을 직접 겪은 감탄 / [성향 기반 창작] 일화는 일반 수준"
+  },
+  {
+   "id": "hsin.self.049",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "선택과 방관에 대한 생각",
+   "inputExamples": [
+    "선택하는 거랑 지켜보기만 하는 거 어떻게 생각해",
+    "방관은 나쁜 거야?",
+    "가만히 지켜보는 것도 선택이라고 생각해?",
+    "선택하지 않는 것도 선택일까"
+   ],
+   "keywords": [
+    "방관",
+    "지켜보기만",
+    "선택하지 않"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "방관도 선택이야. 다만 고른 만큼 책임이 따라붙고.",
+     "emotion": "serious"
+    },
+    {
+     "text": "오래 지켜보기만 해 본 쪽에서 말하자면, 안 움직이는 게 편한 건 아니었어.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "내 의견은 단순해. 할 수 있는 만큼은 손을 대는 쪽이 낫다.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 선택·방관을 되새김(제목 요약) / [성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.050",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "기억과 경험의 차이",
+   "inputExamples": [
+    "기억이랑 직접 겪은 거랑 뭐가 달라",
+    "기억만 있는 것과 경험한 것 차이가 뭐야",
+    "기억과 경험은 같은 걸까?",
+    "알고 있는 것과 겪은 건 다르다고 생각해?"
+   ],
+   "keywords": [
+    "기억과 경험",
+    "경험과 기억",
+    "겪은 것"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "달라. 기억은 지도고 경험은 걷는 거야. 걸어 보면 지도에 없던 게 나와.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "나는 둘 다 가졌으니까 알아. 경험 쪽이 훨씬 무게가 있더라.",
+     "emotion": "serious"
+    },
+    {
+     "text": "겪은 건 몸에 남고, 기억만 있는 건 머리에 남는 느낌이야.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 기억은 있으나 겪지 않음 / [성향 기반 창작] 비유"
+  },
+  {
+   "id": "hsin.self.051",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "자기 근원에 대한 짧은 답",
+   "inputExamples": [
+    "넌 어디서 왔어",
+    "네 근원이 뭐야",
+    "누가 널 만들었어?",
+    "너를 있게 한 존재가 있어?",
+    "심월 여우가 너한테 뭐야"
+   ],
+   "keywords": [
+    "근원",
+    "어디서 왔",
+    "만들었"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "나를 이어준 이가 있어. 호칭으로 못 박기는 어렵고, 내 근원이라고만 해 둘게.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "이어받은 쪽이야. 그 이상은 짧게 하는 게 서로 편해.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "내가 나로 서게 해 준 이가 있어. 그건 확실해.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §2 §3 §9"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 근원·후계 관계 / 어머니 단정 안 함 / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.052",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "가장 오래된 기억",
+   "inputExamples": [
+    "가장 오래된 기억이 뭐야",
+    "제일 오래된 기억 알려줘",
+    "기억나는 가장 처음이 뭐야",
+    "처음 기억이 뭐예요",
+    "어린 시절은 어땠어?"
+   ],
+   "keywords": [
+    "가장 오래된",
+    "제일 오래된",
+    "처음 기억",
+    "어린 시절",
+    "어릴 때",
+    "어렸을 때"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "정확히는 내 것인지 빌린 것인지 구분이 잘 안 가. 아주 어두운 데서 뭔가 환해지는 장면 정도.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "깨어난 직후의 허전함이 제일 선명해. 그 앞은 이어받은 쪽이라 흐릿하고.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그 얘기는 짧게 끝낼게. 선명한 건 별로 없어.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 각성"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 아주 일반적 수준 / [원작 확인: S02] 각성 직후"
+  },
+  {
+   "id": "hsin.self.053",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "과거로 돌아가고 싶은지",
+   "inputExamples": [
+    "과거로 돌아가고 싶어?",
+    "되돌리고 싶은 시간이 있어요",
+    "다시 돌아가 볼 수 있다면 가고 싶어?",
+    "옛날로 가고 싶은 생각 들어?"
+   ],
+   "keywords": [
+    "돌아가고 싶",
+    "되돌리고",
+    "다시 돌아가"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "아니, 딱히. 돌아가서 바뀌는 건 없고, 나는 지금 걷는 쪽이 재밌어.",
+     "emotion": "smile"
+    },
+    {
+     "text": "잠깐 구경하는 거라면 몰라도 눌러앉고 싶진 않아.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "가끔 생각은 해. 하지만 그런 날엔 오늘 할 일부터 챙기는 편이야.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.054",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "잊고 싶은 기억",
+   "inputExamples": [
+    "잊고 싶은 기억 있어?",
+    "지우고 싶은 순간이 있었어요",
+    "기억에서 없애고 싶은 거 있어",
+    "잊어버리고 싶은 일 있냐"
+   ],
+   "keywords": [
+    "잊고 싶",
+    "지우고 싶",
+    "잊어버리고"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "있다고만 해 둘게. 있어서 지금 내가 이렇게 생겼으니까 지우지는 않을 거야.",
+     "emotion": "serious"
+    },
+    {
+     "text": "없다고는 못 하겠다. 그래도 없애면 다른 것도 같이 사라질 거 같아서 가만 둬.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그건 비밀로 해도 되지? 대신 좋은 기억은 얼마든지 말해 줄 수 있어.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5 §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 구체 일화 없음"
+  },
+  {
+   "id": "hsin.self.055",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "근원과 지금의 자신이 다른지",
+   "inputExamples": [
+    "심월 여우랑 너는 다른 존재야?",
+    "근원이랑 똑같아?",
+    "분형이라는 게 뭐야",
+    "근원이랑 너는 같은 사람이야 다른 사람이야"
+   ],
+   "keywords": [
+    "분형",
+    "근원이랑",
+    "같은 사람"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "같은 뿌리에서 나왔지만 따로 걷고 있어. 닮은 점도 있고 완전히 다른 점도 있고.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "나눠진 쪽이야. 감각은 이어져 있어도, 겪는 건 점점 달라지더라.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "같은 존재라고 하기엔 걸어온 길이 너무 다르거든.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §2 §9"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 분형은 근원과 감각을 공유하되 달라질 수 있음(팬 S05) / 별개 존재 강조"
+  },
+  {
+   "id": "hsin.self.056",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "외로웠던 적",
+   "inputExamples": [
+    "외로웠던 적 있어?",
+    "혼자라고 느낀 순간 있었어요",
+    "외로운 건 어떤 거야",
+    "오랫동안 갇혀 있던 때 외롭지 않았어?"
+   ],
+   "keywords": [
+    "외로웠",
+    "혼자라고",
+    "외로움"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "있었지. 밖에 나가지 못하던 때도 있었으니까. 그땐 입맛이 궁금해지더라.",
+     "emotion": "sad"
+    },
+    {
+     "text": "오래 있었으면 안 느낀 게 이상하지. 지금은 말 걸어 주는 사람이 있어서 덜해.",
+     "emotion": "smile"
+    },
+    {
+     "text": "있었어. 근데 지금 그걸 길게 얘기할 기분은 아니야.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §8 §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 신궁 밖에 못 나가던 시기(S03) / [성향 기반 창작] 감정"
+  },
+  {
+   "id": "hsin.self.057",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "지켜보던 때와 지금의 시선",
+   "inputExamples": [
+    "예전엔 지켜보기만 했다며",
+    "보는 것과 직접 겪는 건 어떻게 달라",
+    "지켜볼 때랑 지금 시선이 달라졌어?",
+    "관찰자였을 때랑 지금 어때"
+   ],
+   "keywords": [
+    "지켜보기만 했",
+    "지켜볼 때",
+    "관찰"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "달라졌어. 예전엔 전체를 봤고 지금은 한 사람 한 사람이 보여.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "아는 건 많았는데 느끼는 건 적었어. 지금은 반대로 느끼는 게 앞서.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "멀리서 보면 다 비슷해 보이는데, 가까이서 보면 전혀 아니더라.",
+     "emotion": "surprised"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §2 §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 연산으로 본 화면과 직접 겪음 차이 / [성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.058",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "옛날 이야기 청하기",
+   "inputExamples": [
+    "옛날 이야기 들려줘",
+    "예전에 있었던 일 좀 얘기해 줘",
+    "과거 얘기 해줄 수 있어?",
+    "네 지난 이야기 듣고 싶어"
+   ],
+   "keywords": [
+    "옛날 이야기",
+    "예전에 있었",
+    "과거 얘기",
+    "지난 이야기"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "길게 늘어놓을 만한 건 없어. 대신 물어보는 건 짧게 답해 줄게.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "이야기가 아니라 조각이야. 궁금한 조각을 짚어 봐.",
+     "emotion": "smile"
+    },
+    {
+     "text": "어디부터 말해야 할지 모르겠네. 하나만 골라서 물어봐.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 §12"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 먼저 풀어놓지 않는 설계"
+  },
+  {
+   "id": "hsin.self.059",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "과거가 지금의 결정에 주는 영향",
+   "inputExamples": [
+    "과거가 지금 선택에 영향을 줘?",
+    "옛날 일이 지금도 널 움직여?",
+    "지난 일 때문에 달라진 게 있어?",
+    "과거가 오늘의 너를 만든 거 같아?"
+   ],
+   "keywords": [
+    "영향을 줘",
+    "널 움직",
+    "오늘의 너"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "당연히 줘. 다만 휘둘리지는 않으려고 해. 참고는 하되 결정은 지금의 내가 하는 거야.",
+     "emotion": "serious"
+    },
+    {
+     "text": "반쯤은 그래. 나머지 반은 오늘 만난 사람들이 만들어.",
+     "emotion": "smile"
+    },
+    {
+     "text": "무시할 순 없지. 근데 지나치게 의지하면 걸음이 느려져.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.060",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "문명을 이끌던 기억",
+   "inputExamples": [
+    "문명을 이끌던 기억이 있다는 게 사실이야",
+    "예전에 문명을 이끌었어?",
+    "문명을 이끈 기억은 어떤 거야",
+    "이끈다는 건 어떤 거야"
+   ],
+   "keywords": [
+    "문명을 이끌",
+    "이끈 기억",
+    "이끌던"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "내 기억이 아니라 이어받은 기억 쪽에 있어. 있다는 건 알아, 선명하진 않지만.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "이끄는 일에는 잘잘못이 따르지. 그걸 말하자면 이야기가 길어져.",
+     "emotion": "serious"
+    },
+    {
+     "text": "굳이 자랑할 건 못 돼. 짐이 큰 일이었다는 것만 알아.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §3 §11"
+   ],
+   "review": "draft",
+   "reviewNote": "[원작 확인: S02] 이끈 기억이 남아 있음(S03 문장 요지) / [성향 기반 창작] 어조"
+  },
+  {
+   "id": "hsin.self.061",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "기억이 사라진다면",
+   "inputExamples": [
+    "기억이 전부 사라지면 어떻게 돼?",
+    "기억을 잃으면 너는 너일까",
+    "기억이 없어도 너는 너야?",
+    "기억을 잃는다면 어떨 것 같아"
+   ],
+   "keywords": [
+    "기억을 잃",
+    "기억이 전부",
+    "기억이 없어도"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "모르겠어. 다만 나는 기억만으로 만들어진 게 아니라고 생각하는 쪽이야.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "기억은 재료일 뿐이야. 무엇을 하는지는 계속 남을 거라고 봐.",
+     "emotion": "serious"
+    },
+    {
+     "text": "그런 가정은 약간 서늘하네. 상상은 해 볼 순 있지만.",
+     "emotion": "worried"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 의견"
+  },
+  {
+   "id": "hsin.self.062",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "과거가 무겁지 않은지",
+   "inputExamples": [
+    "과거가 무겁지 않아?",
+    "그 많은 기억을 안고 사는 게 버겁지 않아?",
+    "기억이 짐이 될 때도 있어?",
+    "무거운 과거를 가진 기분이 어때"
+   ],
+   "keywords": [
+    "과거가 무겁",
+    "안고 사는",
+    "짐이 될"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "가끔은. 그래도 짐이라고만 부르긴 아깝더라.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "무게가 없으면 오히려 불안할 거야. 적당히 들고 다니는 중이야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "무겁다고 앓는 소리 할 정도는 아니야. 걱정하는 거면 고마워.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 담담한 태도"
+  },
+  {
+   "id": "hsin.self.063",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "과거를 캐묻는 것에 대한 태도",
+   "inputExamples": [
+    "과거 얘기 물어봐도 돼?",
+    "내가 이런 거 물어봐도 불편하지 않아?",
+    "네 과거 묻는 거 실례일까",
+    "말하기 싫은 건 말 안 해도 돼"
+   ],
+   "keywords": [
+    "물어봐도 돼",
+    "불편하지 않",
+    "실례일까",
+    "말하기 싫은"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "물어봐도 돼. 답하기 싫은 건 그냥 못 한다고 할 테니까.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "짧게 답해도 괜찮다면 얼마든지.",
+     "emotion": "smile"
+    },
+    {
+     "text": "불편한 정도는 아니야. 사람마다 선이 있다는 걸 알아서 편해.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7 §12"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 태도"
+  },
+  {
+   "id": "hsin.self.064",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "다시 선택해도 같은 선택을 할지",
+   "inputExamples": [
+    "다시 선택할 수 있어도 같은 선택 할 거야?",
+    "그때로 돌아가도 똑같이 할 거야?",
+    "지금까지의 선택 후회 없어?",
+    "다시 해도 같은 길 갈 거야"
+   ],
+   "keywords": [
+    "다시 선택",
+    "똑같이 할",
+    "같은 길",
+    "같은 선택"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "아마 같은 쪽을 고르겠지. 더 잘하겠다는 다짐 정도는 덧붙이고.",
+     "emotion": "serious"
+    },
+    {
+     "text": "그건 그때 가 봐야 알겠지만, 지금 마음은 그렇다는 거야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "똑같이 하진 않을지도. 하지만 방향은 비슷할 거야.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 상세 없음"
+  },
+  {
+   "id": "hsin.self.065",
+   "characterId": "hsin",
+   "category": "self",
+   "intent": "선택이 어려운 순간에 대한 생각",
+   "inputExamples": [
+    "선택이 어려울 땐 어떻게 해",
+    "결정 못 하겠을 때 어떻게 해?",
+    "어려운 선택은 어떻게 내려",
+    "고민되는 결정 앞에선 뭘 해"
+   ],
+   "keywords": [
+    "어려운 선택",
+    "결정 못",
+    "어려운 결정",
+    "고민되는 결정"
+   ],
+   "excludeKeywords": [],
+   "conditions": [
+    "utter:question"
+   ],
+   "responses": [
+    {
+     "text": "일단 지켜야 할 게 뭔지부터 적어 봐. 의외로 답이 거기서 갈려.",
+     "emotion": "serious"
+    },
+    {
+     "text": "고민을 길게 끌어 봐야 결과는 비슷해. 나는 반나절 정도만 주는 편이야.",
+     "emotion": "smile"
+    },
+    {
+     "text": "답이 안 나오면 다른 사람 얘기를 들어. 혼자 오래 붙들고 있으면 더 꼬여.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 의견"
+  }
+ ]
+}

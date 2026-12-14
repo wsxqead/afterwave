@@ -1,0 +1,822 @@
+{
+ "single": {
+  "aemeath:R001": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R002": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R003": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R004": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R005": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R006": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R007": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R008": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R009": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R010": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R011": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R012": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R013": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R014": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R015": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R016": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R017": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R018": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R019": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R020": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R021": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R022": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R023": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R024": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R025": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R026": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R027": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R028": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R029": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R030": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R031": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R032": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R033": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R034": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R035": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R036": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R037": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R038": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R039": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R040": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R041": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R042": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R043": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R044": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R045": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R046": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R047": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R048": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R049": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R050": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R051": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R052": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R053": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R054": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:R055": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R056": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R057": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R058": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R059": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:R060": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R001": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R002": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R003": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R004": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R005": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R006": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R007": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R008": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R009": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R010": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R011": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R012": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R013": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R014": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R015": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R016": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R017": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R018": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R019": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R020": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R021": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R022": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R023": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R024": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R025": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R026": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R027": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R028": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R029": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R030": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R031": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R032": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R033": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R034": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R035": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R036": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R037": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R038": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R039": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R040": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R041": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R042": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R043": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R044": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R045": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R046": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R047": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R048": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R049": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R050": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R051": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R052": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R053": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R054": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R055": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:R056": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R057": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R058": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R059": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:R060": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R001": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R002": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R003": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R004": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R005": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R006": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R007": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R008": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R009": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R010": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R011": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R012": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R013": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R014": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R015": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R016": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R017": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R018": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R019": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R020": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R021": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R022": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R023": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R024": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R025": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R026": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R027": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R028": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R029": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R030": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R031": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R032": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R033": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R034": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R035": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R036": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R037": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R038": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R039": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R040": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R041": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R042": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R043": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R044": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R045": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R046": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R047": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R048": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R049": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R050": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R051": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R052": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R053": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R054": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R055": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R056": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R057": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:R058": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R059": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:R060": {
+   "X": "B",
+   "Y": "A4"
+  }
+ },
+ "convo": {
+  "aemeath:V01": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:V02": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:V03": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "aemeath:V04": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:V05": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:V06": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:V07": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "aemeath:V08": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:V01": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:V02": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:V03": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:V04": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:V05": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:V06": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "cartethyia:V07": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "cartethyia:V08": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:V01": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:V02": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:V03": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:V04": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:V05": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:V06": {
+   "X": "A4",
+   "Y": "B"
+  },
+  "hsin:V07": {
+   "X": "B",
+   "Y": "A4"
+  },
+  "hsin:V08": {
+   "X": "A4",
+   "Y": "B"
+  }
+ }
+}

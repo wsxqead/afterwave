@@ -1,0 +1,172 @@
+{
+ "N11": {
+  "X": {
+   "flow": 3,
+   "direct_answer": 3,
+   "context_link": 3,
+   "repetition": 3,
+   "character": 4,
+   "naturalness": 3,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 2,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 2,
+   "inappropriate_fallback": 0,
+   "summary": "하지 않은 말을 부정해 줌. 중간 재질문·엉뚱한 단정 있으나 문장은 온전"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 2,
+   "wrong_confident": 1,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 0,
+   "summary": "치킨 사달라 지적에 '고마워'로 응답, '쉬고 쪽으로' 깨진 문장"
+  },
+  "better": "X",
+  "why": "X는 하지 않은 말을 정확히 부정했고 깨진 문장이 없다. Y는 7번에서 인정/감사로 엇나가고 10번이 깨짐."
+ },
+ "N12": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 2,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "초반·끝 폴백 부적절, 응원은 자연스러움"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 2,
+   "wrong_confident": 1,
+   "broken_sentence": 3,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 2,
+   "summary": "'오늘부터 쪽으로', '한다고 쪽으로', '줄래 얘기' 등 깨진 문장 3회"
+  },
+  "better": "X",
+  "why": "둘 다 폴백 남발이나 Y는 조각 인용 템플릿이 깨져 나옴. Y의 12번 공감은 더 낫다."
+ },
+ "N13": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 3,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "폴백 반복, ㅠㅠ에 엉뚱한 반응, 마지막 작별 오해"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 3,
+   "wrong_confident": 1,
+   "broken_sentence": 3,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 2,
+   "summary": "'친구 쪽으로', '먹고 쪽으로', '재밌 얘기' 깨진 문장, 작별에 되묻기"
+  },
+  "better": "X",
+  "why": "Y는 조각 추출이 어색하게 깨지고 작별에 '재밌 얘기 이어 가는 거지?'로 대답. X는 어색하지만 문장은 온전."
+ },
+ "N14": {
+  "X": {
+   "flow": 3,
+   "direct_answer": 3,
+   "context_link": 3,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 2,
+   "wrong_confident": 2,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 1,
+   "summary": "질문 직답은 약하나 문장 온전, 12번 이후 연결 무난"
+  },
+  "Y": {
+   "flow": 3,
+   "direct_answer": 3,
+   "context_link": 3,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 2,
+   "wrong_confident": 2,
+   "broken_sentence": 1,
+   "appropriate_fallback": 0,
+   "inappropriate_fallback": 1,
+   "summary": "'그래 쪽으로 더 가 보자는 거네' 깨진 문장 1회"
+  },
+  "better": "X",
+  "why": "차이는 5번뿐. Y는 '그래 쪽으로'가 깨짐, X는 정직한 모름 폴백."
+ },
+ "N15": {
+  "X": {
+   "flow": 3,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 3,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "연결 안 잡힌다는 재질문 3회, 그래서? 에 지어낸 답"
+  },
+  "Y": {
+   "flow": 3,
+   "direct_answer": 2,
+   "context_link": 3,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 3,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 1,
+   "summary": "이름·요리·고양이를 이어받음, 심심해 요청엔 설교형"
+  },
+  "better": "Y",
+  "why": "Y는 3·7·12번에서 직전 화제(이름·요리·고양이)를 문장 속에 이어 맥락 연결이 나음. X는 같은 재질문을 반복."
+ }
+}

@@ -48,6 +48,10 @@
 
 **카르티시아(Phase 5-1)**: 출처 S01~S09와 접근 실패 목록은 [research.md §14](../research/characters/cartethyia/research.md). 공식 원문 확인 0건, 위키(wiki.gg)·나무위키 미러는 도구 요약 경유. 이미지 4장은 기존 사용자 제공본을 그대로 사용(권리 미확인, Git 제외).
 
+**여우의 별자리(Phase 5-2)**: 출처 S01~S08과 접근 실패 목록은 [research.md §14](../research/characters/hsin/research.md). wiki.gg 5페이지는 독립 근거 1개로 센다. 공식 원문 0건, namu.wiki(403)·fandom(402)·쿠로 공식 사이트(본문 없음) 접근 실패. 이미지 4장은 기존 사용자 제공본.
+
+**릴리(Phase 5-3)·파수인(Phase 5-4)**: 출처 S01~S07 / S01~S06과 접근 실패 목록은 각 research.md §14. wiki.gg 페이지들은 독립 근거 1개로 센다. 공식 원문 0건, namu.wiki·쿠로 공식 사이트·인게임 미접근. 파수인 영문 보이스(S04)는 이번에 접근하지 않음. 이미지는 기존 사용자 제공본.
+
 **미확인**: 모든 항목의 공식 원문 대조, 공식 영상·소개 페이지 URL(캐릭터별), 카르티시아·파수인의 한국어 공식 소개문, 일본어·중국어 표기의 공식성. 캐릭터 연구 상세는 research/characters/, 이미지 조사는 [research/assets/image-survey.md](../research/assets/image-survey.md).
 
 ### 이전 기록 정정

@@ -92,6 +92,16 @@ describe('Phase 5-1 회귀: 호칭 대명사·정정 값·따옴표 없는 귀�
     const r = await runScenario(sc([{ user: '앞으로 당신이라고 불러 줘', expect: { notSaved: true, replyExcludes: ['당신님'] } }]));
     expect(r.flatMap((x) => x.checks).filter((c) => !c.ok)).toEqual([]);
   });
+  it('상대(캐릭터)에게 하는 말("널 좋아해요")은 사용자 취향으로 저장하지 않는다', () => {
+    for (const u of ['널 좋아해요', '너를 좋아해', '당신 좋아해요']) expect(extractCandidates(u, NOW).filter((x) => x.kind === 'like'), u).toEqual([]);
+    expect(extractCandidates('나 커피 좋아해', NOW).some((x) => x.value === '커피')).toBe(true);
+  });
+  it('플레이어 호칭(어자·방랑자·의인)은 사용자 호칭으로 저장하지 않는다', async () => {
+    for (const w of ['어자', '방랑자', '의인']) {
+      const r = await runScenario(sc([{ user: `앞으로 ${w}라고 불러 줘`, expect: { notSaved: true } }]));
+      expect(r.flatMap((x) => x.checks).filter((c) => !c.ok), w).toEqual([]);
+    }
+  });
   it('"초밥이 아니라 우동 좋아해"는 우동만 값으로 저장한다', () => {
     const c = extractCandidates('나 초밥이 아니라 우동 좋아해', NOW);
     expect(c.map((x) => x.value)).toEqual(['우동']);

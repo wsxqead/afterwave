@@ -114,6 +114,8 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
   let contextHits = 0;
   let semHits = 0;
   const states = detectStates(norm);
+  // 작별 인사 문장의 "즐거웠어요" 같은 말은 감정 보고가 아니라 인사말이다. 발화 목적(작별)이 감정 감지보다 우선한다.
+  if (traits.farewell) for (const n of ['joy', 'comfy', 'relieved', 'excited', 'touched'] as StateName[]) states.delete(n);
   const act = detectAct(norm);
   const conds = pattern.conditions;
   // 에이메스 자신에 대한 말("너 피곤해?")은 사용자 상태 패턴이 받지 않는다. 에이메스 상태 패턴은 subj:char를 명시한다.
@@ -159,7 +161,9 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
     } else if (cond === 'kw:strong') {
       // 점수 계산용 표지
     } else if (cond === 'rephrase' || cond === 'rephrase-short' || cond === 'repeat-prev') {
-      // 엔진 동작 표지(직전 응답을 다른 표현으로·그대로 다시 말함). 점수에는 영향 없음
+      // 엔진 동작 표지(직전 응답을 다른 표현으로·그대로 다시 말함). 점수에는 영향 없음.
+      // 다만 "다시 말해 줘"류의 요청이므로 서술문("연습 한 번 더 해야겠다")이 키워드만으로 이 패턴을 고르지는 못한다(Phase 5-A).
+      if (!traits.request && !traits.question && !traits.desire) return ban('조건: 다시 말해 달라는 요청·질문이 아닌 서술');
     } else if (cond === 'structural') {
       structural = true;
     } else if (cond === 'prev_asked') {
@@ -270,7 +274,8 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
   const seen = new Set<string>();
   for (const k of pattern.keywords) {
     const nk = normalize(k);
-    if (!nk || seen.has(nk)) continue;
+    // 정규화로 한 글자로 줄어든 키워드("하하하"→"하")는 거의 모든 문장에 걸리므로 쓰지 않는다(Phase 5-A).
+    if (!nk || compact(nk).length < 2 || seen.has(nk)) continue;
     let idx = norm.indexOf(nk);
     // 짧은 키워드(3자 이하)가 다른 단어의 중간에 걸린 부분 문자열("만들어줄까"의 "들어줄")은 키워드 적중으로 세지 않는다.
     // 단어 시작에서 나타나는 출현이 없을 때만 무시한다.

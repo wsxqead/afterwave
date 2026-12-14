@@ -52,7 +52,7 @@ describe('카르티시아 패턴 500개 (draft-500.json)', () => {
   });
   it('앱의 카르티시아 콘텐츠는 draft-500 하나이고 에이메스와 응답 문장을 공유하지 않는다', () => {
     expect(PATTERN_CONTENT.cartethyia).toHaveLength(500);
-    expect(Object.keys(PATTERN_CONTENT).sort()).toEqual(['aemeath', 'cartethyia']);
+    expect(Object.keys(PATTERN_CONTENT).sort()).toEqual(['aemeath', 'cartethyia', 'hsin', 'lily', 'shorekeeper']);
     const src = require('node:fs').readFileSync('src/engines/dialogue/content.ts', 'utf8');
     expect(src).toContain('cartethyia/dialogues/draft-500.json');
     expect(src).not.toMatch(/cartethyia\/dialogues\/draft-100/);
@@ -68,7 +68,7 @@ describe('카르티시아 패턴 500개 (draft-500.json)', () => {
         const t = fs.readFileSync(`${dir}/${f}`, 'utf8');
         // 주석은 제외하고 코드(문자열·정규식)에 캐릭터 id·이름이 있는지 본다
         const code = t.replace(/\/\*[\s\S]*?\*\//g, '').split('\n').map((l) => l.replace(/\/\/.*$/, '')).join('\n');
-        if (/cartethyia|aemeath|카르티시아|에이메스/.test(code)) hits.push(`${dir}/${f}`);
+        if (/cartethyia|aemeath|hsin|lily|shorekeeper|카르티시아|에이메스|여우의 별자리|릴리|파수인/.test(code)) hits.push(`${dir}/${f}`);
       }
     }
     expect(hits).toEqual([]);
@@ -115,7 +115,7 @@ describe('카르티시아 기억 템플릿', () => {
     expect(Object.values(t).flatMap((l) => l.map((x) => x.text)).filter((x) => a.has(x))).toEqual([]);
   });
   it('모든 템플릿은 슬롯을 채우면 변수가 남지 않고, "당신/의인"이 없다', () => {
-    const slots = { value: '5월 10일', subject: '커피', list: '커피, 차', previous: '5월 9일', when: '내일', title: '시험', topic: '음악', term: '로야', kindLabel: '취미', to: '싫어하는' };
+    const slots = { value: '5월 10일', subject: '커피', list: '커피, 차', previous: '5월 9일', when: '내일', title: '시험', topic: '음악', term: '로야', kindLabel: '취미', to: '싫어하는', help: '119' };
     for (const [key, lines] of Object.entries(t)) for (const l of lines) {
       const out = renderTemplate(l.text, slots);
       expect(out, key).not.toBeNull();

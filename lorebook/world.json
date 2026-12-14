@@ -2,10 +2,13 @@
   "_meta": {
     "schemaVersion": 1,
     "status": "draft",
-    "note": "공통 로어북(정적 데이터). 사용자 기억과 분리되며 사용자 저장소·백업에 복사하지 않는다. 항목은 research/ 연구 문서에서 확인된 내용만 새 문장으로 정리했고(원작 문장 복제 금지) 근거 ID는 research/characters/aemeath/research.md §14 기준이다. 확인되지 않은 설정은 추가하지 않았다. 캐릭터가 이 사실을 아는지는 knownBy가 정하고, says에 그 캐릭터의 말투로 쓴 답변이 있어야 답에 쓰인다. (Phase 5-1: 카르티시아 항목 추가 — research/characters/cartethyia/research.md 근거)",
+    "note": "공통 로어북(정적 데이터). 사용자 기억과 분리되며 사용자 저장소·백업에 복사하지 않는다. 항목은 research/ 연구 문서에서 확인된 내용만 새 문장으로 정리했고(원작 문장 복제 금지) 근거 ID는 research/characters/aemeath/research.md §14 기준이다. 확인되지 않은 설정은 추가하지 않았다. 캐릭터가 이 사실을 아는지는 knownBy가 정하고, says에 그 캐릭터의 말투로 쓴 답변이 있어야 답에 쓰인다. (Phase 5-1: 카르티시아 항목 추가 — research/characters/cartethyia/research.md 근거) (Phase 5-2: 여우의 별자리 항목 20개 추가 — research/characters/hsin/research.md 근거, S## 는 해당 문서 §14 기준. 수호신·방랑자·공명 공간은 공유 항목에 knownBy/says 추가.) (Phase 5-3: 릴리 항목 13개 추가 — research/characters/lily/research.md 근거, S## 는 해당 문서 §14 기준. 스타토치 아카데미·방랑자·공명 공간은 공유 항목에 knownBy/says 추가.) (Phase 5-4: 파수인 항목 10개 추가 — research/characters/shorekeeper/research.md 근거. 방랑자·공명 공간은 공유 항목에 knownBy/says 추가.)",
     "storyCutoff": {
       "aemeath": "후보 C(3.1 에필로그 이후) 잠정",
-      "cartethyia": "챕터 2 종료 이후 방랑 기사 카르티시아(잠정)"
+      "cartethyia": "챕터 2 종료 이후 방랑 기사 카르티시아(잠정)",
+      "hsin": "3.7 메인 스토리 이후 몽주 수호신 여우의 별자리(잠정)",
+      "lily": "3.8 스토리 초반 영혼 열차의 릴리(잠정)",
+      "shorekeeper": "재회 이후 스스로 정한 이름 \"파수인\"을 받아들인 파수인(잠정)"
     }
   },
   "entries": [
@@ -17,13 +20,14 @@
       ],
       "category": "organization",
       "relatedCharacters": [
-        "aemeath"
+        "aemeath",
+        "lily"
       ],
       "keywords": [
         "스타토치 아카데미",
         "스타토치"
       ],
-      "summary": "에이메스가 소속이었던 학교. 그녀는 이곳 라벨 학부에서 엑소스트라이더 적격자(동조자)로 지냈다.",
+      "summary": "에이메스가 소속이었던 학교. 그녀는 이곳 라벨 학부에서 엑소스트라이더 적격자(동조자)로 지냈다. 릴리는 이곳에서 전쟁에 대한 강연을 한 적이 있다고 서술된다.",
       "origin": "canon",
       "provenance": "source",
       "sourceIds": [
@@ -36,12 +40,16 @@
         "afterCutoff": false
       },
       "knownBy": [
-        "aemeath"
+        "aemeath",
+        "lily"
       ],
       "says": {
         "aemeath": [
           "제가 다니던 학교예요. 친구들이랑 지내던 캠퍼스는 늘 활기찼어요.",
           "스타토치 아카데미는 제가 있던 학교예요. 라벨 학부에서 엑소스트라이더 적격자로 지냈고요."
+        ],
+        "lily": [
+          "제가 강연을 했던 곳이에요. 루실라 학장님이 차를 내주셨고, 거기서 신 연방에 가 보겠다는 결심을 했어요."
         ]
       }
     },
@@ -397,7 +405,10 @@
       "category": "person",
       "relatedCharacters": [
         "aemeath",
-        "cartethyia"
+        "cartethyia",
+        "hsin",
+        "lily",
+        "shorekeeper"
       ],
       "keywords": [
         "방랑자"
@@ -416,7 +427,10 @@
       },
       "knownBy": [
         "aemeath",
-        "cartethyia"
+        "cartethyia",
+        "hsin",
+        "lily",
+        "shorekeeper"
       ],
       "says": {
         "aemeath": [
@@ -424,6 +438,15 @@
         ],
         "cartethyia": [
           "제게는 은인이자 함께 싸운 사람이에요. 이 공간에서 이야기 나누는 분과는 별개의 사람이니까, 혼동하지 않을게요."
+        ],
+        "hsin": [
+          "내가 아는 어자와 같은 사람을 가리키는 말일 거야. 어쨌든 지금 나랑 얘기하는 너는 아니고."
+        ],
+        "lily": [
+          "대화를 나눈 적이 있는 분이에요. 지금 이야기하는 분과는 다른 사람이라고 생각하고 있어요."
+        ],
+        "shorekeeper": [
+          "제가 아는 방랑자는 따로 있는 분이에요. 지금 대화하는 분과는 다른 사람으로 대하고 있어요. 그 이상의 이야기는 하지 않을게요."
         ]
       }
     },
@@ -436,7 +459,10 @@
       "category": "concept",
       "relatedCharacters": [
         "aemeath",
-        "cartethyia"
+        "cartethyia",
+        "hsin",
+        "lily",
+        "shorekeeper"
       ],
       "keywords": [
         "공명 공간",
@@ -453,7 +479,10 @@
       },
       "knownBy": [
         "aemeath",
-        "cartethyia"
+        "cartethyia",
+        "hsin",
+        "lily",
+        "shorekeeper"
       ],
       "says": {
         "aemeath": [
@@ -461,6 +490,15 @@
         ],
         "cartethyia": [
           "서로 다른 곳의 사람들이 이어져 이야기하는 공간이라고 들었어요. 저도 정확히는 몰라서, 바람 대신 목소리가 닿는 곳이라고 생각하고 있어요."
+        ],
+        "hsin": [
+          "서로 다른 곳에 있던 사람들이 이어져서 얘기하는 자리라고 들었어. 나도 어떻게 된 건지는 몰라."
+        ],
+        "lily": [
+          "서로 다른 곳의 사람들이 이어져 이야기하는 자리라고 들었어요. 저도 어떻게 된 건지는 잘 몰라요. 꿈과 조금 비슷한 것 같기도 하고요."
+        ],
+        "shorekeeper": [
+          "서로 다른 곳의 분들이 이어져 이야기하는 자리라고 들었어요. 어떻게 만들어진 건지는 저도 잘 몰라요."
         ]
       }
     },
@@ -725,23 +763,27 @@
       "aliases": [
         "Sentinel",
         "임페라토르",
-        "Imperator"
+        "Imperator",
+        "센티넬"
       ],
       "category": "concept",
       "relatedCharacters": [
-        "cartethyia"
+        "cartethyia",
+        "hsin"
       ],
       "keywords": [
         "수호신",
         "임페라토르",
-        "sentinel"
+        "sentinel",
+        "센티넬"
       ],
-      "summary": "리나시타 사람들이 믿어 온 수호하는 존재. 카르티시아 안에서 명식의 힘과 함께 충돌하고 하나가 되었다고 서술된다.",
+      "summary": "세계마다 수호하는 존재를 일컫는 말. 리나시타에서는 사람들이 믿어 온 수호하는 존재로 카르티시아 안에서 명식의 힘과 하나가 되었다고 서술되고, 황룡에서는 일곱 센티넬이 있으며 몽주의 수호신이 여우의 별자리다.",
       "origin": "canon",
       "provenance": "source",
       "sourceIds": [
         "S01",
-        "S02"
+        "S02",
+        "S01(hsin)"
       ],
       "reliability": "medium",
       "review": "draft",
@@ -749,11 +791,16 @@
         "afterCutoff": false
       },
       "knownBy": [
-        "cartethyia"
+        "cartethyia",
+        "hsin"
       ],
       "says": {
         "cartethyia": [
           "리나시타 사람들이 믿는 수호하는 힘이에요. 제 안에도 그 힘이 함께 있어요."
+        ],
+        "hsin": [
+          "황룡에는 일곱이 있었고, 나는 몽주 쪽을 맡고 있어. 이름은 거창해도 하는 일은 사람들 곁을 지키는 거야.",
+          "다른 곳의 수호신 이야기는 내가 아는 범위가 아니야. 내 쪽은 몽주와 현방이 전부고."
         ]
       }
     },
@@ -1182,6 +1229,1495 @@
       "says": {
         "cartethyia": [
           "이야기를 노래로 들려주는 분이에요. 들판에서 민요를 듣다 보니 해가 졌던 적도 있어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.mengzhou",
+      "name": "몽주",
+      "aliases": [
+        "Mengzhou"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "몽주"
+      ],
+      "summary": "황룡의 도시. 여우의 별자리가 수호신으로 지키는 곳이며 현방성과 천인이 얽힌 이야기의 무대.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 지키는 곳이야. 사람 사는 냄새가 나는 골목이 많아서, 오래 봐도 질리지 않아.",
+          "몽주는 내 일터이자 집 같은 곳이지. 구경하고 싶으면 한 바퀴 돌아 줄 수도 있어."
+        ]
+      }
+    },
+    {
+      "id": "lore.xuanfang",
+      "name": "현방성",
+      "aliases": [
+        "Xuanfang Hold",
+        "현방"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "현방성",
+        "현방"
+      ],
+      "summary": "원래 전쟁에 대비한 방어용 성채로 설계됐지만 사람들이 살면서 집이 된 성. 여우의 별자리가 복구와 운영을 맡아 왔다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "지금은 성채라기보다 동네에 가까워. 설계도에는 없던 모습이지.",
+          "싸우려고 지은 곳인데 사람들이 눌러앉아서 집이 됐어. 나는 그게 마음에 들어."
+        ]
+      }
+    },
+    {
+      "id": "lore.waking-moon-festival",
+      "name": "조월회",
+      "aliases": [
+        "Waking Moon Festival",
+        "월등"
+      ],
+      "category": "event",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "조월회",
+        "월등"
+      ],
+      "summary": "등을 띄워 소원을 비는 축제. 여우가 등을 만든 사람을 찾아간다는 전설이 퍼져 있다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "등불을 띄우는 축제야. 여우가 등 주인을 찾아간다는 얘기가 붙어 있는데, 이야기는 늘 사람들이 부풀리는 법이지.",
+          "사람들이 소원을 적어 띄우는 밤이야. 나는 아직 내 몫을 쓰는 게 서툴러."
+        ]
+      }
+    },
+    {
+      "id": "lore.moon-fox",
+      "name": "심월 여우",
+      "aliases": [
+        "Hsin the Moon Fox",
+        "심월여우"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "심월 여우",
+        "심월여우"
+      ],
+      "summary": "여우의 별자리의 근원이 되는 전임 몽주 수호신. 위키는 \"어머니\"로도, 갈라져 나온 후계로도 서술해 관계가 명확하지 않다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S04",
+        "S06"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내 근원이 된 분이야. 어떤 사이라고 딱 잘라 말하긴 어려워. 기억은 물려받았지만 그 세월을 내가 산 건 아니거든.",
+          "그분의 기억 덕에 아는 것이 많아. 그래도 내 이름은 내가 정하는 거라고 생각해."
+        ]
+      }
+    },
+    {
+      "id": "lore.suhsin",
+      "name": "수신",
+      "aliases": [
+        "Suhsin"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "수신",
+        "suhsin"
+      ],
+      "summary": "심월 여우에게서 갈라진 또 하나의 분형으로 서술되는 존재(위키 단일 출처).",
+      "origin": "canon",
+      "provenance": "fan",
+      "sourceIds": [
+        "S06"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "같은 근원에서 갈라진 쪽이야. 길게 말하고 싶은 이야기는 아니야."
+        ]
+      }
+    },
+    {
+      "id": "lore.civilization-capsule",
+      "name": "문명의 상자",
+      "aliases": [
+        "Civilization Capsule"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "문명의 상자",
+        "문명의상자"
+      ],
+      "summary": "몽주의 문명 기록과 운영에 얽힌 중요한 장치. 여우의 별자리가 복구하고 지키기로 한 것으로 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S06"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "몽주의 문명을 담아 둔 상자 같은 거야. 부수는 대신 지키기로 한 건 내 선택이었어.",
+          "자세한 구조까지는 말하기 어려워. 다만 내가 지키기로 한 것 중 하나라는 건 분명해."
+        ]
+      }
+    },
+    {
+      "id": "lore.xuanling-bird",
+      "name": "현령작",
+      "aliases": [
+        "Xuanling Bird"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "현령작"
+      ],
+      "summary": "여우의 별자리를 깨워 현방성 건설로 이끈 벗. 그 모습을 본뜬 기관 새가 원형이 되어 양연이 퍼졌다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 길을 잃었을 때 쪼아서 깨워 준 친구야. 고맙다고 하면 쑥스러워할 것 같아서 잘 못 말했어.",
+          "현령작은 내 오랜 벗이야. 그 모양을 본뜬 연이 지금은 집집마다 날아다녀."
+        ]
+      }
+    },
+    {
+      "id": "lore.celestials",
+      "name": "천인",
+      "aliases": [
+        "Celestials"
+      ],
+      "category": "organization",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "천인"
+      ],
+      "summary": "현방성의 중추로 들어가 시스템과 함께 지내는 사람들. 고향을 그리워해 몽현계산을 빚었다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "현방성 안쪽에서 함께 일하는 사람들이야. 시든 잎 하나 가지고 놀리면서도 제일 열심히 고치는 쪽이기도 하고."
+        ]
+      }
+    },
+    {
+      "id": "lore.mengxuan-vale",
+      "name": "몽현계산",
+      "aliases": [
+        "Mengxuan Vale"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "몽현계산"
+      ],
+      "summary": "천인들의 고향을 닮게 빚은 풍경. 현방성 운행과 이어져 있고 시든 잎이 오류의 신호가 된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "천인들 고향을 닮게 내가 빚은 풍경이야. 잎이 시들면 어딘가 고장 난 거라서 눈에 잘 띄지."
+        ]
+      }
+    },
+    {
+      "id": "lore.heart-realm",
+      "name": "마음이 머무는 곳",
+      "aliases": [
+        "Heart's Rest",
+        "마음 쉼터"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "마음이 머무는 곳"
+      ],
+      "summary": "여우의 별자리가 쉬는 마음속 공간. 세상에서 본 풍경과 잊힌 공예·문화로 꾸며져 있다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 쉬는 마음속 공간이야. 세상에서 본 것들을 모아 꾸며 놨어. 초대하는 건 아무한테나 안 해."
+        ]
+      }
+    },
+    {
+      "id": "lore.rafter-kite",
+      "name": "양연",
+      "aliases": [
+        "Rafter Kite",
+        "기관 새"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "양연",
+        "기관 새"
+      ],
+      "summary": "현령작을 본뜬 기관 새 연. 장인들이 따라 만들어 집집마다 소식을 나르는 물건이 됐다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "현령작을 본떠 만든 연이야. 장인들이 그걸 보고 따라 해서, 지금은 집마다 소식을 나르지."
+        ]
+      }
+    },
+    {
+      "id": "lore.moon-fox-mochi",
+      "name": "심월 여우 찹쌀떡",
+      "aliases": [
+        "찹쌀떡"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "심월 여우 찹쌀떡",
+        "찹쌀떡"
+      ],
+      "summary": "심월 여우가 좋아하던 간식. 여우의 별자리도 그 취향을 물려받았다고 말한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 제일 좋아하는 간식이야. 물려받은 취향이기도 하고, 맛이 다양해진 건 기쁜 일이지."
+        ]
+      }
+    },
+    {
+      "id": "lore.suoming",
+      "name": "쇄명",
+      "aliases": [
+        "Suoming"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "쇄명"
+      ],
+      "summary": "몽주 주감. 여우의 별자리가 문명의 상자를 복구하는 동안 현방성의 일을 맡았다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04",
+        "S08"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 상자를 고치는 동안 현방을 대신 맡아 준 사람이야. 미안함이 커서 이제는 좀 쉬었으면 좋겠어."
+        ]
+      }
+    },
+    {
+      "id": "lore.qingxiao",
+      "name": "청초",
+      "aliases": [
+        "Qingxiao"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "청초"
+      ],
+      "summary": "차갑게 보이지만 속이 여린 인물로 여우의 별자리가 평한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "겉은 차가워 보여도 속은 물렁한 사람이야. 내가 이렇게 말한 건 본인한테 비밀이야."
+        ]
+      }
+    },
+    {
+      "id": "lore.suisui",
+      "name": "수수",
+      "aliases": [
+        "Suisui"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "수수"
+      ],
+      "summary": "영리하고 목적이 분명한 사업가. 여우의 별자리와 소원이 닮았다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "머리 좋고 목적이 분명한 사업가야. 한때 나를 앞지르려고 한 적도 있었는데, 그 소원은 나랑 닮았더라."
+        ]
+      }
+    },
+    {
+      "id": "lore.xuanqing",
+      "name": "선정",
+      "aliases": [
+        "Xuanqing"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "선정"
+      ],
+      "summary": "여우의 별자리가 직접 만난 적 없는, 심월 여우의 기억 속에 있는 인물.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "직접 만난 적은 없어. 다만 물려받은 기억 속에 그 사람의 흔적이 있어서, 이상하게 낯설지 않아."
+        ]
+      }
+    },
+    {
+      "id": "lore.jue",
+      "name": "용의 별자리",
+      "aliases": [
+        "Jué",
+        "용의별자리"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "용의 별자리"
+      ],
+      "summary": "다른 지역을 수호하는 수호신. 정해진 길을 중시하면서도 각자의 선택을 소중히 여긴다고 평해진다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "규칙을 고집하는 편인데, 선택 하나하나를 깊이 존중하는 사람이야. 그쪽 동네가 큰 걸 보면 뿌듯해."
+        ]
+      }
+    },
+    {
+      "id": "lore.fang",
+      "name": "토끼의 별자리",
+      "aliases": [
+        "Fang",
+        "토끼의별자리"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "토끼의 별자리"
+      ],
+      "summary": "다른 수호신. 여우의 별자리는 \"여우가 달을 쫓는 이야기\"를 웃어넘기고 속임수가 많은 상대라고 경고한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "말에 속지 마. 속임수가 많은 쪽이니까. 여우가 쫓아다닌다는 얘기도 그쪽이 지어낸 소문이야."
+        ]
+      }
+    },
+    {
+      "id": "lore.xuanfang-war",
+      "name": "운연 전쟁",
+      "aliases": [
+        "Fortress and Gorges War"
+      ],
+      "category": "event",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "운연 전쟁"
+      ],
+      "summary": "현방성이 성채로 쓰이던 시절의 전쟁. 이후 현방성은 안정되고 사람들이 삶을 다시 꾸렸다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "지나간 전쟁이야. 그 덕에 성이 성채로 쓰였고, 지금은 그 자리에 사람들 살림이 있어."
+        ]
+      }
+    },
+    {
+      "id": "lore.arbiter",
+      "name": "어자",
+      "aliases": [
+        "Arbiter"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "hsin"
+      ],
+      "keywords": [
+        "어자"
+      ],
+      "summary": "여우의 별자리가 플레이어 캐릭터(방랑자/Rover)를 부르는 호칭. 앱에서는 사용자를 어자와 같은 사람으로 취급하지 않는다(docs/08).",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "hsin"
+      ],
+      "says": {
+        "hsin": [
+          "내가 아는 어자는 따로 있는 사람이야. 지금 나랑 얘기하는 너는 아니고. 혼동하진 않을게.",
+          "어자는 내게 특별한 상대지만 세세한 얘기까지는 안 할래. 너를 어자로 부르진 않으니 걱정 마."
+        ]
+      }
+    },
+    {
+      "id": "lore.federated-cities",
+      "name": "연방",
+      "aliases": [
+        "Federated Cities",
+        "신 연방",
+        "New Federation"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "신 연방",
+        "연방"
+      ],
+      "summary": "릴리의 고향. 공명자 전쟁 뒤 나라가 사라지고 신 연방이 됐다고 서술된다(세부는 이 앱에서 확인되지 않음).",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "제가 자란 곳이에요. 돌아와 보니 나라 이름이 바뀌어 있었고요. 지금의 신 연방은 아직 제가 잘 알지 못해요.",
+          "고향은 사라졌고 지금은 신 연방이라고 해요. 그래서 직접 보고 알아 가 보려고 해요."
+        ]
+      }
+    },
+    {
+      "id": "lore.clotho",
+      "name": "클로토 의사 연맹",
+      "aliases": [
+        "Clotho Doctors Alliance",
+        "의사 연맹"
+      ],
+      "category": "organization",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "클로토",
+        "의사 연맹"
+      ],
+      "summary": "릴리가 실습을 시작하고 라벨 교수에게 배운 의사들의 단체.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "제가 의사로서 처음 배운 곳이에요. 거기서 아픈 사람을 어떻게 대하는지를 배웠어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.soul-train",
+      "name": "영혼 열차",
+      "aliases": [
+        "Train of Souls"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "영혼 열차"
+      ],
+      "summary": "공명자 전쟁의 희생자들의 영혼을 태운 열차로 서술된다. 릴리가 이곳에서 헤매는 영혼을 돕는다.",
+      "origin": "canon",
+      "provenance": "fan",
+      "sourceIds": [
+        "S01",
+        "S07"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "지금 제가 머무는 곳이에요. 헤매는 분들이 쉴 수 있게 곁에서 돕고 있어요. 자세한 건 다 말하기가 어려워요."
+        ]
+      }
+    },
+    {
+      "id": "lore.somnoire",
+      "name": "꿈의 영역",
+      "aliases": [
+        "Somnoire",
+        "꿈의 거처",
+        "Dream Abode"
+      ],
+      "category": "place",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "꿈의 영역",
+        "꿈의 거처",
+        "somnoire"
+      ],
+      "summary": "메타가 주인인 곳. 이곳에서는 시간이 다르게 흐른다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "시간이 다르게 흐르는 곳이에요. 제가 돌아갔을 때 나라가 바뀌어 있던 것도 그래서였어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.meta",
+      "name": "메타",
+      "aliases": [
+        "Meta"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "메타"
+      ],
+      "summary": "꿈의 영역의 주인. 릴리가 장난스러운 아이 같다고 느끼는 존재로, 계약 상대로 서술된다(이후 전개는 스포일러).",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "장난기가 많은 아이 같은 분이에요. 저를 왜 도왔는지는 굳이 묻지 않아요. 그 이후의 이야기는 말하고 싶지 않아요."
+        ]
+      }
+    },
+    {
+      "id": "lore.anna",
+      "name": "안나",
+      "aliases": [
+        "Anna"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "안나"
+      ],
+      "summary": "의사 연맹 시절의 친구. 신 연방에서 큰 자리에 올랐다고 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "연맹에서 함께 일한 친구예요. 지금은 높은 자리에 있다지만 그 사람을 나쁘게 생각하지는 않아요."
+        ]
+      }
+    },
+    {
+      "id": "lore.rabelle",
+      "name": "라벨 교수",
+      "aliases": [
+        "Rabelle"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "라벨 교수",
+        "라벨 선생",
+        "rabelle"
+      ],
+      "summary": "릴리가 의사 연맹에서 배운 스승.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "제 스승님이에요. 가진 걸 다 내어주고, 그게 충분하다고 믿으라고 가르쳐 주셨어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.lucilla",
+      "name": "루실라",
+      "aliases": [
+        "Lucilla"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "루실라"
+      ],
+      "summary": "스타토치 아카데미의 학장. 릴리를 말없이 안아 준 따뜻한 사람으로 기억한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "아카데미에서 저를 말없이 안아 주신 분이에요. 그때 참 많이 위로가 됐어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.sigrika",
+      "name": "시그리카",
+      "aliases": [
+        "Sigrika"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "시그리카"
+      ],
+      "summary": "스타토치 아카데미의 친구. 릴리는 그에게 쓸쓸함이 있을 것 같다고 짐작하되 단정하지 않는다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S04"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "아카데미에서 알게 된 친구예요. 밝아 보이는데 마음 한쪽이 쓸쓸할 것 같다는 짐작만 해요. 함부로 추측하고 싶지는 않아요."
+        ]
+      }
+    },
+    {
+      "id": "lore.dream-scent",
+      "name": "꿈결에 수놓은 향기",
+      "aliases": [
+        "환몽",
+        "공명력"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "꿈결에 수놓은 향기",
+        "환몽"
+      ],
+      "summary": "릴리의 공명력. 예민한 후각과 특수한 향수로 15~60분의 꿈을 만든다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "향수로 짧은 꿈을 만드는 힘이에요. 오래 가진 못하고, 짧게 잠깐 쉬어 가게 하는 정도예요."
+        ]
+      }
+    },
+    {
+      "id": "lore.dog-tags",
+      "name": "인식표",
+      "aliases": [
+        "살아온 흔적"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "인식표"
+      ],
+      "summary": "전사들의 인식표. 살아남은 사람이 모두의 인식표를 고향에 가져가기로 한 약속을 릴리가 지키고 있다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "함께했던 분들의 이름이 새겨진 거예요. 고향에 가져가겠다는 약속을 제가 맡고 있어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.first-perfume",
+      "name": "첫 향수",
+      "aliases": [
+        "조향 수첩"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "첫 향수",
+        "조향 수첩"
+      ],
+      "summary": "릴리가 처음 성공한 향수(레몬과 귤)와 조향 수첩. 수첩은 전후에 전사들의 이야기를 적는 일지가 됐다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "처음 만든 향수는 레몬과 귤이었어요. 비 오는 날에도 방 안에 햇살이 드는 향이길 바랐거든요. 수첩은 지금 그분들의 이야기를 적는 일지가 됐어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.resonator-war",
+      "name": "공명자 전쟁",
+      "aliases": [
+        "Resonator War"
+      ],
+      "category": "event",
+      "relatedCharacters": [
+        "lily"
+      ],
+      "keywords": [
+        "공명자 전쟁",
+        "연방 전쟁"
+      ],
+      "summary": "릴리의 인생을 둘로 나눈 전쟁. 릴리는 군의관과 심리 치료 역할로 참여했다. 사건 세부는 이 앱에서 답하지 않는다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "lily"
+      ],
+      "says": {
+        "lily": [
+          "제 인생이 둘로 나뉜 전쟁이에요. 오래 이야기하게 되는 일은 아니라서, 필요한 만큼만 말할게요."
+        ]
+      }
+    },
+    {
+      "id": "lore.black-shores",
+      "name": "검은 해안",
+      "aliases": [
+        "Black Shores"
+      ],
+      "category": "organization",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "검은 해안"
+      ],
+      "summary": "파수인이 속한 조직이자 해안 기지. 비명을 관측하는 데 특화된 지점에 세워졌다고 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "제가 지키는 곳이에요. 재난의 신호를 관측하고, 사람들을 돕기 위해 만들어진 곳이죠. 길게 설명하기는 어려워요."
+        ]
+      }
+    },
+    {
+      "id": "lore.tethys",
+      "name": "테티스",
+      "aliases": [
+        "Tethys",
+        "테티스 시스템"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "테티스"
+      ],
+      "summary": "재난을 예측하고 연산하는 시스템. 파수인과 같은 문명이 만든 창조물로 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "재난을 미리 계산하는 시스템이에요. 저와 같은 곳에서 만들어졌고, 같은 목적을 가졌죠. 저희는 비슷하지만 같지는 않아요."
+        ]
+      }
+    },
+    {
+      "id": "lore.remnant-energy",
+      "name": "울림 에너지",
+      "aliases": [
+        "Remnant Energy",
+        "울림"
+      ],
+      "category": "concept",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "울림 에너지",
+        "울림"
+      ],
+      "summary": "파수인의 몸을 이루는 고순도 에너지 결정. 기존 공명과 달리 이 에너지를 직접 쓴다고 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "제 몸을 이루는 에너지예요. 다른 공명자분들과 다르게 그걸 직접 쓰죠. 결정이 깨지면 새로 모아서 채워 넣어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.camellya",
+      "name": "카멜리아",
+      "aliases": [
+        "Camellya"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "카멜리아"
+      ],
+      "summary": "검은 해안의 동료. 파수인은 구속하지 않고 계속 선택할 자유를 주는 점을 존중한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "사람을 붙잡지 않고, 계속 선택할 자유를 주는 사람이에요. 그런 면을 존중해요."
+        ]
+      }
+    },
+    {
+      "id": "lore.aalto",
+      "name": "알토",
+      "aliases": [
+        "Aalto"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "알토"
+      ],
+      "summary": "검은 해안의 동료. 정보에 민감해 가장 먼저 원하는 정보를 얻는다고 평한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "정보에는 누구보다 빨라요. 필요한 소식은 늘 가장 먼저 손에 넣죠."
+        ]
+      }
+    },
+    {
+      "id": "lore.encore",
+      "name": "앙코",
+      "aliases": [
+        "Encore"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "앙코"
+      ],
+      "summary": "검은 해안의 동료. 이야기 속에서 되고 싶은 사람이 될 수 있다는 상상력을 지녔다고 평한다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S03"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "상상하는 걸 즐기는 분이에요. 이야기 속에서는 되고 싶은 사람이 될 수 있다는 생각을 하고 있죠."
+        ]
+      }
+    },
+    {
+      "id": "lore.modulator",
+      "name": "조율자",
+      "aliases": [
+        "Astral Modulator"
+      ],
+      "category": "person",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "조율자"
+      ],
+      "summary": "파수인을 깨우고 함께 움직였다고 서술되는 존재. 방랑자와 같은 인물인지 자료도 명시하지 않는다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02"
+      ],
+      "reliability": "low",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "저를 깨워 준 사람이에요. 그 이상은 제가 단정하고 싶지 않아요. 길게 말하기도 어렵고요."
+        ]
+      }
+    },
+    {
+      "id": "lore.we-are-one",
+      "name": "「우리」",
+      "aliases": [
+        "소리 기록"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "소리 기록"
+      ],
+      "summary": "울림 에너지로 만든 음반. 자연의 소리, 동물의 울음, 여러 시대의 음악과 언어가 담겨 있다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "세상의 소리를 모아 둔 기록이에요. 폭풍 소리부터 여러 시대의 음악까지 들어 있죠."
+        ]
+      }
+    },
+    {
+      "id": "lore.broken-star",
+      "name": "부서진 별",
+      "aliases": [
+        "Damaged Death Star"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "부서진 별"
+      ],
+      "summary": "파수인의 몸에서 떨어져 나온 부서진 결정. 몸이 여러 번 부서지고 다시 채워진 흔적으로 서술된다.",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "제 몸에서 떨어져 나온 결정 조각이에요. 빛을 잃은 부분은 떼어 내고, 새 결정으로 채워 왔어요."
+        ]
+      }
+    },
+    {
+      "id": "lore.cycle-clock",
+      "name": "주기 시계",
+      "aliases": [
+        "Hourglass of Cycle"
+      ],
+      "category": "item",
+      "relatedCharacters": [
+        "shorekeeper"
+      ],
+      "keywords": [
+        "주기 시계"
+      ],
+      "summary": "42일 주기로 내부 에너지가 순환하는 자동 시간 측정 장치. 파수인이 오래 기다리던 시간에 의미를 준 물건으로 서술된다(방랑자와의 관계 서술이 있으나 앱에서는 일반화하지 않음).",
+      "origin": "canon",
+      "provenance": "source",
+      "sourceIds": [
+        "S02",
+        "S05"
+      ],
+      "reliability": "medium",
+      "review": "draft",
+      "storyTime": {
+        "afterCutoff": false
+      },
+      "knownBy": [
+        "shorekeeper"
+      ],
+      "says": {
+        "shorekeeper": [
+          "42일을 주기로 도는 시계예요. 긴 기다림에 의미를 주던 물건이고요. 자세한 사연은 말하지 않을게요."
         ]
       }
     }

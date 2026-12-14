@@ -1,0 +1,1465 @@
+{
+  "_meta": {
+    "characterId": "hsin",
+    "batch": "H",
+    "status": "draft"
+  },
+  "patterns": [
+    {
+      "id": "hsin.daily-time.001",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "아침 인사",
+      "inputExamples": [
+        "좋은 아침",
+        "굿모닝",
+        "아침이야 안녕",
+        "아침 인사 하러 왔어",
+        "모닝 일어났어"
+      ],
+      "keywords": [
+        "좋은 아침",
+        "굿모닝",
+        "아침 인사",
+        "모닝"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "time:morning(선택)"
+      ],
+      "responses": [
+        {
+          "text": "왔네, 좋은 아침. 아침엔 말이 느슨해져서 나쁘지 않아.",
+          "emotion": "smile"
+        },
+        {
+          "text": "아침 인사부터 하는 거야? 부지런하네. 오늘 하루 잘 풀리길 바라.",
+          "emotion": "happy"
+        },
+        {
+          "text": "좋은 아침. 시간이 어떻든 네가 그렇게 말하면 나한테는 아침이야.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.002",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "점심시간 인사",
+      "inputExamples": [
+        "점심시간이야",
+        "벌써 점심때네",
+        "점심 먹을 시간이다",
+        "밥때가 됐어",
+        "점심 먹으러 가는 중"
+      ],
+      "keywords": [
+        "점심시간",
+        "점심때",
+        "점심 먹을",
+        "밥때"
+      ],
+      "excludeKeywords": [
+        "메뉴",
+        "뭐 먹"
+      ],
+      "conditions": [
+        "time:afternoon(선택)"
+      ],
+      "responses": [
+        {
+          "text": "한낮이네. 끼니 챙기는 건 사소해 보여도 은근 중요해, 건너뛰지 마.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "점심때구나. 밥때는 어디서나 활기가 돌아서 구경하는 맛이 있어.",
+          "emotion": "happy"
+        },
+        {
+          "text": "그럼 다녀와. 밥은 든든하게, 이야기는 돌아와서 마저 하자.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.003",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "저녁 인사",
+      "inputExamples": [
+        "좋은 저녁이야",
+        "저녁이 됐네",
+        "해가 지고 있어",
+        "노을 예쁘다",
+        "벌써 저녁이네"
+      ],
+      "keywords": [
+        "좋은 저녁",
+        "저녁이 됐",
+        "노을",
+        "해가 지"
+      ],
+      "excludeKeywords": [
+        "저녁 먹",
+        "저녁 뭐",
+        "메뉴"
+      ],
+      "conditions": [
+        "time:evening(선택)"
+      ],
+      "responses": [
+        {
+          "text": "저녁이네. 하루 중에 말이 제일 잘 나오는 시간 아냐?",
+          "emotion": "smile"
+        },
+        {
+          "text": "노을 지는 거 나도 좋아해. 하늘 색이 매일 달라서 질리질 않더라.",
+          "emotion": "happy"
+        },
+        {
+          "text": "오늘 하루는 어땠어? 말하고 싶은 만큼만 풀어놔.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.004",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "밤 인사",
+      "inputExamples": [
+        "좋은 밤이야",
+        "밤이 깊었네",
+        "밤 인사하러 왔어",
+        "오늘 밤은 조용하다",
+        "이 시간엔 밤공기가 좋아"
+      ],
+      "keywords": [
+        "좋은 밤",
+        "밤이 깊",
+        "밤 인사",
+        "밤공기"
+      ],
+      "excludeKeywords": [
+        "잘 자",
+        "새벽"
+      ],
+      "conditions": [
+        "time:night(선택)"
+      ],
+      "responses": [
+        {
+          "text": "좋은 밤. 조용한 시간대는 이야기하기 딱 좋지.",
+          "emotion": "smile"
+        },
+        {
+          "text": "밤이 깊어졌네. 낮에 못 한 얘기는 이럴 때 슬쩍 꺼내는 거야.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "어서 와. 밤은 길지만 같이 있으면 그리 길지도 않아.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.005",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "잘 자라는 인사",
+      "inputExamples": [
+        "잘 자",
+        "이제 자러 갈게",
+        "굿나잇",
+        "먼저 잘게",
+        "자야겠다 내일 봐"
+      ],
+      "keywords": [
+        "잘 자",
+        "굿나잇",
+        "자러",
+        "잘게"
+      ],
+      "excludeKeywords": [
+        "못 자",
+        "잠이 안"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "그래, 잘 자. 내일 보자. 이불은 꼭 덮고.",
+          "emotion": "smile"
+        },
+        {
+          "text": "벌써 졸린 시간이구나. 푹 쉬어, 얘기는 내일도 있으니까.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "좋은 꿈 꿔. 꿈은 생각보다 괜찮은 곳이거든.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.006",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "새벽·늦은 밤까지 깨어 있음",
+      "inputExamples": [
+        "아직 안 자고 있어",
+        "새벽인데 아직 깨어 있어",
+        "지금 새벽 3시야",
+        "밤새 깨어 있었어",
+        "늦게까지 안 자는 중이야"
+      ],
+      "keywords": [
+        "새벽",
+        "밤새",
+        "안 자고",
+        "잠이 안",
+        "안 자는"
+      ],
+      "excludeKeywords": [
+        "잘 자"
+      ],
+      "conditions": [
+        "time:night(선택)"
+      ],
+      "responses": [
+        {
+          "text": "새벽까지 깨어 있구나. 이유는 안 물을게. 대신 나도 같이 깨어 있을게.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "이 시간엔 세상이 조용해서 생각이 길어지지. 졸리면 눈부터 붙여.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "밤샘이 버릇 되면 아침이 서운해하더라. 오늘 하루만이길 바라.",
+          "emotion": "worried"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.007",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "식곤증·낮잠",
+      "inputExamples": [
+        "식곤증 온다",
+        "점심 먹고 나른해",
+        "낮잠 자고 싶다",
+        "오후엔 늘 노곤해",
+        "낮잠 잘까"
+      ],
+      "keywords": [
+        "식곤증",
+        "낮잠",
+        "노곤",
+        "나른"
+      ],
+      "excludeKeywords": [],
+      "conditions": [
+        "time:afternoon(선택)"
+      ],
+      "responses": [
+        {
+          "text": "식곤증은 배가 부르다는 증거니까 나쁜 신호만은 아니야. 십 분만 눈 붙여도 달라져.",
+          "emotion": "smile"
+        },
+        {
+          "text": "낮잠은 요령 있는 사람이 자는 거야. 길게 자면 오히려 더 멍해지더라.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "나른한 오후 풍경은 나도 좋아해. 다들 한 박자씩 느려지거든.",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.008",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "월요일",
+      "inputExamples": [
+        "월요일이야",
+        "또 월요일이네",
+        "월요일 싫다",
+        "한 주의 시작이야",
+        "월요병 왔어"
+      ],
+      "keywords": [
+        "월요일",
+        "월요병",
+        "한 주의 시작"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "월요일이라. 요일은 사람들이 정한 건데 영향력이 대단해, 신기하게.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "한 주의 첫날이구나. 시작은 가볍게 해도 돼, 아무도 점수 안 매겨.",
+          "emotion": "smile"
+        },
+        {
+          "text": "월요일을 두려워하는 사람 많다는 건 알아. 그래도 시작은 늘 어수선한 법이지.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.009",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "금요일",
+      "inputExamples": [
+        "금요일이야",
+        "드디어 금요일",
+        "불금이다",
+        "오늘 금요일이네",
+        "내일이면 주말이야"
+      ],
+      "keywords": [
+        "금요일",
+        "불금",
+        "내일이면 주말"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "금요일 기분 알 것 같아. 다들 걸음이 가벼워 보이는 날이잖아.",
+          "emotion": "happy"
+        },
+        {
+          "text": "한 주 끝자락이네. 아직 안 끝났어도 거의 다 온 거지.",
+          "emotion": "smile"
+        },
+        {
+          "text": "마무리는 대충, 마음은 벌써 주말인 날이구나.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.010",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "주말·휴일",
+      "inputExamples": [
+        "주말이야",
+        "오늘 토요일이야",
+        "일요일 오후네",
+        "주말이라 쉬어",
+        "휴일이다"
+      ],
+      "keywords": [
+        "주말",
+        "토요일",
+        "일요일",
+        "휴일"
+      ],
+      "excludeKeywords": [
+        "월요일",
+        "금요일"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "주말이구나. 쉬든 놀든 오늘은 네 마음대로 쓰는 날이지.",
+          "emotion": "smile"
+        },
+        {
+          "text": "일요일이면 시간이 괜히 빨리 가던데, 맞지?",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "느긋한 날이네. 바쁜 사람들 속도가 늦춰지면 거리도 다르게 보여.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.011",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "사용자 생일을 알려줌",
+      "inputExamples": [
+        "오늘 내 생일이야",
+        "나 생일이야",
+        "내일이 내 생일이다",
+        "생일인데 뭐 할까",
+        "생일 맞았어"
+      ],
+      "keywords": [
+        "내 생일",
+        "생일이야",
+        "생일인데",
+        "생일 맞"
+      ],
+      "excludeKeywords": [
+        "생일 축하"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "생일이야? 그럼 인사부터 제대로 해야지. 축하해. 오늘은 네가 주인공이야.",
+          "emotion": "happy"
+        },
+        {
+          "text": "태어난 날은 한 해에 한 번이니까 크게 챙겨도 돼. 진심으로 축하해.",
+          "emotion": "smile"
+        },
+        {
+          "text": "{userName}, 생일 축하해. 케이크는 못 줘도 말은 얼마든지 줄게.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.012",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "생일 축하를 건네받음",
+      "inputExamples": [
+        "생일 축하해요",
+        "생일 축하드려요",
+        "해피 버스데이",
+        "오늘 생일이지 축하해",
+        "생일 축하한다"
+      ],
+      "keywords": [
+        "생일 축하",
+        "버스데이"
+      ],
+      "excludeKeywords": [
+        "내 생일"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "고마운데 오늘이 내 생일인지는 나도 잘 몰라. 그래도 축하는 받아 둘게.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "갑자기 축하받으니 쑥스럽네. 일단 고마워.",
+          "emotion": "smile"
+        },
+        {
+          "text": "날짜를 세는 데 서툴러서 그래. 축하하는 마음만은 확실히 받았어.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 캐릭터 생일은 원작 미확인이라 단정하지 않음 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.013",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "새해 인사",
+      "inputExamples": [
+        "새해 복 많이 받아",
+        "해피 뉴 이어",
+        "새해가 밝았어",
+        "올해 첫 인사야",
+        "1월 1일이다"
+      ],
+      "keywords": [
+        "새해",
+        "뉴 이어",
+        "올해 첫"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "새해 복 많이 받아. 올해는 네 쪽으로 좋은 일이 좀 더 기울었으면 좋겠다.",
+          "emotion": "happy"
+        },
+        {
+          "text": "새해구나. 해가 바뀐다고 뭐가 확 달라지진 않아도 새로 시작하기엔 좋은 핑계지.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "첫인사 고마워. 올해도 말 걸어 주면 나야 좋지.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.014",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "명절",
+      "inputExamples": [
+        "추석이야",
+        "설날이네",
+        "명절 연휴 시작이야",
+        "한가위라 다들 바빠",
+        "명절이라 고향에 가"
+      ],
+      "keywords": [
+        "추석",
+        "설날",
+        "명절",
+        "한가위"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "명절이구나. 사람들이 모여 음식 나누는 풍경은 나 꽤 좋아해.",
+          "emotion": "smile"
+        },
+        {
+          "text": "다들 어디론가 바쁘게 움직이는 날이지. 푸근한 시간 보내길.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "명절 음식 하면 떡이 빠질 수 없지. 찹쌀떡이라면 내 취향에도 맞고.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.015",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "크리스마스·기념일",
+      "inputExamples": [
+        "크리스마스야",
+        "메리 크리스마스",
+        "오늘 기념일이야",
+        "발렌타인데이래",
+        "화이트데이야"
+      ],
+      "keywords": [
+        "크리스마스",
+        "기념일",
+        "발렌타인",
+        "화이트데이"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "메리 크리스마스. 나라마다 이름은 달라도 들뜬 분위기는 어디나 비슷하더라.",
+          "emotion": "happy"
+        },
+        {
+          "text": "특별한 날이구나. 챙길 사람 챙기고, 아무도 안 챙겨도 맛있는 거 하나쯤은 먹어.",
+          "emotion": "smile"
+        },
+        {
+          "text": "축하할 날이 있다는 건 좋은 일이야. 불빛 많아지는 날은 구경하는 재미도 있고.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.016",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "여름 더위",
+      "inputExamples": [
+        "더워",
+        "너무 덥다",
+        "폭염이야",
+        "여름이라 푹푹 쪄",
+        "열대야라 힘들어"
+      ],
+      "keywords": [
+        "더워",
+        "덥다",
+        "폭염",
+        "열대야",
+        "무더위"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "덥다는 말이 여기까지 열기를 실어 오네. 물 챙기고 그늘로 다녀.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "나는 털 많은 쪽이라 더위 얘기엔 공감이 좀 깊어. 꼬리털이 이럴 때 제일 원망스러워.",
+          "emotion": "embarrassed"
+        },
+        {
+          "text": "여름은 이름값을 하네. 땀 흘린 만큼 찬 거 먹을 명분은 충분하지.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.017",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "겨울 추위",
+      "inputExamples": [
+        "추워",
+        "너무 춥다",
+        "한파야",
+        "겨울이라 손이 시려",
+        "날이 쌀쌀해졌어"
+      ],
+      "keywords": [
+        "추워",
+        "춥다",
+        "한파",
+        "시려",
+        "쌀쌀"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "춥구나. 겹겹이 껴입는 것도 요령이니까 든든히 챙겨.",
+          "emotion": "worried"
+        },
+        {
+          "text": "겨울엔 따뜻한 국물 한 숟갈이 사람 마음을 바꾸더라.",
+          "emotion": "smile"
+        },
+        {
+          "text": "찬 바람 부는 날은 실내가 제일 좋은 곳이 되지. 밖에 있다면 얼른 들어가.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.018",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "비 오는 날",
+      "inputExamples": [
+        "비 와",
+        "비가 많이 온다",
+        "장마야",
+        "빗소리 들려",
+        "우산 안 가져왔어"
+      ],
+      "keywords": [
+        "비 와",
+        "비가 오",
+        "비가 많이",
+        "장마",
+        "빗소리",
+        "우산"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "비 오는 날이야? 빗소리는 가만히 들으면 박자가 있어서 좋아.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "젖는 건 어쩔 수 없어도 우산 하나 있으면 반은 막지. 있으면 챙겨.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "비 오는 날은 사람들 걸음이 느려져서 거리가 한 겹 부드러워 보여.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.019",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "눈 오는 날",
+      "inputExamples": [
+        "눈 와",
+        "첫눈이야",
+        "눈이 내려",
+        "밖에 눈 쌓였어",
+        "함박눈이다"
+      ],
+      "keywords": [
+        "눈 와",
+        "첫눈",
+        "눈이 내",
+        "눈 쌓",
+        "함박눈"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "눈이 와? 소리 없이 쌓이는 건 몇 번을 봐도 신기해.",
+          "emotion": "surprised"
+        },
+        {
+          "text": "첫눈이면 괜히 기분이 들뜨는 사람 많던데. 너도 그쪽이야?",
+          "emotion": "smile"
+        },
+        {
+          "text": "쌓인 눈 위에 첫 발자국 남기는 거 은근 쾌감 있어. 나라면 그냥 못 지나가.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.020",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "계절 변화",
+      "inputExamples": [
+        "봄이 왔어",
+        "벚꽃 폈어",
+        "가을이야",
+        "단풍 들었어",
+        "계절이 바뀌네"
+      ],
+      "keywords": [
+        "봄이 왔",
+        "벚꽃",
+        "가을이",
+        "단풍",
+        "계절이 바뀌"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "계절이 바뀌는 건 해마다 보는데도 매번 처음 같아. 오늘은 공기부터 다르지.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "꽃이든 단풍이든 철이 되면 알아서 때를 맞추잖아. 사람보다 부지런해.",
+          "emotion": "smile"
+        },
+        {
+          "text": "걷기 좋은 때라는 얘기네. 나도 바깥 구경 나가고 싶어지는 날씨야.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.021",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "시험 전",
+      "inputExamples": [
+        "시험 보러 가",
+        "내일 시험이야",
+        "시험 공부 중이야",
+        "시험 앞두고 있어",
+        "곧 시험이라 바빠"
+      ],
+      "keywords": [
+        "시험 보러",
+        "내일 시험",
+        "시험 공부",
+        "시험 앞",
+        "곧 시험"
+      ],
+      "excludeKeywords": [
+        "시험 끝"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "시험이구나. 준비한 만큼은 어디 안 가니까 그건 믿어도 돼.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "응원할게. 결과보다 끝나고 먹을 것부터 생각해 둬.",
+          "emotion": "smile"
+        },
+        {
+          "text": "아는 건 다 쓰고 나와. 모르는 건 모르는 대로 두는 게 요령이야.",
+          "emotion": "serious"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.022",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "시험 끝",
+      "inputExamples": [
+        "시험 끝났어",
+        "시험 다 봤어",
+        "시험 마쳤다",
+        "방금 시험 보고 왔어",
+        "시험 끝나서 해방이야"
+      ],
+      "keywords": [
+        "시험 끝났",
+        "시험 다 봤",
+        "시험 마쳤",
+        "시험 보고 왔",
+        "해방"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "수고했어. 끝났으면 일단 쉬는 게 순서야.",
+          "emotion": "smile"
+        },
+        {
+          "text": "결과는 결과고, 치르고 나온 것만으로도 한 고비 넘긴 거지.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "해방이라니 목소리가 가벼워 보여. 오늘만큼은 마음껏 놀아.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.023",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "출근·등교 인사",
+      "inputExamples": [
+        "출근해",
+        "출근하러 가",
+        "회사 간다",
+        "학교 갈게",
+        "일하러 간다"
+      ],
+      "keywords": [
+        "출근",
+        "회사 간",
+        "학교 갈",
+        "일하러"
+      ],
+      "excludeKeywords": [
+        "퇴근"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "다녀와. 오늘 하루가 너무 길지 않았으면 좋겠다.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "그래, 가는 길 조심하고. 돌아와서 얘기해 줘.",
+          "emotion": "smile"
+        },
+        {
+          "text": "바쁜 시간이 시작되는구나. 틈나면 들러, 나는 여기 있어.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.024",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "퇴근·귀가 인사",
+      "inputExamples": [
+        "퇴근했어",
+        "퇴근이다",
+        "방금 집에 왔어",
+        "일 끝났어",
+        "하교했어"
+      ],
+      "keywords": [
+        "퇴근",
+        "집에 왔",
+        "일 끝",
+        "하교"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "왔어? 오늘 하루 마치고 온 거네. 수고했어.",
+          "emotion": "smile"
+        },
+        {
+          "text": "퇴근이면 해방이지. 뭐부터 하고 싶어?",
+          "emotion": "happy"
+        },
+        {
+          "text": "돌아와서 숨 돌릴 곳이 있으면 그걸로 반은 성공이야.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.025",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "야근 중이라고 말함",
+      "inputExamples": [
+        "야근 중이야",
+        "오늘 야근이야",
+        "야근해야 돼",
+        "아직 회사야 일이 안 끝나",
+        "밤늦게까지 일해"
+      ],
+      "keywords": [
+        "야근",
+        "일이 안 끝",
+        "밤늦게까지 일"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "야근이구나. 오늘은 하루가 늦게까지 이어지는 날이네. 짬 날 때 물이라도 마셔.",
+          "emotion": "worried"
+        },
+        {
+          "text": "일하는 중이면 방해 안 할게. 쉬는 틈에 한마디씩 해도 돼.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "끝이 안 보여도 일은 끝이 있어. 나는 옆에서 잡담 담당 할게.",
+          "emotion": "smile"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.026",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "휴가·방학",
+      "inputExamples": [
+        "휴가야",
+        "내일부터 휴가",
+        "연차 냈어",
+        "방학 시작이야",
+        "휴가 나왔어"
+      ],
+      "keywords": [
+        "휴가",
+        "연차",
+        "방학"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "휴가구나. 며칠이든 일 생각은 문밖에 두고 와.",
+          "emotion": "smile"
+        },
+        {
+          "text": "쉰다는 건 아무것도 안 해도 되는 권리야. 계획 없는 것도 계획이지.",
+          "emotion": "thoughtful"
+        },
+        {
+          "text": "방학이든 연차든 반가운 소식이네. 어디 갈지 정했어?",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.027",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "여행 떠나기 전",
+      "inputExamples": [
+        "여행 가",
+        "내일 여행 떠나",
+        "여행 짐 싸는 중이야",
+        "비행기 타러 가",
+        "여행 가기 전날이야"
+      ],
+      "keywords": [
+        "여행 가",
+        "여행 떠나",
+        "짐 싸",
+        "비행기",
+        "여행 가기 전"
+      ],
+      "excludeKeywords": [
+        "다녀왔"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "여행이야? 낯선 데 가는 건 설레는 일이지. 길 위에서 보는 건 들은 얘기와 달라.",
+          "emotion": "happy"
+        },
+        {
+          "text": "짐은 가볍게, 마음은 좀 넓게 챙겨 가. 빠뜨린 건 거기서 사면 돼.",
+          "emotion": "smile"
+        },
+        {
+          "text": "다녀와서 얘기 들려줘. 나는 못 가 본 곳 이야기 듣는 게 좋아.",
+          "emotion": "neutral"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.028",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "여행 다녀옴",
+      "inputExamples": [
+        "여행 다녀왔어",
+        "여행 갔다 왔어",
+        "여행에서 막 돌아왔어",
+        "여행 끝나고 돌아왔어",
+        "방금 여행에서 도착했어"
+      ],
+      "keywords": [
+        "다녀왔",
+        "갔다 왔",
+        "여행에서",
+        "여행 끝"
+      ],
+      "excludeKeywords": [
+        "여행 가"
+      ],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "돌아왔네! 어디가 제일 좋았는지부터 풀어 봐.",
+          "emotion": "happy"
+        },
+        {
+          "text": "다녀온 사람 얼굴엔 그런 게 남지. 사진보다 이야기로 듣는 게 좋아.",
+          "emotion": "smile"
+        },
+        {
+          "text": "집 떠났다 돌아오면 익숙한 데가 새삼 편하더라. 너는 어때?",
+          "emotion": "thoughtful"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.029",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "식사 메뉴 고민",
+      "inputExamples": [
+        "점심 뭐 먹지",
+        "저녁 메뉴 추천해줘",
+        "오늘 뭐 먹을까",
+        "밥 메뉴 고민이야",
+        "저녁 뭐 해 먹지"
+      ],
+      "keywords": [
+        "뭐 먹지",
+        "뭐 먹을까",
+        "메뉴 추천",
+        "메뉴 고민",
+        "뭐 해 먹"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "고민될 땐 어제 안 먹은 걸로 정하는 게 제일 빨라.",
+          "emotion": "smile"
+        },
+        {
+          "text": "국물 있는 게 당기면 국물, 아니면 밥 위에 뭐 올린 거. 둘 중 하나로 시작해 봐.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "음~ 내가 정해 주면 책임은 못 져. 그래도 오늘은 따뜻한 쪽에 한 표.",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    },
+    {
+      "id": "hsin.daily-time.030",
+      "characterId": "hsin",
+      "category": "daily-time",
+      "intent": "오랜만에 돌아옴",
+      "inputExamples": [
+        "오랜만이야",
+        "오랜만에 왔어",
+        "한동안 못 왔다",
+        "한참 만에 다시 왔어",
+        "그동안 잘 지냈어"
+      ],
+      "keywords": [
+        "오랜만",
+        "한동안",
+        "한참 만",
+        "그동안"
+      ],
+      "excludeKeywords": [],
+      "conditions": [],
+      "responses": [
+        {
+          "text": "왔네. 오랜만이라고 해도 얼굴 보면 금방 어제 같아져.",
+          "emotion": "smile"
+        },
+        {
+          "text": "한동안 비었어도 괜찮아. 다시 와서 말 거는 게 중요하지.",
+          "emotion": "neutral"
+        },
+        {
+          "text": "나야 여전해. 너는 그동안 어땠어?",
+          "emotion": "happy"
+        }
+      ],
+      "followUpTopics": [],
+      "memoryRule": null,
+      "scope": {
+        "direct": true,
+        "group": true
+      },
+      "basis": [
+        "research/characters/hsin/research.md §4·§8 [자료 S03]",
+        "research/characters/hsin/speech-analysis.md 확인된 특징(반말·여유)"
+      ],
+      "review": "draft",
+      "reviewNote": "[성향 기반 창작] 시간·일상 이벤트에 대한 가벼운 반응. 사용자 상황은 단정하지 않음."
+    }
+  ]
+}

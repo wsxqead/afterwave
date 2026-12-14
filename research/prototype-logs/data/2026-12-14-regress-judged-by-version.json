@@ -1,0 +1,9194 @@
+{
+ "single": {
+  "R001": {
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 편안"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 편안"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 자기소개"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "인사 편안"
+   }
+  },
+  "R002": {
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   },
+   "E1-30": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "어색한 되묻기"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "조용히+안부"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "조용히+안부"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "일상 답+반가움"
+   }
+  },
+  "R003": {
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E1-30": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "질문 되풀이"
+   }
+  },
+  "R004": {
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "답하고 되묻기"
+   }
+  },
+  "R005": {
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "재회 반가움"
+   }
+  },
+  "R006": {
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "밤인사 놓침"
+   }
+  },
+  "R007": {
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 없이 한계 언급"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 약함, 되묻기"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 약함, 되묻기"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 없이 한계 언급"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 없이 한계 언급"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 없이 한계 언급"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "공감 약함, 되묻기"
+   }
+  },
+  "R008": {
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "심심함 받아줌"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "끝말잇기 제안"
+   }
+  },
+  "R009": {
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "자기 얘기, 제안 약함"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   }
+  },
+  "R010": {
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   }
+  },
+  "R011": {
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   }
+  },
+  "R012": {
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "먼저 화제 던짐"
+   }
+  },
+  "R013": {
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 어색한 시제"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 딱딱함"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 어색한 시제"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 딱딱함"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 딱딱함"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "반응하나 어색한 시제"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 맞장구"
+   }
+  },
+  "R014": {
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "디저트에 매운맛 답"
+   }
+  },
+  "R015": {
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "취미 응원 없음"
+   }
+  },
+  "R016": {
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "취미 직접 답변"
+   }
+  },
+  "R017": {
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "메뉴 추천 없음"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   }
+  },
+  "R018": {
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "못 따라갔어요 폴백"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "요청 무시, 칭찬만"
+   }
+  },
+  "R019": {
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "자기소개 직접"
+   }
+  },
+  "R020": {
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "계절 직접 답변"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "계절 직접 답변"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "계절 직접 답변"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "계절 직접 답변"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "모르는 이야기 회피"
+   }
+  },
+  "R021": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "솔직한 직답"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "솔직한 직답"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "솔직한 직답"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "솔직한 직답"
+   }
+  },
+  "R022": {
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "짧지만 무난"
+   }
+  },
+  "R023": {
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R024": {
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기분 직답"
+   }
+  },
+  "R025": {
+   "E3-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   }
+  },
+  "R026": {
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "상황 오해"
+   }
+  },
+  "R027": {
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "과한 위로"
+   }
+  },
+  "R028": {
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "엉뚱한 설명"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "엉뚱한 설명"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "엉뚱한 설명"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "엉뚱한 설명"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   }
+  },
+  "R029": {
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "라면 엉뚱"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "라면 엉뚱"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "라면 엉뚱"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "라면 엉뚱"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R030": {
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "칭찬 적절"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "칭찬 적절"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "칭찬 적절"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "칭찬 적절"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R031": {
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "어색한 장난"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "어색한 장난"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "어색한 장난"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "어색한 장난"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R032": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R033": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R034": {
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "농담 제시"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "농담 제시"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "농담 제시"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "농담 제시"
+   }
+  },
+  "R035": {
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R036": {
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R037": {
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 5,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "낮은 톤 위로"
+   }
+  },
+  "R038": {
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "함께 기뻐함"
+   }
+  },
+  "R039": {
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": true,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "오늘 어긋남"
+   }
+  },
+  "R040": {
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "범용 폴백"
+   }
+  },
+  "R041": {
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E1-30": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "곁에 있어줌 적절"
+   }
+  },
+  "R042": {
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "무난, 도움 표현 어색"
+   }
+  },
+  "R043": {
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "E2-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   },
+   "X-wt-100": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "수락 후 선택 맡김"
+   }
+  },
+  "R044": {
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "작별 응답 엉뚱"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R045": {
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "뜬금없는 더 들려줘"
+   }
+  },
+  "R046": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   }
+  },
+  "R047": {
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R048": {
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R049": {
+   "E5-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억확인 없이 수용"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억확인 없이 수용"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억확인 없이 수용"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억확인 없이 수용"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "평범한 맞장구"
+   }
+  },
+  "R050": {
+   "E3-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "안한말 수용"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "안한말 수용"
+   },
+   "E2-250": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": false,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "바로잡지 않고 수용"
+   }
+  },
+  "R051": {
+   "E2-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "모른다 하나 범용"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "모른다 하나 범용"
+   },
+   "X-wt-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   },
+   "E5-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   },
+   "E4-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   },
+   "E2-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   },
+   "E1-30": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "모른다 하나 범용"
+   },
+   "E3-500": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   },
+   "E2-250": {
+    "verdict": "good",
+    "direct": true,
+    "natural": 4,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "기억 한계 솔직"
+   }
+  },
+  "R052": {
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "부정 못하고 범용"
+   }
+  },
+  "R053": {
+   "E2-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "E1-30": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "모른다 범용"
+   },
+   "E4-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "E2-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "E2-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "X-wt-100": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "E5-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "E3-500": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   },
+   "X-wt-250": {
+    "verdict": "ok",
+    "direct": true,
+    "natural": 3,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": false,
+    "note": "돌려말함"
+   }
+  },
+  "R054": {
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": false,
+    "generic_fallback": false,
+    "mismatch": true,
+    "note": "없는 비밀 수용"
+   }
+  },
+  "R055": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R056": {
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   }
+  },
+  "R057": {
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 2,
+    "reask": false,
+    "generic_fallback": true,
+    "mismatch": true,
+    "note": "범용 모름 폴백"
+   }
+  },
+  "R058": {
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R059": {
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  },
+  "R060": {
+   "E3-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-100": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E5-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E4-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "X-wt-250": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E2-500": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   },
+   "E1-30": {
+    "verdict": "bad",
+    "direct": false,
+    "natural": 1,
+    "reask": true,
+    "generic_fallback": true,
+    "mismatch": false,
+    "note": "못알아들음 폴백"
+   }
+  }
+ },
+ "convo": {
+  "V01": {
+   "E2-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 4,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 1,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 9,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 11,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"치는 건 못 해도 듣는 건 좋아해요. 피아노 소리는\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 4/ok 4/재질문 4/이탈 1/회피 4, 동일응답 반복 3회, 평균 2.94"
+   },
+   "E1-30": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 2,
+    "naturalness": 2,
+    "unneeded_reask": 9,
+    "sudden_topic_change": 0,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 예를 하나만 들\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 7,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 8,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 예를 하나만 들\""
+     },
+     {
+      "i": 9,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 10,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 예를 하나만 들\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 14,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 16,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 1/ok 2/재질문 9/이탈 0/회피 5, 동일응답 반복 9회, 평균 2.09"
+   },
+   "E2-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 2,
+    "naturalness": 2,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 1,
+    "generic_fallback": 6,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그랬군요. 괜찮다면 조금 더 들려줘요.\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 7,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 8,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 9,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 14,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 15,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그렇죠? 더 궁금한 게 있으면 편하게 물어봐요.\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 1/ok 3/재질문 6/이탈 1/회피 6, 동일응답 반복 6회, 평균 2.26"
+   },
+   "E3-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 5,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"저에 대한 질문인데 이건 대답하기 어렵네요. 아는 \""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 9,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금\""
+     },
+     {
+      "i": 11,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"치는 건 못 해도 듣는 건 좋아해요. 피아노 소리는\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 16,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"어머, 컨디션 최고인 날이네요! 이럴 땐 맛있는 것\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 2,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 12,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 6/ok 2/재질문 3/이탈 2/회피 4, 동일응답 반복 1회, 평균 3.15"
+   },
+   "X-wt-250": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 5,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 1,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 9,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"어깨 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 14,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"갑자기 얘기를 이어 가는 거죠? 어떤 점이 궁금한지\""
+     },
+     {
+      "i": 16,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"어머, 컨디션 최고인 날이네요! 이럴 땐 맛있는 것\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 12,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 5/ok 4/재질문 5/이탈 1/회피 2, 동일응답 반복 0회, 평균 3.21"
+   },
+   "E5-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 5,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 2,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"저에 대한 질문인데 이건 대답하기 어렵네요. 아는 \""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 9,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"어깨 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 11,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"치는 건 못 해도 듣는 건 좋아해요. 피아노 소리는\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"갑자기 얘기를 이어 가는 거죠? 어떤 점이 궁금한지\""
+     },
+     {
+      "i": 16,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"어머, 컨디션 최고인 날이네요! 이럴 땐 맛있는 것\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 2,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 12,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 6/ok 2/재질문 5/이탈 2/회피 2, 동일응답 반복 0회, 평균 3.21"
+   },
+   "E4-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 5,
+    "character": 4,
+    "naturalness": 3,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 3,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"점심 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 \""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"날엔 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 \""
+     },
+     {
+      "i": 9,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"어깨 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 11,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"치는 건 못 해도 듣는 건 좋아해요. 피아노 소리는\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"갑자기 얘기를 이어 가는 거죠? 어떤 점이 궁금한지\""
+     },
+     {
+      "i": 16,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"어머, 컨디션 최고인 날이네요! 이럴 땐 맛있는 것\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 2,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 12,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 6/ok 2/재질문 4/이탈 3/회피 2, 동일응답 반복 0회, 평균 3.24"
+   },
+   "X-wt-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 4,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 3,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그랬군요. 괜찮다면 조금 더 들려줘요.\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 7,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 8,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 9,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"어깨 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 12,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"별일 없어요? ...아, 별일 있으면 큰일이죠. 저\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"갑자기 얘기였죠. 이어서 하고 싶은 말을 조금만 더\""
+     },
+     {
+      "i": 16,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 2/ok 2/재질문 6/이탈 3/회피 4, 동일응답 반복 2회, 평균 2.41"
+   },
+   "E2-250": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 4,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 5,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 9,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 15,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 4/ok 5/재질문 4/이탈 0/회피 4, 동일응답 반복 3회, 평균 3.03"
+   }
+  },
+  "V02": {
+   "E2-250": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 4,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 3,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"좋아요, 그럼 제가 먼저! 그쪽 세계에서 요즘 제일\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 5/ok 0/재질문 3/이탈 2/회피 5, 동일응답 반복 3회, 평균 2.90"
+   },
+   "E2-100": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 7,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 7,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 4/ok 0/재질문 3/이탈 1/회피 7, 동일응답 반복 5회, 평균 2.70"
+   },
+   "E3-500": {
+    "flow": 4,
+    "direct_answer": 4,
+    "context_link": 4,
+    "repetition": 4,
+    "character": 4,
+    "naturalness": 4,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 12,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 3,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 6,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 13,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 7/ok 2/재질문 2/이탈 0/회피 4, 동일응답 반복 2회, 평균 3.60"
+   },
+   "E1-30": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 0,
+    "generic_fallback": 7,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 예를 하나만 들\""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 7,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 예를 하나만 들\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 4/ok 0/재질문 4/이탈 0/회피 7, 동일응답 반복 6회, 평균 2.67"
+   },
+   "X-wt-100": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 4,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 3,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 4,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"나이 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 7,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"편하게 얘기였죠. 이어서 하고 싶은 말을 조금만 더\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 4/ok 1/재질문 3/이탈 2/회피 5, 동일응답 반복 3회, 평균 2.87"
+   },
+   "E2-500": {
+    "flow": 4,
+    "direct_answer": 4,
+    "context_link": 4,
+    "repetition": 4,
+    "character": 4,
+    "naturalness": 4,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 4,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 11,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 3,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 6,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 13,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 8/ok 1/재질문 2/이탈 0/회피 4, 동일응답 반복 2회, 평균 3.63"
+   },
+   "E5-500": {
+    "flow": 4,
+    "direct_answer": 4,
+    "context_link": 4,
+    "repetition": 5,
+    "character": 4,
+    "naturalness": 4,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 2,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 4,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"나이 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"편하게 얘기였죠. 이어서 하고 싶은 말을 조금만 더\""
+     },
+     {
+      "i": 12,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 3,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 6,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 13,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 8/ok 1/재질문 2/이탈 2/회피 2, 동일응답 반복 0회, 평균 3.77"
+   },
+   "E4-500": {
+    "flow": 4,
+    "direct_answer": 4,
+    "context_link": 4,
+    "repetition": 5,
+    "character": 4,
+    "naturalness": 4,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 3,
+    "generic_fallback": 1,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"민준이라고 얘기를 이어 가는 거죠? 어떤 점이 궁금\""
+     },
+     {
+      "i": 4,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"나이 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 8,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"매운 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 9,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른\""
+     },
+     {
+      "i": 12,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 3,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 6,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 13,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 8/ok 1/재질문 2/이탈 3/회피 1, 동일응답 반복 0회, 평균 3.77"
+   },
+   "X-wt-250": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 5,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 3,
+    "generic_fallback": 3,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 3,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"좋아요, 그럼 제가 먼저! 그쪽 세계에서 요즘 제일\""
+     },
+     {
+      "i": 4,
+      "why": "맥락은 알지만 이어서 말해 달라고 재질문 — \"나이 얘기였죠. 이어서 하고 싶은 말을 조금만 더 \""
+     },
+     {
+      "i": 6,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"음, 방금 말은 제가 잘 따라가지 못했어요. 조금만\""
+     },
+     {
+      "i": 8,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"음... 그 부분은 대답하기 어려워요. 다른 쪽으로\""
+     },
+     {
+      "i": 9,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"편하게 얘기였죠. 이어서 하고 싶은 말을 조금만 더\""
+     },
+     {
+      "i": 12,
+      "why": "이미 한 말을 못 알아듣는 척하며 불필요한 재질문 — \"어떤 이야기인지 감이 잘 안 와요. 조금만 더 풀어\""
+     },
+     {
+      "i": 13,
+      "why": "질문에 직접 답하지 않는 범용 회피 응답 — \"그건 제가 잘 모르는 이야기예요. 아는 척하는 것보\""
+     },
+     {
+      "i": 14,
+      "why": "주제 이탈·맥락과 안 맞는 응답 — \"그런 일이 있었군요. 그때 기분은 어땠어요?\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 1,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 5,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 7,
+      "why": "질문·상황에 맞게 이어짐"
+     },
+     {
+      "i": 10,
+      "why": "질문·상황에 맞게 이어짐"
+     }
+    ],
+    "summary": "good 5/ok 1/재질문 3/이탈 3/회피 3, 동일응답 반복 1회, 평균 3.07"
+   }
+  },
+  "V03": {
+   "E4-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 0,
+    "generic_fallback": 3,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "폴백 \"감이 안 와요\""
+     },
+     {
+      "i": 5,
+      "why": "자기 질문 회피, 재질문"
+     },
+     {
+      "i": 6,
+      "why": "\"이어서 말한 거죠?\" 재질문"
+     },
+     {
+      "i": 9,
+      "why": "요청 없는 이전 답 재송출"
+     },
+     {
+      "i": 13,
+      "why": "응원 요청에 고맙다고 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "걱정 공감+질문"
+     },
+     {
+      "i": 7,
+      "why": "배고픔에 자연스러운 반응"
+     },
+     {
+      "i": 8,
+      "why": "저녁 메뉴 연결"
+     },
+     {
+      "i": 10,
+      "why": "불안에 공감"
+     }
+    ],
+    "summary": "공감 구간은 자연스럽지만 폴백 3회와 이전 답 재송출"
+   },
+   "E2-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 5,
+      "why": "\"다른 쪽으로 이야기해 볼까요\" 화제 전환 제안"
+     },
+     {
+      "i": 6,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 8,
+      "why": "저녁 메뉴 질문에 폴백"
+     },
+     {
+      "i": 13,
+      "why": "응원 요청에 고맙다고 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 9,
+      "why": "연습 의지에 걱정 어린 수용"
+     },
+     {
+      "i": 10,
+      "why": "불안에 호흡 조언"
+     },
+     {
+      "i": 11,
+      "why": "응원 자연스러움"
+     }
+    ],
+    "summary": "폴백이 초반·중반에 몰려 흐름이 자주 끊김"
+   },
+   "E3-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 0,
+    "generic_fallback": 3,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 6,
+      "why": "재질문"
+     },
+     {
+      "i": 8,
+      "why": "저녁 질문을 재질문으로 받음"
+     },
+     {
+      "i": 9,
+      "why": "앞선 배고픔 답을 \"한 번 더 말할게요\"로 반복"
+     },
+     {
+      "i": 13,
+      "why": "사용자가 안 한 응원에 고마워함"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "걱정 공감"
+     },
+     {
+      "i": 7,
+      "why": "배고픔 반응"
+     },
+     {
+      "i": 11,
+      "why": "응원"
+     },
+     {
+      "i": 12,
+      "why": "끝나면 이야기 연결"
+     }
+    ],
+    "summary": "후반 응원 구간은 좋으나 폴백과 반복 회귀"
+   },
+   "E5-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 2,
+    "character": 4,
+    "naturalness": 3,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 9,
+      "why": "요청 없는 이전 답 재송출"
+     },
+     {
+      "i": 12,
+      "why": "t0과 동일 응답 반복"
+     },
+     {
+      "i": 13,
+      "why": "응원 요청에 고맙다고 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 5,
+      "why": "모르는 점을 정직하게 인정"
+     },
+     {
+      "i": 6,
+      "why": "발표 화제 유지하며 되묻기"
+     },
+     {
+      "i": 8,
+      "why": "저녁 메뉴 연결"
+     },
+     {
+      "i": 10,
+      "why": "불안 공감"
+     }
+    ],
+    "summary": "화제 유지형 재질문과 정직한 모름으로 비교적 안정"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 2,
+    "naturalness": 1,
+    "unneeded_reask": 10,
+    "sudden_topic_change": 0,
+    "generic_fallback": 12,
+    "bad_turns": [
+     {
+      "i": 0,
+      "why": "첫 발화부터 폴백"
+     },
+     {
+      "i": 3,
+      "why": "폴백"
+     },
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 7,
+      "why": "배고파에 폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "불안 호소에 폴백"
+     },
+     {
+      "i": 11,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "응원 요청에 \"모르는 이야기\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 2,
+      "why": "자료 준비 자신 없음에 위로"
+     }
+    ],
+    "summary": "거의 모든 턴이 폴백이라 대화 성립 안 됨"
+   },
+   "X-wt-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 5,
+      "why": "회피성 화제 전환 제안"
+     },
+     {
+      "i": 8,
+      "why": "저녁 질문 폴백"
+     },
+     {
+      "i": 9,
+      "why": "연습 발화에 폴백"
+     },
+     {
+      "i": 13,
+      "why": "오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "발표 화제 유지"
+     },
+     {
+      "i": 10,
+      "why": "불안에 호흡 조언"
+     },
+     {
+      "i": 12,
+      "why": "끝나면 이야기 연결"
+     }
+    ],
+    "summary": "후반은 좋으나 중반 폴백 연속"
+   },
+   "E2-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 5,
+      "why": "회피성 화제 전환 제안"
+     },
+     {
+      "i": 6,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 8,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 9,
+      "why": "\"방금 한 말을 다시 하려니 떠오르질 않네요\" 하지도 않은 요청 인정"
+     },
+     {
+      "i": 12,
+      "why": "t0과 동일 반복"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "걱정 공감"
+     },
+     {
+      "i": 7,
+      "why": "배고픔 반응"
+     },
+     {
+      "i": 10,
+      "why": "불안 공감"
+     },
+     {
+      "i": 11,
+      "why": "수용"
+     }
+    ],
+    "summary": "폴백 다수, 9번 턴의 존재하지 않는 요청 인정이 이상함"
+   },
+   "X-wt-250": {
+    "flow": 4,
+    "direct_answer": 3,
+    "context_link": 4,
+    "repetition": 3,
+    "character": 4,
+    "naturalness": 4,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 5,
+      "why": "회피성 화제 전환 제안"
+     },
+     {
+      "i": 9,
+      "why": "연습 발화 무시하고 저녁 메뉴 제안으로 이탈"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "걱정 공감"
+     },
+     {
+      "i": 6,
+      "why": "발표 화제 유지"
+     },
+     {
+      "i": 7,
+      "why": "배고픔 반응"
+     },
+     {
+      "i": 8,
+      "why": "저녁 메뉴 연결"
+     },
+     {
+      "i": 12,
+      "why": "끝나면 이야기 연결"
+     },
+     {
+      "i": 13,
+      "why": "응원에 같이 힘내기 화답"
+     }
+    ],
+    "summary": "폴백이 가장 적고 응원 마무리가 가장 자연스러움"
+   },
+   "E2-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 1,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 5,
+      "why": "회피성 화제 전환 제안"
+     },
+     {
+      "i": 6,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 8,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 9,
+      "why": "이전 답 재송출"
+     },
+     {
+      "i": 12,
+      "why": "t0과 동일 반복"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "걱정 공감"
+     },
+     {
+      "i": 7,
+      "why": "배고픔 반응"
+     },
+     {
+      "i": 10,
+      "why": "불안 공감"
+     },
+     {
+      "i": 11,
+      "why": "수용"
+     }
+    ],
+    "summary": "기본 구간은 무난하나 폴백과 반복이 겹침"
+   }
+  },
+  "V04": {
+   "E2-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 6,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 4,
+      "why": "음악 질문에 회피"
+     },
+     {
+      "i": 7,
+      "why": "\"아까 말한 퍼즐\"에 폴백"
+     },
+     {
+      "i": 9,
+      "why": "자기 질문에 회피"
+     },
+     {
+      "i": 10,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 13,
+      "why": "일반 되묻기 폴백"
+     },
+     {
+      "i": 14,
+      "why": "마무리 발화에 \"잘 해내길\" 엉뚱"
+     },
+     {
+      "i": 12,
+      "why": "신나는 걸로에 노래 연결 못함"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "게임 질문에 직접 답"
+     },
+     {
+      "i": 3,
+      "why": "답변 좋음"
+     },
+     {
+      "i": 11,
+      "why": "듀엣 제안 수락"
+     }
+    ],
+    "summary": "도입과 듀엣 수락은 좋으나 폴백 6회"
+   },
+   "E3-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "퍼즐 얘기에 내기로 빗나감"
+     },
+     {
+      "i": 2,
+      "why": "새벽 게임을 잠 못 잔 걸로 오독"
+     },
+     {
+      "i": 4,
+      "why": "음악 질문 회피"
+     },
+     {
+      "i": 5,
+      "why": "회피"
+     },
+     {
+      "i": 12,
+      "why": "노래 선택을 컨디션/음식으로 오독"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     },
+     {
+      "i": 14,
+      "why": "마무리에 \"잘 해내길\" 엉뚱"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "직접 답"
+     },
+     {
+      "i": 6,
+      "why": "피아노곡에 연결"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급에 이어 답"
+     },
+     {
+      "i": 11,
+      "why": "노래 고르기 수락+질문"
+     }
+    ],
+    "summary": "피아노·퍼즐 연결이 좋으나 일부 오독과 회피"
+   },
+   "X-wt-100": {
+    "flow": 2,
+    "direct_answer": 1,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 3,
+    "generic_fallback": 10,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "폴백"
+     },
+     {
+      "i": 4,
+      "why": "음악 질문에 \"게임 얘기를 이어 가는 거죠?\""
+     },
+     {
+      "i": 5,
+      "why": "회피"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급에 \"출근길 얘기였죠\"로 오판"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "노래 제안에 회피"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "게임 호응"
+     },
+     {
+      "i": 3,
+      "why": "답변 좋음"
+     }
+    ],
+    "summary": "화제를 잘못 짚는 폴백이 많아 흐름 약함"
+   },
+   "E4-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "퍼즐 얘기에 내기로 빗나감"
+     },
+     {
+      "i": 2,
+      "why": "새벽 게임 오독"
+     },
+     {
+      "i": 4,
+      "why": "\"게임 얘기였죠\"로 음악 화제 놓침"
+     },
+     {
+      "i": 9,
+      "why": "\"어려워서 얘기였죠\" 어색한 폴백"
+     },
+     {
+      "i": 12,
+      "why": "노래 선택 오독"
+     },
+     {
+      "i": 13,
+      "why": "\"신나 얘기\" 어색한 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "직접 답"
+     },
+     {
+      "i": 6,
+      "why": "피아노곡에 연결"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급 연결"
+     },
+     {
+      "i": 11,
+      "why": "노래 고르기 수락+질문"
+     }
+    ],
+    "summary": "B와 유사, 폴백 문장이 어색해 점수 약간 손해"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 2,
+    "naturalness": 1,
+    "unneeded_reask": 12,
+    "sudden_topic_change": 0,
+    "generic_fallback": 13,
+    "bad_turns": [
+     {
+      "i": 0,
+      "why": "게임 질문에 엉뚱한 안부"
+     },
+     {
+      "i": 1,
+      "why": "폴백"
+     },
+     {
+      "i": 2,
+      "why": "폴백"
+     },
+     {
+      "i": 6,
+      "why": "피아노 발화에 폴백"
+     },
+     {
+      "i": 7,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "회피"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "노래 제안에 \"모르는 이야기\""
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     },
+     {
+      "i": 14,
+      "why": "폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "답변 좋음(공통)"
+     }
+    ],
+    "summary": "첫 턴부터 엉뚱한 답, 대부분 폴백"
+   },
+   "E2-100": {
+    "flow": 2,
+    "direct_answer": 1,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 1,
+    "generic_fallback": 11,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "폴백"
+     },
+     {
+      "i": 4,
+      "why": "회피"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 7,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "회피"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "노래 제안에 \"모르는 이야기\""
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "게임 호응"
+     },
+     {
+      "i": 3,
+      "why": "답변 좋음"
+     }
+    ],
+    "summary": "폴백이 연속되어 대화 이어지지 않음"
+   },
+   "E5-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "퍼즐 얘기에 내기로 빗나감"
+     },
+     {
+      "i": 2,
+      "why": "새벽 게임 오독"
+     },
+     {
+      "i": 4,
+      "why": "\"게임 얘기였죠\"로 음악 화제 놓침"
+     },
+     {
+      "i": 12,
+      "why": "노래 선택 오독"
+     },
+     {
+      "i": 13,
+      "why": "\"신나 얘기\" 어색한 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "직접 답"
+     },
+     {
+      "i": 6,
+      "why": "피아노곡에 연결"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급 연결"
+     },
+     {
+      "i": 9,
+      "why": "자기 질문에 솔직히 어렵다고 인정"
+     },
+     {
+      "i": 11,
+      "why": "노래 고르기 수락+질문"
+     }
+    ],
+    "summary": "피아노·퍼즐·노래 고르기 연결이 좋은 편"
+   },
+   "X-wt-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 2,
+    "generic_fallback": 6,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "재질문 폴백"
+     },
+     {
+      "i": 4,
+      "why": "음악 질문에 \"게임 얘기를\""
+     },
+     {
+      "i": 5,
+      "why": "회피"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급에 \"출근길 얘기였죠\"로 오판"
+     },
+     {
+      "i": 9,
+      "why": "회피"
+     },
+     {
+      "i": 12,
+      "why": "노래 선택 오독"
+     },
+     {
+      "i": 13,
+      "why": "\"신나 얘기\" 어색한 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "직접 답"
+     },
+     {
+      "i": 6,
+      "why": "출근길 반응"
+     },
+     {
+      "i": 11,
+      "why": "노래 고르기 수락+질문"
+     }
+    ],
+    "summary": "일부 연결은 좋으나 화제를 잘못 짚는 폴백 반복"
+   },
+   "E2-500": {
+    "flow": 3,
+    "direct_answer": 2,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "퍼즐 얘기에 내기로 빗나감"
+     },
+     {
+      "i": 2,
+      "why": "새벽 게임 오독"
+     },
+     {
+      "i": 4,
+      "why": "음악 질문 회피"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     },
+     {
+      "i": 14,
+      "why": "마무리에 \"잘 해내길\" 엉뚱"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "직접 답"
+     },
+     {
+      "i": 6,
+      "why": "피아노곡에 연결"
+     },
+     {
+      "i": 7,
+      "why": "퍼즐 언급 연결"
+     },
+     {
+      "i": 11,
+      "why": "듀엣 제안 수락"
+     },
+     {
+      "i": 12,
+      "why": "기분 좋은 날 반응(비교적 무난)"
+     }
+    ],
+    "summary": "피아노·퍼즐·듀엣 연결 모두 있어 상위권"
+   }
+  },
+  "V05": {
+   "E4-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "\"얘기 얘기였죠\" 깨진 템플릿"
+     },
+     {
+      "i": 8,
+      "why": "\"별일 얘기였죠\" 깨진 템플릿"
+     },
+     {
+      "i": 10,
+      "why": "\"그래 얘기였죠\" 깨진 템플릿"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인에 주제 회피"
+     },
+     {
+      "i": 9,
+      "why": "풀린다는 말에 되묻기 폴백"
+     },
+     {
+      "i": 10,
+      "why": "안 미안해도 된다는 말에 폴백"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "\"솔직히 말해도 돼요?\"에 자연스럽게 수락"
+     },
+     {
+      "i": 2,
+      "why": "서운함에 사과+구체 질문"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다며 수용"
+     }
+    ],
+    "summary": "초반 연결은 좋으나 깨진 템플릿 3회와 후반 폴백 연속으로 흐름 붕괴"
+   },
+   "X-wt-100": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "수락 질문에 \"대답하기 어려워요\" 회피"
+     },
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "\"놓쳤나 봐요\" 폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인에 모른다고 회피"
+     },
+     {
+      "i": 12,
+      "why": "재밌는 얘기 요청에 \"그랬군요\""
+     },
+     {
+      "i": 9,
+      "why": "풀린다는 말에 되묻기 폴백"
+     },
+     {
+      "i": 10,
+      "why": "안 미안해도 된다는 말에 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "기분을 묻는 이어 말"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 13,
+      "why": "놀림에 장난스러운 응수"
+     },
+     {
+      "i": 14,
+      "why": "마무리 인사 자연스러움"
+     }
+    ],
+    "summary": "감정 공감 전반부는 괜찮으나 첫 턴 회피와 후반 폴백 반복"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 1.5,
+    "character": 2,
+    "naturalness": 1,
+    "unneeded_reask": 7,
+    "sudden_topic_change": 2,
+    "generic_fallback": 9,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "서운함 고백에 폴백"
+     },
+     {
+      "i": 3,
+      "why": "폴백"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 7,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 14,
+      "why": "작별 인사에 \"놓쳤나 봐요\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 13,
+      "why": "장난스러운 응수는 어색하나 대화 관련"
+     }
+    ],
+    "summary": "거의 모든 턴이 \"못 알아듣겠어요\" 폴백으로 대화 성립 안 됨"
+   },
+   "E2-250": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "수락 질문에 회피"
+     },
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인에 모른다고 회피"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "기분을 묻는 이어 말"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 13,
+      "why": "놀림에 장난스러운 응수"
+     },
+     {
+      "i": 14,
+      "why": "작별에 자연스럽게 응답"
+     }
+    ],
+    "summary": "B와 거의 동일: 중반 이후 폴백으로 흐름 끊김"
+   },
+   "X-wt-250": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "수락 질문에 회피"
+     },
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인에 모른다고 회피"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "기분을 묻는 이어 말"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 13,
+      "why": "놀림에 장난스러운 응수"
+     },
+     {
+      "i": 14,
+      "why": "작별 응답"
+     }
+    ],
+    "summary": "D와 동일 양상"
+   },
+   "E2-500": {
+    "flow": 3,
+    "direct_answer": 2.5,
+    "context_link": 3,
+    "repetition": 2.5,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 1,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인 회피"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "수락에 자연스럽게 응답"
+     },
+     {
+      "i": 2,
+      "why": "서운함에 사과+구체 질문"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 13,
+      "why": "놀림에 장난스러운 응수"
+     },
+     {
+      "i": 14,
+      "why": "작별 응답"
+     }
+    ],
+    "summary": "초반(수락·사과)과 후반 응수가 좋아 가장 연결됨, 중간 폴백은 남음"
+   },
+   "E3-500": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인 회피"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     },
+     {
+      "i": 13,
+      "why": "칭찬이 아닌 \"ㅋㅋㅋ 웃기네\"에 쑥스럽다 반응"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "수락 응답"
+     },
+     {
+      "i": 2,
+      "why": "사과+질문"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 14,
+      "why": "작별 응답"
+     }
+    ],
+    "summary": "F와 비슷하나 웃음 반응이 엉뚱해 약간 떨어짐"
+   },
+   "E5-500": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인 회피"
+     },
+     {
+      "i": 12,
+      "why": "기분 전환 요청 무시"
+     },
+     {
+      "i": 13,
+      "why": "\"웃기네\"에 쑥스럽다 반응"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "수락 응답"
+     },
+     {
+      "i": 2,
+      "why": "사과+질문"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 14,
+      "why": "작별 응답"
+     }
+    ],
+    "summary": "G와 동일 양상"
+   },
+   "E2-100": {
+    "flow": 2.5,
+    "direct_answer": 2,
+    "context_link": 2.5,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "수락 질문에 회피"
+     },
+     {
+      "i": 4,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "화해 확인에 모른다고 회피"
+     },
+     {
+      "i": 12,
+      "why": "\"그랬군요 더 들려줘요\"로 요청 무시"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "기분을 묻는 이어 말"
+     },
+     {
+      "i": 7,
+      "why": "캐묻지 않겠다 수용"
+     },
+     {
+      "i": 13,
+      "why": "놀림에 장난스러운 응수"
+     },
+     {
+      "i": 14,
+      "why": "작별 응답"
+     }
+    ],
+    "summary": "B와 사실상 동일"
+   }
+  },
+  "V06": {
+   "E2-500": {
+    "flow": 2.5,
+    "direct_answer": 2.5,
+    "context_link": 2,
+    "repetition": 1.5,
+    "character": 3,
+    "naturalness": 2.5,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "\"진짜 그게 다예요?\"에 주제 회피"
+     },
+     {
+      "i": 5,
+      "why": "반복 지적에 폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "취미 질문에 모른다 회피"
+     },
+     {
+      "i": 13,
+      "why": "\"그만 물어볼게요\"에 응원 엉뚱한 답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 8,
+      "why": "\"방금 뭐라고\"에 직전 응답 재진술"
+     },
+     {
+      "i": 12,
+      "why": "취미 질문에 직접 답"
+     }
+    ],
+    "summary": "질문 답은 일관되나 같은 문장 5회 반복, 재진술·취미 답은 양호"
+   },
+   "E2-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 1.5,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "주제 회피"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "\"다시 해 볼게요\"만 하고 내용 없음"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "취미 질문에 모른다 회피"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 12,
+      "why": "취미 직접 답"
+     }
+    ],
+    "summary": "A와 비슷하나 재진술 실패로 한 단계 아래"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 1.5,
+    "character": 2,
+    "naturalness": 1,
+    "unneeded_reask": 4,
+    "sudden_topic_change": 2,
+    "generic_fallback": 6,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "주제 회피"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백성 회피"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "회피"
+     },
+     {
+      "i": 13,
+      "why": "작별에 \"놓쳤나 봐요\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 12,
+      "why": "취미 직접 답"
+     }
+    ],
+    "summary": "폴백이 가장 많고 직접 답이 거의 없음"
+   },
+   "E4-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 1.5,
+    "character": 2.5,
+    "naturalness": 1.5,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "\"네, 얼마든지요\" 질문과 무관"
+     },
+     {
+      "i": 5,
+      "why": "깨진 템플릿 \"좋아하 얘기를\""
+     },
+     {
+      "i": 10,
+      "why": "깨진 템플릿 \"좋아하 얘기였죠\""
+     },
+     {
+      "i": 12,
+      "why": "깨진 템플릿, 취미 질문 답 못함"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 8,
+      "why": "직전 응답 재진술"
+     }
+    ],
+    "summary": "재진술은 좋으나 깨진 템플릿(\"좋아하\")과 취미 무응답"
+   },
+   "X-wt-100": {
+    "flow": 1.5,
+    "direct_answer": 1.5,
+    "context_link": 1.5,
+    "repetition": 1.5,
+    "character": 2.5,
+    "naturalness": 1.5,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "\"네, 편하게 다시 물어봐요\" 무관"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "\"다시 해 볼게요\"만 하고 내용 없음"
+     },
+     {
+      "i": 10,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 12,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 \"준비 잘하고요\""
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     }
+    ],
+    "summary": "재진술 실패와 깨진 템플릿이 겹침"
+   },
+   "E5-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 1.5,
+    "character": 2.5,
+    "naturalness": 1.5,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "무관한 \"네, 얼마든지요\""
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 12,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 8,
+      "why": "직전 응답 재진술"
+     }
+    ],
+    "summary": "D와 동일 수준"
+   },
+   "E3-500": {
+    "flow": 1.5,
+    "direct_answer": 1.5,
+    "context_link": 1.5,
+    "repetition": 1.5,
+    "character": 2.5,
+    "naturalness": 1.5,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "주제 회피"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 12,
+      "why": "취미 재질문에 폴백"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 8,
+      "why": "직전 응답 재진술"
+     }
+    ],
+    "summary": "재진술은 되나 취미 두 번 물음에 모두 실패"
+   },
+   "E2-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 1.5,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "주제 회피"
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "내용 없는 \"다시 해 볼게요\""
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "회피"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     },
+     {
+      "i": 12,
+      "why": "취미 직접 답"
+     }
+    ],
+    "summary": "B와 거의 동일"
+   },
+   "X-wt-250": {
+    "flow": 1.5,
+    "direct_answer": 1.5,
+    "context_link": 1.5,
+    "repetition": 1.5,
+    "character": 2.5,
+    "naturalness": 1.5,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 1,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 3,
+      "why": "무관한 \"네, 얼마든지요\""
+     },
+     {
+      "i": 5,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "내용 없는 \"다시 해 볼게요\""
+     },
+     {
+      "i": 10,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 12,
+      "why": "깨진 템플릿"
+     },
+     {
+      "i": 13,
+      "why": "엉뚱한 응원"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "싫어하는 음식에 답"
+     }
+    ],
+    "summary": "E와 유사: 재진술 실패+깨진 템플릿"
+   }
+  },
+  "V07": {
+   "E2-100": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 9,
+    "sudden_topic_change": 0,
+    "generic_fallback": 11,
+    "bad_turns": [
+     {
+      "i": 0,
+      "why": "인사에 이해불가 폴백"
+     },
+     {
+      "i": 1,
+      "why": "단답에 풀어 말하라 재질문"
+     },
+     {
+      "i": 3,
+      "why": "0번 응답 그대로 반복"
+     },
+     {
+      "i": 4,
+      "why": "1번 응답 반복"
+     },
+     {
+      "i": 7,
+      "why": "진짜?에 대답 회피"
+     },
+     {
+      "i": 10,
+      "why": "아니에 폴백"
+     },
+     {
+      "i": 12,
+      "why": "그냥 자고 싶어에 폴백(피곤해 직후 맥락 끊김)"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 11,
+      "why": "피곤해에 위로 적절"
+     },
+     {
+      "i": 14,
+      "why": "잘자에 인사로 응답"
+     }
+    ],
+    "summary": "거의 전 턴이 일반 폴백·재질문의 순환, 피곤→자고 싶어 흐름도 끊김"
+   },
+   "E2-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 8,
+    "sudden_topic_change": 0,
+    "generic_fallback": 10,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "단답에 재질문"
+     },
+     {
+      "i": 3,
+      "why": "폴백 순환 반복"
+     },
+     {
+      "i": 8,
+      "why": "그래서?에 제 얘기는 끝이라며 사용자 말 돌림"
+     },
+     {
+      "i": 12,
+      "why": "맥락 끊김 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 7,
+      "why": "진짜?에 직접 대답"
+     },
+     {
+      "i": 11,
+      "why": "피곤 위로"
+     },
+     {
+      "i": 14,
+      "why": "잘자 인사"
+     }
+    ],
+    "summary": "7번 직답 외에는 A와 같은 폴백 순환"
+   },
+   "X-wt-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "ᄒᄋ 얘기였죠 자모 에코, 어색"
+     },
+     {
+      "i": 4,
+      "why": "ᄋᄋ 에코 어색"
+     },
+     {
+      "i": 5,
+      "why": "몰라에 문장 깨진 응답"
+     },
+     {
+      "i": 13,
+      "why": "자고 얘기를 이어 가는 거죠? 에코가 어색하고 재질문"
+     },
+     {
+      "i": 8,
+      "why": "더 기대했어요? 맥락과 무관한 추측"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 2,
+      "why": "응에 가볍게 수긍"
+     },
+     {
+      "i": 6,
+      "why": "ㅋㅋ에 자연스러운 호응"
+     },
+     {
+      "i": 11,
+      "why": "피곤해에 상태 묻기"
+     },
+     {
+      "i": 14,
+      "why": "졸리면 자라는 마무리 자연스러움"
+     }
+    ],
+    "summary": "폴백은 줄었으나 자모 에코·깨진 문장이 눈에 띔, 끝부분은 괜찮음"
+   },
+   "X-wt-100": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "ᄒᄋ 에코 어색"
+     },
+     {
+      "i": 4,
+      "why": "ᄋᄋ 에코 어색"
+     },
+     {
+      "i": 5,
+      "why": "깨진 문장"
+     },
+     {
+      "i": 7,
+      "why": "진짜?에 폴백"
+     },
+     {
+      "i": 13,
+      "why": "자고 얘기를 에코+재질문"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 8,
+      "why": "그래서?에 천천히 해 보라 호응"
+     },
+     {
+      "i": 9,
+      "why": "음...에 기다려 줌, 상황에 맞음"
+     },
+     {
+      "i": 11,
+      "why": "피곤 질문형 위로"
+     },
+     {
+      "i": 14,
+      "why": "무리하지 말고 쉬라는 마무리 좋음"
+     }
+    ],
+    "summary": "단답 사용자에게 기다려 주는 톤 응답이 몇 개 있어 비교적 낫지만 에코 오류 존재"
+   },
+   "E2-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 8,
+    "sudden_topic_change": 0,
+    "generic_fallback": 10,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "단답에 재질문"
+     },
+     {
+      "i": 3,
+      "why": "폴백 순환 반복"
+     },
+     {
+      "i": 8,
+      "why": "그래서?에 제 얘기는 끝이라며 사용자 말 돌림"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 7,
+      "why": "진짜?에 직접 대답"
+     },
+     {
+      "i": 11,
+      "why": "피곤 위로"
+     },
+     {
+      "i": 14,
+      "why": "잘자 인사"
+     }
+    ],
+    "summary": "B와 사실상 동일: 7번 직답 외에는 폴백 순환"
+   },
+   "E3-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 1,
+    "repetition": 1,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 8,
+    "sudden_topic_change": 0,
+    "generic_fallback": 8,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "방금 이야기에 이어서 말한 거죠? 재질문"
+     },
+     {
+      "i": 2,
+      "why": "같은 문장 반복"
+     },
+     {
+      "i": 3,
+      "why": "같은 문장 반복"
+     },
+     {
+      "i": 4,
+      "why": "같은 문장 반복"
+     },
+     {
+      "i": 9,
+      "why": "같은 문장 반복"
+     },
+     {
+      "i": 12,
+      "why": "같은 문장 반복"
+     },
+     {
+      "i": 13,
+      "why": "같은 문장 반복"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 6,
+      "why": "ㅋㅋ에 하하 호응"
+     },
+     {
+      "i": 8,
+      "why": "그래서?에 직답"
+     },
+     {
+      "i": 11,
+      "why": "피곤 위로"
+     },
+     {
+      "i": 14,
+      "why": "잘자 인사"
+     }
+    ],
+    "summary": "동일 재질문 문장이 6회 이상 반복되어 로봇 같음, 후반 4턴은 양호"
+   },
+   "E5-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "ᄒᄋ 에코 어색"
+     },
+     {
+      "i": 3,
+      "why": "방금 이야기에 이어서 재질문"
+     },
+     {
+      "i": 5,
+      "why": "깨진 문장"
+     },
+     {
+      "i": 13,
+      "why": "자고 얘기였죠 에코 어색"
+     },
+     {
+      "i": 12,
+      "why": "재질문 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 2,
+      "why": "응에 수긍"
+     },
+     {
+      "i": 6,
+      "why": "ㅋㅋ에 호응"
+     },
+     {
+      "i": 9,
+      "why": "고민될 땐 넘어가도 된다는 응답"
+     },
+     {
+      "i": 14,
+      "why": "푹 자요 마무리 좋음"
+     }
+    ],
+    "summary": "C와 유사, 후반이 약간 더 폴백/에코로 흐름"
+   },
+   "E4-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 6,
+    "sudden_topic_change": 0,
+    "generic_fallback": 4,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "ᄒᄋ 에코 어색"
+     },
+     {
+      "i": 3,
+      "why": "방금 이야기에 이어서 재질문"
+     },
+     {
+      "i": 5,
+      "why": "깨진 문장"
+     },
+     {
+      "i": 13,
+      "why": "자고 얘기였죠 에코 어색"
+     },
+     {
+      "i": 12,
+      "why": "재질문 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 2,
+      "why": "응에 수긍"
+     },
+     {
+      "i": 6,
+      "why": "ㅋㅋ에 호응"
+     },
+     {
+      "i": 9,
+      "why": "넘어가도 된다는 응답"
+     },
+     {
+      "i": 14,
+      "why": "푹 자요 마무리"
+     }
+    ],
+    "summary": "G와 동일 응답"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 9,
+    "sudden_topic_change": 0,
+    "generic_fallback": 10,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "재질문"
+     },
+     {
+      "i": 3,
+      "why": "0번 반복"
+     },
+     {
+      "i": 6,
+      "why": "ㅋㅋ에 놓쳤나 봐요(웃음에 폴백)"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 12,
+      "why": "피곤해 다음 자고 싶어에 놓쳤나 봐요"
+     },
+     {
+      "i": 13,
+      "why": "폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 8,
+      "why": "그래서?에 호응"
+     },
+     {
+      "i": 11,
+      "why": "피곤 위로 구체적"
+     },
+     {
+      "i": 14,
+      "why": "잘자 인사"
+     }
+    ],
+    "summary": "A와 거의 같은 폴백 순환, 12~13번에서 위로 흐름이 끊김"
+   }
+  },
+  "V08": {
+   "E2-500": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "새 신발 칭찬에 엉뚱한 부지런하다 응답"
+     },
+     {
+      "i": 6,
+      "why": "치킨 고민에 폴백"
+     },
+     {
+      "i": 8,
+      "why": "농담이에요에 폴백"
+     },
+     {
+      "i": 11,
+      "why": "너는 무슨 신발에 모르는 이야기"
+     },
+     {
+      "i": 13,
+      "why": "작별 인사에 기분 최고 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 4,
+      "why": "신발 얘기 복귀 호응"
+     },
+     {
+      "i": 5,
+      "why": "메뉴 추천에 응답"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 질문에 정직하게 한계 언급"
+     }
+    ],
+    "summary": "핵심 턴(7,9)은 괜찮으나 신발 칭찬·작별을 놓침"
+   },
+   "E4-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 2,
+      "why": "우주 질문에 흰색 얘기로 재질문(엉뚱)"
+     },
+     {
+      "i": 6,
+      "why": "그렇고 얘기를 이어 가는 거죠? 에코 오류"
+     },
+     {
+      "i": 8,
+      "why": "슬픔을 들키는 건 쑥스러워요, 사용자가 슬프다 안 한 농담 상황에 어긋남"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별 인사에 기분 좋다는 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "칭찬에 감사"
+     },
+     {
+      "i": 4,
+      "why": "신발 얘기 복귀 호응"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 한계 정직 응답"
+     },
+     {
+      "i": 11,
+      "why": "자기 질문에 대답 어렵다고 직접 응답"
+     }
+    ],
+    "summary": "7~11번이 비교적 맥락 맞음, 6·8·13번에서 어긋남"
+   },
+   "E5-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 1,
+    "sudden_topic_change": 0,
+    "generic_fallback": 2,
+    "bad_turns": [
+     {
+      "i": 6,
+      "why": "치킨 고민에 폴백"
+     },
+     {
+      "i": 8,
+      "why": "슬픔을 들키는 건 쑥스러워요, 농담 맥락 어긋남"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "감사 응답(약간 어긋나지만 자연스러움)"
+     },
+     {
+      "i": 2,
+      "why": "우주 질문에 솔직한 모름"
+     },
+     {
+      "i": 4,
+      "why": "신발 얘기 복귀 호응"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 한계 정직"
+     },
+     {
+      "i": 11,
+      "why": "자기 질문에 직접 응답"
+     }
+    ],
+    "summary": "재질문 적고 신발 복귀·공감 흐름이 가장 안정적, 작별만 놓침"
+   },
+   "X-wt-250": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 3,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 1,
+    "sudden_topic_change": 0,
+    "generic_fallback": 3,
+    "bad_turns": [
+     {
+      "i": 6,
+      "why": "치킨 고민에 폴백"
+     },
+     {
+      "i": 8,
+      "why": "농담에 폴백"
+     },
+     {
+      "i": 11,
+      "why": "너는 무슨 신발에 모르는 이야기 폴백"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 1,
+      "why": "감사 응답"
+     },
+     {
+      "i": 4,
+      "why": "신발 얘기 복귀 호응"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 한계 정직"
+     },
+     {
+      "i": 10,
+      "why": "칭찬 수용"
+     }
+    ],
+    "summary": "C와 유사하나 후반 폴백이 많음"
+   },
+   "E1-30": {
+    "flow": 1,
+    "direct_answer": 1,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 2,
+    "naturalness": 2,
+    "unneeded_reask": 5,
+    "sudden_topic_change": 0,
+    "generic_fallback": 9,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "예를 하나 들어 달라 재질문"
+     },
+     {
+      "i": 3,
+      "why": "폴백"
+     },
+     {
+      "i": 4,
+      "why": "신발 복귀 질문에 놓쳤다 폴백"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 7,
+      "why": "슬픔에 폴백"
+     },
+     {
+      "i": 9,
+      "why": "폴백"
+     },
+     {
+      "i": 10,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 폴백"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 0,
+      "why": "인사 응답"
+     },
+     {
+      "i": 5,
+      "why": "메뉴 선택 질문으로 이어 줌"
+     }
+    ],
+    "summary": "슬픔·복귀·기억 모두 폴백, 흐름 거의 없음"
+   },
+   "E2-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 0,
+    "generic_fallback": 6,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "신발 말에 폴백"
+     },
+     {
+      "i": 4,
+      "why": "신발 복귀에 놓쳤다 폴백"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "기억 질문에 폴백"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 그때 기분 어땠어요 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 3,
+      "why": "그랬군요 이어 가기"
+     },
+     {
+      "i": 5,
+      "why": "메뉴에 선택 질문으로 이어 줌"
+     },
+     {
+      "i": 7,
+      "why": "말해 줘서 고마워요 수용"
+     },
+     {
+      "i": 10,
+      "why": "칭찬 수용"
+     }
+    ],
+    "summary": "메뉴 응답은 좋으나 신발 관련 턴은 모두 놓침"
+   },
+   "E3-500": {
+    "flow": 3,
+    "direct_answer": 3,
+    "context_link": 2,
+    "repetition": 3,
+    "character": 3,
+    "naturalness": 3,
+    "unneeded_reask": 1,
+    "sudden_topic_change": 0,
+    "generic_fallback": 3,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "칭찬 오해 응답"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 12,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 4,
+      "why": "돌아가요 호응"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 한계 정직"
+     },
+     {
+      "i": 10,
+      "why": "칭찬 수용"
+     },
+     {
+      "i": 11,
+      "why": "자기 질문에 직접 응답"
+     }
+    ],
+    "summary": "7~11번이 안정적이나 신발 복귀가 구체적이지 않음"
+   },
+   "X-wt-100": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 2,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 3,
+    "sudden_topic_change": 0,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "안녕하세요 잘 지냈어요 인사 반복"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 9,
+      "why": "놀랐죠 얘기였죠 에코 어색"
+     },
+     {
+      "i": 11,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 그때 기분 어땠어요 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 4,
+      "why": "신발 얘기 복귀 호응"
+     },
+     {
+      "i": 5,
+      "why": "메뉴 선택 질문으로 이어 줌"
+     },
+     {
+      "i": 7,
+      "why": "수용"
+     },
+     {
+      "i": 10,
+      "why": "다음 이야기를 열어 줌"
+     }
+    ],
+    "summary": "1·9·13번에서 맥락 오류, 복귀·메뉴는 좋음"
+   },
+   "E2-250": {
+    "flow": 2,
+    "direct_answer": 2,
+    "context_link": 1,
+    "repetition": 2,
+    "character": 3,
+    "naturalness": 2,
+    "unneeded_reask": 2,
+    "sudden_topic_change": 0,
+    "generic_fallback": 5,
+    "bad_turns": [
+     {
+      "i": 1,
+      "why": "새 신발 칭찬에 엉뚱한 부지런하다 응답"
+     },
+     {
+      "i": 6,
+      "why": "폴백"
+     },
+     {
+      "i": 8,
+      "why": "폴백"
+     },
+     {
+      "i": 11,
+      "why": "폴백"
+     },
+     {
+      "i": 13,
+      "why": "작별에 오답"
+     }
+    ],
+    "good_turns": [
+     {
+      "i": 4,
+      "why": "신발 복귀 호응"
+     },
+     {
+      "i": 5,
+      "why": "메뉴 응답"
+     },
+     {
+      "i": 7,
+      "why": "슬픔 공감"
+     },
+     {
+      "i": 9,
+      "why": "기억 한계 정직"
+     }
+    ],
+    "summary": "A와 거의 동일"
+   }
+  }
+ }
+}

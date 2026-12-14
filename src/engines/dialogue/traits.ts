@@ -50,6 +50,8 @@ export interface Traits {
   aboutChar: boolean;
   /** 예/아니오로 답할 수 있는 질문(의문사 없음) */
   yesno: boolean;
+  /** 작별·취침 인사("잘 자요", "이제 가볼게요"). 같은 문장의 "즐거웠어요" 같은 말을 감정 보고로 읽지 않기 위한 표지(Phase 5-A) */
+  farewell: boolean;
 }
 
 const jong = (ch: string): number => {
@@ -59,7 +61,8 @@ const jong = (ch: string): number => {
 
 /** 과거 어미: 받침 ㅆ(았·었·였·했·갔·왔 …). "있"(현재)과 "겠"(추측·미래)은 제외한다. */
 export function hasPastMarker(norm: string): boolean {
-  for (const ch of norm) if (jong(ch) === 20 && ch !== '있' && ch !== '겠') return true;
+  // '밌'은 "재밌다"의 어간이다("재밌어"를 과거로 읽지 않는다). 과거는 "재밌었다"의 '었'으로 잡힌다.
+  for (const ch of norm) if (jong(ch) === 20 && ch !== '있' && ch !== '겠' && ch !== '밌') return true;
   return false;
 }
 
@@ -92,11 +95,13 @@ const METOO = /^(나도|저도|저도요|나도 그래|나도야|나도 그런�
 const DISAGREE = /^(아닌데|아니던데|그게 아닌데|아닌 것 같은데|그게 아닌 것 같은데|그건 아닌데|아닌데요)$/;
 const AGREE_SEEK = /^(그치|그렇지|그쵸|맞지|그치 않아|그렇지 않아)$/;
 const PREFERENCE = /(좋아해|좋아하는 편|좋더라|제일 좋아|좋아한다|가 좋아요|이 좋아요|를 좋아|을 좋아|좋아요)|^(난|나는|저는|전)\s.*좋(아|다)$/;
-const QUESTION_WORDS = /(뭐\s?(했|해|하|먹|할|야|지)|어땠|어때|어떡|어떻게|누구|어디|언제|왜|몇)/;
+const QUESTION_WORDS = /(뭐\s?(했|해|하|먹|할|야|지)|뭐라고\s?(했|말했|그랬)|어땠|어때|어떡|어떻게|누구|어디|언제|왜|몇)/;
 const LIKE = /^((그거|그게|그건|그걸로|그 분위기|그 메뉴)\s)?(좋아|좋지|좋네|좋은데|좋다|좋겠다|좋겠네|하자|할래|콜|오케이|ok)$/;
 const DISLIKE = /^((그거|그게|그건|그 분위기|그 메뉴)\s)?(싫어|싫은데|별로|별로야|별로네|별로다|싫다)$|^(다른 거|다른 건|다른 걸로|다른 분위기로)$/;
 
-const REQUEST = /(까요?$|까$|줘$|줄래|주세요|해봐|해 봐|할래|뭐 (먹|하|볼|들)|추천|알려|말해 |어때$|어떻게)/;
+const REQUEST = /(까요?$|까$|줘요?$|줄래|주세요|해봐|해 봐|할래|뭐 (먹|하|볼|들)|추천|알려|말해 |어때$|어떻게|(줄|해\s?줄|들어\s?줄|응원해\s?줄)\s?거(죠|지|야|예요|에요)?$)/;
+/** 작별·취침 인사. 문장 끝이 작별이거나 "잘 자"·"가 볼게"처럼 떠나겠다는 말일 때만 켠다. */
+const FAREWELL = /(잘\s?자(요|라)?($|\s)|굿\s?나잇|좋은\s?꿈|안녕히\s?(계세요|가세요|주무세요)|잘\s?가(요)?$|(다음에|내일|이따|나중에)\s?(또\s?)?(봐|봬|봐요|봬요|보자|만나|얘기|이야기)|이만\s?(갈게|가볼게|가 볼게|자러|쉴게|가요)|((먼저|이제|슬슬|그만)\s?)(정말\s?)?(가\s?볼게|가볼게|갈게|가야|자러|잘게|들어갈게|들어가 볼게|들어가볼게)|자러\s?(갈게|가요|가야|간다)|바이바이|^(바이|빠이)(\s|$)|가\s?볼게요?$)/;
 /** "쉬고 싶어", "울고 싶어" 같은 바람·감정 서술(요청이 아니라 상태 서술로도 쓰인다) */
 const DESIRE = /(싶어|싶다|싶은데|싶네)/;
 
@@ -163,6 +168,7 @@ export function analyzeTraits(raw: string, names: readonly string[] = []): Trait
       ? PRON.test(norm) || NAME_P.test(norm) || NAME_BARE.test(norm) || (!WH.test(norm) && !FIRST.test(norm) && detectStates(norm).size > 0)
       : (PRON.test(norm) || NAME_P.test(norm)) && !FIRST.test(norm),
     yesno: question && !WH.test(norm),
+    farewell: FAREWELL.test(norm) && !question,
   };
 }
 

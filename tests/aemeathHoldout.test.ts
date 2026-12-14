@@ -36,10 +36,10 @@ describe('패턴은 맞지만 응답이 어색한 사례는 기록된 대로 동
 });
 
 describe('단체방에서의 에이메스 응답', () => {
-  const ask = (text: string, target: string | null, participants = ['aemeath', 'lily']) => chat('group', { participants, targetId: target }).ask(text);
+  const ask = (text: string, target: string | null, participants = ['aemeath', 'iuno']) => chat('group', { participants, targetId: target }).ask(text);
   it('다른 캐릭터를 지목하면 에이메스는 대신 대답하지 않는다', () => {
-    const turns = ask('릴리는 어떻게 생각해?', 'lily');
-    expect(turns.map((t) => t.speakerId)).toEqual(['lily']);
+    const turns = ask('이우노는 어떻게 생각해?', 'iuno');
+    expect(turns.map((t) => t.speakerId)).toEqual(['iuno']);
     expect(turns[0]!.mock).toBe(true);
   });
   it('에이메스를 지목하면 에이메스만 패턴으로 대답하고 다른 캐릭터는 Mock 상태가 유지된다', () => {
@@ -51,7 +51,7 @@ describe('단체방에서의 에이메스 응답', () => {
   });
   it('지목이 없으면 여러 캐릭터가 응답하고 에이메스는 단체 전용 패턴을 쓰며 나머지는 Mock이다', () => {
     const turns = ask('다들 안녕', null);
-    expect(turns.map((t) => t.speakerId)).toEqual(['aemeath', 'lily']);
+    expect(turns.map((t) => t.speakerId)).toEqual(['aemeath', 'iuno']);
     expect(turns[0]!.patternId).toBe('aemeath.others.002');
     expect(turns[1]!.mock).toBe(true);
   });

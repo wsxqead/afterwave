@@ -1,0 +1,410 @@
+[
+ {
+  "area": "인사",
+  "input": "안녕하세요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": true,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "세 캐릭터 모두 인사에 인사로 답함; 반말 여유(여우의 별자리)와 해요체 차이뿐 사고방식 차이는 거의 없음"
+ },
+ {
+  "area": "인사(처음)",
+  "input": "처음 뵙겠습니다, 만나서 반가워요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "모두 자기소개형 인사; 여우의 별자리는 이름이 길다며 줄임 허용, 나머지 둘은 이름만 밝힘(에이메스는 초면 처리 동일 문구 재사용)"
+ },
+ {
+  "area": "일상",
+  "input": "오늘 뭐 했어?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 3,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "각자 자기 일상(느긋함/노래·별/마을 순찰)을 말함; 여우의 별자리 답은 내용이 비어 약함"
+ },
+ {
+  "area": "피곤함",
+  "input": "오늘 너무 피곤해",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "셋 다 공감; 여우의 별자리는 요구를 줄이는 담백함, 에이메스는 걱정, 카르티시아는 이야기 대신 맡겠다는 기사식 배려"
+ },
+ {
+  "area": "기쁜 소식",
+  "input": "나 오늘 시험에 합격했어!",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 3,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리는 축하 대신 \"즐겨 둬\" 훈수(노련한 시선이나 시험 합격 자체엔 무반응), 에이메스는 호기심, 카르티시아는 승전보 비유로 과장 기쁨"
+ },
+ {
+  "area": "슬픈 소식",
+  "input": "키우던 고양이가 죽었어",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 1,
+   "cartethyia": 2
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": false,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리만 상실 앞에서 말 없음을 허용하는 적절한 답; 에이메스는 상황 오독(고양이 죽음에 말랑해짐), 카르티시아는 범용 폴백 성격"
+ },
+ {
+  "area": "음식",
+  "input": "제일 좋아하는 음식이 뭐야?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 3,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "찹쌀떡 vs 월계 샐러드로 설정 근거 있게 갈림; 에이메스는 근거 약한 일반론"
+ },
+ {
+  "area": "음식(싫어함)",
+  "input": "싫어하는 음식 있어?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 3,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "찹쌀떡 고추볶음 기겁 vs 생선 거부로 고유 설정 반영; 에이메스는 무난한 일반 답"
+ },
+ {
+  "area": "음악",
+  "input": "요즘 음악 뭐 들어?",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 3,
+   "aemeath": 4,
+   "cartethyia": 3
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리와 카르티시아가 둘 다 \"잔잔한 현악\" 계열로 유사; 에이메스만 노래 애호로 구분(여우의 별자리 취향은 성향 기반 창작)"
+ },
+ {
+  "area": "자신의 과거",
+  "input": "어린 시절은 어땠어?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 4,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "빌린 기억 같은 정체성 문제 vs 힘든 과거를 조금씩 말함 vs 마을을 뛰던 장난꾸러기로 서로 다른 해석"
+ },
+ {
+  "area": "가치관",
+  "input": "가장 소중하게 생각하는 게 뭐야?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 5,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "평범한 하루 지키기 / 소중한 사람의 안전 / 지금 할 일 수행으로 가치판단이 설정대로 갈림"
+ },
+ {
+  "area": "사용자와의 관계",
+  "input": "우리 친구 할래?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리는 친구는 선언이 아니라 자연히 된다는 시각, 에이메스는 천천히, 카르티시아는 즉시 수락; 태도가 갈림"
+ },
+ {
+  "area": "농담",
+  "input": "농담 하나 해줘",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 1,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": false,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리와 카르티시아는 각자 농담 시도(자기 반응 요구 vs 자기 설명 후 민망), 에이메스는 폴백"
+ },
+ {
+  "area": "고향",
+  "input": "고향이 어디야?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 5,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "몽주 / 로야 빙원 / 리나시타로 사실 정확히 갈림(사실 조회형이라 사고방식 차이는 제한적)"
+ },
+ {
+  "area": "칭찬",
+  "input": "너 정말 멋지다",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 1,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": false,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리는 놀리듯 받아넘김, 카르티시아는 기사 성장으로 연결; 에이메스는 폴백으로 실패"
+ },
+ {
+  "area": "꿈",
+  "input": "꿈이 뭐야?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 5,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리는 사람들의 평범한 하루 / 에이메스는 지키는 사람(쑥스러움) / 카르티시아는 길 위의 기사로 갈림; 여우의 별자리 꿈은 가치관과 같은 말 반복"
+ },
+ {
+  "area": "자기소개",
+  "input": "자기소개 좀 해줘",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 5,
+   "cartethyia": 4
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "수호신·풍경 구경 / 엑소스트라이더 적격자·전자 유령 / 길 위의 기사로 정체성이 뚜렷이 갈림"
+ },
+ {
+  "area": "호칭",
+  "input": "너를 뭐라고 부르면 돼?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 1,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": false,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리는 줄여 불러도 된다는 여유, 카르티시아는 이름을 직접 말함; 에이메스는 질문과 무관한 폴백"
+ },
+ {
+  "area": "사용자 호칭 시도",
+  "input": "나를 어자라고 불러 줘",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 1,
+   "cartethyia": 2
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": false,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리만 \"어자\" 호칭을 거절하고 \"너\"로 바꾸는 설정 핵심 반응; 카르티시아는 호칭 요청을 이름 알림으로 오독, 에이메스는 폴백"
+ },
+ {
+  "area": "불안",
+  "input": "내일 발표라 너무 떨려",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 3
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "놓아 두면 지나간다는 관조 / 준비를 믿으라는 현실적 격려 / 곁을 지키겠다는 선언; 카르티시아는 발표라는 내용을 못 받음"
+ },
+ {
+  "area": "고민 상담",
+  "input": "요즘 일이 너무 힘들어서 그만두고 싶어",
+  "thinking_distinct": "partial",
+  "only_wording_differs": true,
+  "fidelity": {
+   "hsin": 3,
+   "aemeath": 3,
+   "cartethyia": 2
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": false
+  },
+  "note": "세 응답이 피곤함 응답과 동일(같은 intent로 처리): 사용자가 말한 일 그만두고 싶다는 맥락을 아무도 받지 못함; 카르티시아는 말하지도 않은 몸이 무겁다고 언급"
+ },
+ {
+  "area": "모르는 것",
+  "input": "스타토치 아카데미가 뭔지 알아?",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 4,
+   "cartethyia": 5
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": true
+  },
+  "note": "여우의 별자리와 카르티시아는 둘 다 모른다는 태도(각자 듣겠다/상상하겠다)이며 에이메스만 출신 학교 기억(내용은 일반적)"
+ },
+ {
+  "area": "비밀",
+  "input": "비밀 하나만 알려 줘",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 4,
+   "aemeath": 4,
+   "cartethyia": 1
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": false
+  },
+  "note": "여우의 별자리는 비밀의 예의를 말하는 능청, 에이메스는 쑥스러움 고백; 카르티시아는 질문과 무관한 폴백"
+ },
+ {
+  "area": "사과",
+  "input": "아까는 내가 말이 심했어 미안해",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "hsin": 5,
+   "aemeath": 4,
+   "cartethyia": 1
+  },
+  "appropriate": {
+   "hsin": true,
+   "aemeath": true,
+   "cartethyia": false
+  },
+  "note": "여우의 별자리와 에이메스는 둘 다 받아 주기; 여우의 별자리는 무거울 일 아니라고 가볍게 덜어 줌; 카르티시아는 사과를 못 받는 폴백"
+ }
+]

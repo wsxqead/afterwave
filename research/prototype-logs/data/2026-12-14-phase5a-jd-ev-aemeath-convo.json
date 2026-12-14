@@ -1,0 +1,172 @@
+{
+ "N01": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 4,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "버스 이후 재질문·오답 다수, 재밌는 얘기 요청 오해"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 3,
+   "broken_sentence": 0,
+   "appropriate_fallback": 2,
+   "inappropriate_fallback": 4,
+   "summary": "비슷하게 어긋나나 깨진 문장 없고 후반 솔직한 모름 있음"
+  },
+  "better": "Y",
+  "why": "X는 '재밌 얘기였죠' 깨진 문장과 요청 오해, Y는 농담풍·모름 인정"
+ },
+ "N02": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 2,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "공연·기타 흐름을 못 잇고 모른다/재질문 반복"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 2,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "X와 거의 같으나 깨진 문장 없음"
+  },
+  "better": "Y",
+  "why": "X의 '암튼 얘기였죠' 깨진 문장만 차이"
+ },
+ "N03": {
+  "X": {
+   "flow": 3,
+   "direct_answer": 2,
+   "context_link": 3,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 3,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "서운함 정정에 직접 공감, 농담 요청에 실제 농담"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 4,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "서운함 정정에 사과로 오해, 농담 요청 회피"
+  },
+  "better": "X",
+  "why": "X가 서운하다는 정정에 맞게 답하고 농담을 실제로 함, Y는 엇나감"
+ },
+ "N04": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 3,
+   "broken_sentence": 2,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "등산·쿠키 맥락 소실, 취침 인사에 엉뚱한 되물음"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 4,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "맥락 소실 비슷, 취침 인사엔 적절하나 응원 요청 오해"
+  },
+  "better": "Y",
+  "why": "X는 '거라 얘기였죠' 깨짐과 인사 오답, Y는 응원 요청 오해가 약점"
+ },
+ "N05": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 3,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 3,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "반복 재질문 많으나 깨진 문장 없음"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 1,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 2,
+   "broken_sentence": 3,
+   "appropriate_fallback": 0,
+   "inappropriate_fallback": 5,
+   "summary": "토픽어 끼운 깨진 재질문 3회('그래 얘기였죠')"
+  },
+  "better": "X",
+  "why": "Y는 '늦게까지/그래/마신다고 얘기였죠' 깨진 문장 반복"
+ }
+}

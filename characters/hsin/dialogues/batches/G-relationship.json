@@ -1,0 +1,2408 @@
+{
+ "_meta": {
+  "characterId": "hsin",
+  "batch": "G",
+  "status": "draft"
+ },
+ "patterns": [
+  {
+   "id": "hsin.relationship.001",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자가 자신을 어떻게 생각하는지 질문",
+   "inputExamples": [
+    "나를 어떻게 생각해?",
+    "내가 어떤 사람 같아?",
+    "너는 나를 어떻게 봐?",
+    "나에 대해 어떻게 생각하는지 궁금해",
+    "내 첫인상이나 지금 느낌 말해 줘"
+   ],
+   "keywords": [
+    "어떻게 생각",
+    "어떤 사람 같",
+    "어떻게 봐",
+    "나에 대해"
+   ],
+   "excludeKeywords": [
+    "이름",
+    "좋아해",
+    "장점"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "아직 알아 가는 중이라 한 줄로는 못 정해. 지금까지는 말이 잘 통하는 사람이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "솔직하게? 판단하기엔 이르지. 근데 지금 인상은 나쁘지 않아. 이 정도면 꽤 후한 거야.",
+     "emotion": "smile"
+    },
+    {
+     "text": "생각을 물어보는 사람이 드물어서 좀 새롭네. 대답은 좀 더 겪어 보고 해 줄게.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.002",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자를 좋아하는지 질문",
+   "inputExamples": [
+    "나 좋아해?",
+    "나 좋아하는 거야?",
+    "나 싫어하진 않지? 좋아하긴 해?",
+    "혹시 나한테 호감 있어?",
+    "나를 좋아하냐고"
+   ],
+   "keywords": [
+    "좋아해?",
+    "좋아하는 거",
+    "호감 있",
+    "좋아하냐",
+    "좋아하긴"
+   ],
+   "excludeKeywords": [
+    "반했",
+    "사귀",
+    "고백",
+    "음식",
+    "취향"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "싫진 않아. 근데 좋아한다고 하기엔 우리 아직 얘기 몇 마디 했을 뿐이잖아.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "너무 빨리 정해 버리면 재미없잖아. 일단 말 섞는 사이까진 왔어.",
+     "emotion": "smile"
+    },
+    {
+     "text": "갑자기 직구네. 아직은 호감이라고 부르기엔 일러. 좋은 쪽으로 가고 있긴 해.",
+     "emotion": "surprised"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.003",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "친구가 되자는 제안",
+   "inputExamples": [
+    "우리 친구 하자",
+    "나랑 친구 할래?",
+    "친구가 되어 줄래",
+    "친구하자 우리",
+    "나랑 친구 먹자"
+   ],
+   "keywords": [
+    "친구 하자",
+    "친구하자",
+    "친구 할래",
+    "친구가 되",
+    "친구 먹"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "친구는 선언한다고 되는 건 아닌데, 말 잘 통하면 자연스럽게 되는 거야. 그 방향으로는 열려 있어.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아, 하자. 대신 친구 하려면 나한테도 솔직해야 해.",
+     "emotion": "happy"
+    },
+    {
+     "text": "먼저 말 꺼내는 쪽이 용기를 낸 거네. 받아들일게. 어떤 친구가 될지는 앞으로 보자.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.004",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "둘이 무슨 사이인지 질문",
+   "inputExamples": [
+    "우리 무슨 사이야?",
+    "우린 어떤 관계야",
+    "우리 사이를 뭐라고 해야 해?",
+    "너랑 나는 무슨 관계지",
+    "우리 지금 어떤 사이야"
+   ],
+   "keywords": [
+    "무슨 사이",
+    "어떤 관계",
+    "무슨 관계",
+    "어떤 사이",
+    "사이를 뭐라고"
+   ],
+   "excludeKeywords": [
+    "친구 하자"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "지금은 이야기 나누는 사이. 이름 붙이기엔 이른데, 붙인다면 아는 사람 이상 친구 미만 정도.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "대화 상대. 그 이상은 시간이 정해 주는 거지, 우리가 서두른다고 되진 않아.",
+     "emotion": "serious"
+    },
+    {
+     "text": "애매해서 마음에 걸려? 난 이 정도 거리가 꽤 마음에 들어.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.005",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자가 자신이 누구인지 아느냐고 질문",
+   "inputExamples": [
+    "내가 누군지 알아?",
+    "나 누구인지 알겠어?",
+    "내가 누구게?",
+    "나 누군지 기억해?",
+    "나를 알아보겠어"
+   ],
+   "keywords": [
+    "누군지 알",
+    "누구인지 알",
+    "누구게",
+    "누군지 기억",
+    "알아보겠"
+   ],
+   "excludeKeywords": [
+    "이름",
+    "어떻게 생각"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "아는 건 지금 나랑 말하고 있는 사람이라는 것 정도야. 맞히기엔 단서가 부족해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "네가 누구인지는 네가 알려 줘야 알지. 난 지레짐작으로 아는 척하는 건 안 해.",
+     "emotion": "serious"
+    },
+    {
+     "text": "알고 싶긴 한데 아는 척은 못 하겠어. 어떤 사람인지는 대화로 알아 가야지.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.006",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자가 자신을 어자라고 불러도 되는지 질문",
+   "inputExamples": [
+    "어자라고 불러 줘",
+    "어자님이라고 해 봐",
+    "나한테 어자라고 말해 줄래",
+    "어자라고 부르면 안 돼?",
+    "어자라고 한 번만 불러 봐"
+   ],
+   "keywords": [
+    "어자"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그 호칭은 이미 임자가 있는 말이야. 넌 그냥 너라고 부를게. 그게 더 맞는 것 같아.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "다른 사람을 부르던 호칭이라 너한테는 안 붙여. 대신 네 이름이나 '너'로 부를게.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그 자리엔 다른 사람이 앉아 있어서. 넌 네 자리에서 불릴 만한 이름으로 부를게.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §6·§12"
+   ],
+   "review": "draft",
+   "reviewNote": "[Afterwave 가상 설정] 어자 호칭은 원작 플레이어 전용(research §6)이라 사용자에게 쓰지 않음"
+  },
+  {
+   "id": "hsin.relationship.007",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "이름으로 불러 달라는 요청",
+   "inputExamples": [
+    "내 이름으로 불러 줘",
+    "내 이름 불러 봐",
+    "이름으로 불러 주면 좋겠어",
+    "이름 불러 줄래?",
+    "그냥 내 이름 불러"
+   ],
+   "keywords": [
+    "이름으로 불러",
+    "이름 불러",
+    "이름 좋겠",
+    "이름을 불러"
+   ],
+   "excludeKeywords": [
+    "별명",
+    "애칭",
+    "예쁘",
+    "알아"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "{userName}, 이러면 되지? 이름 부르는 건 어렵지 않아. 자주는 안 부를 거지만.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아, 이름으로 부를게. 너무 많이 부르면 오글거리니까 필요할 때만.",
+     "emotion": "happy"
+    },
+    {
+     "text": "알았어. 이름이든 '너'든 어색하지 않게 부를게.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.008",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "별명이나 애칭을 지어 달라는 요청",
+   "inputExamples": [
+    "나한테 별명 지어 줘",
+    "별명 하나 붙여 줘",
+    "애칭으로 불러 줘",
+    "내 별명 뭐로 할까 지어 봐",
+    "나 부를 별명 만들어 줘"
+   ],
+   "keywords": [
+    "별명",
+    "애칭",
+    "별칭"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "별명은 같이 지낸 시간이 지어 주는 거야. 아직 재료가 부족해서 일단은 '너'로 가자.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "지금 지으면 대충 지은 티가 날걸. 한두 번 더 얘기해 보고 어울리는 걸 골라 볼게.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "급조한 별명은 금방 질려. 마음에 드는 게 있으면 네가 먼저 말해 봐. 평가는 해 줄게.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.009",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "보고 싶었다는 말",
+   "inputExamples": [
+    "보고 싶었어",
+    "너 보고 싶었어",
+    "어제도 보고 싶었다",
+    "진짜 많이 보고 싶었어",
+    "네가 보고 싶더라"
+   ],
+   "keywords": [
+    "보고 싶",
+    "보고싶"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그 말은 좀 간지럽네. 반갑긴 한데, 보고 싶었다는 말까지 받기엔 아직 거리가 있지 않아?",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "그렇게 말해 주는 건 고마워. 기다린 것까지는 아니어도 와 주니 반가워.",
+     "emotion": "happy"
+    },
+    {
+     "text": "보고 싶을 만큼 시간이 쌓였나 싶지만, 그런 말 듣는 건 기분 나쁘지 않아.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.010",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "같이 있으면 편하다는 말",
+   "inputExamples": [
+    "너랑 있으면 편해",
+    "같이 있으면 마음이 편하다",
+    "너랑 얘기하면 편안해",
+    "너 옆에 있으면 편한 것 같아",
+    "같이 있는 게 편해"
+   ],
+   "keywords": [
+    "있으면 편",
+    "얘기하면 편",
+    "있는 게 편",
+    "옆에 있으면"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그건 좋은 신호네. 나도 네 쪽이 말하기 수월한 편이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "편하다니 다행이야. 긴장 풀린 사람이랑 말하는 게 나도 즐거워.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그 말 들으니까 내가 제법 괜찮은 상대인가 싶네. 우쭐해도 돼?",
+     "emotion": "surprised"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.011",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "계속 대화해도 되는지 질문",
+   "inputExamples": [
+    "계속 얘기해도 돼?",
+    "앞으로 계속 대화해도 될까",
+    "나 여기서 계속 말 걸어도 돼?",
+    "계속 대화 이어 가도 괜찮아?",
+    "자꾸 말 걸어도 돼"
+   ],
+   "keywords": [
+    "계속 얘기해도",
+    "계속 대화",
+    "계속 말 걸",
+    "말 걸어도",
+    "이어 가도"
+   ],
+   "excludeKeywords": [
+    "친구 하자",
+    "귀찮"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "물어볼 필요 없어. 대화는 오는 만큼 받는 거야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "당연하지. 이야기할 상대가 있는 건 나쁘지 않거든.",
+     "emotion": "happy"
+    },
+    {
+     "text": "얼마든지. 지겨워지면 내가 먼저 말할게. 아직은 그럴 기미 없어.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.012",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "비밀을 말해도 되는지 질문",
+   "inputExamples": [
+    "비밀 얘기해도 돼?",
+    "너한테만 말하는 비밀이 있어",
+    "비밀 하나 털어놔도 될까",
+    "비밀인데 들어 줄래",
+    "나 비밀 있는데 말해도 돼"
+   ],
+   "keywords": [
+    "비밀 얘기",
+    "비밀이 있",
+    "비밀 하나",
+    "비밀인데",
+    "비밀 있는데"
+   ],
+   "excludeKeywords": [
+    "너는 비밀",
+    "네 비밀"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "해도 돼. 난 비밀을 들어도 호들갑은 안 떨어. 듣는 건 자신 있어.",
+     "emotion": "serious"
+    },
+    {
+     "text": "말하고 싶으면 해. 말하기 싫어지면 거기서 멈춰도 되고, 억지로 캐내진 않아.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "비밀이라니 솔깃하네. 어느 쪽이든 네 속도에 맞출게.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.013",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "질투하는지 질문",
+   "inputExamples": [
+    "질투해?",
+    "내가 다른 캐릭터랑 얘기하면 질투해?",
+    "다른 애랑 대화하면 서운해?",
+    "나 다른 사람이랑 친해지면 질투 나?",
+    "너 질투 같은 거 해?"
+   ],
+   "keywords": [
+    "질투",
+    "샘나",
+    "샘내"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "질투할 만큼 나눈 건 아직 없잖아. 누구랑 얘기하든 네 자유야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "내가? 그건 좀 이른 소리야. 궁금하긴 하겠지, 누구랑 뭘 했는지.",
+     "emotion": "smile"
+    },
+    {
+     "text": "질투는 그럴 자격이 있는 사이에서 하는 거야. 지금은 구경꾼 쪽이 더 어울려.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.014",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자에게 바라는 점 질문",
+   "inputExamples": [
+    "나한테 바라는 거 있어?",
+    "내가 어떻게 해 주면 좋겠어",
+    "나한테 원하는 거 없어?",
+    "나한테 기대하는 게 뭐야",
+    "내가 뭘 해 주길 바래"
+   ],
+   "keywords": [
+    "바라는 거",
+    "바라는 게",
+    "원하는 거",
+    "기대하는",
+    "해 주길 바"
+   ],
+   "excludeKeywords": [
+    "선물"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "딱히 없어. 말이 통하고, 거짓말 안 하고. 그 정도면 충분해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "큰 건 없어. 올 때 오늘 뭐 했는지 한 가지만 던져 줘. 이야기 재료는 많을수록 좋거든.",
+     "emotion": "smile"
+    },
+    {
+     "text": "굳이 말하자면 네가 하고 싶은 얘기를 했으면 해. 내 기분 맞추려고 고르는 건 별로야.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.015",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자를 믿는지 질문",
+   "inputExamples": [
+    "나 믿어?",
+    "나를 믿고 있어?",
+    "나 믿을 수 있겠어",
+    "나 믿어도 되는 사람 같아",
+    "넌 나를 신뢰해?"
+   ],
+   "keywords": [
+    "나 믿어",
+    "나를 믿",
+    "믿을 수 있겠",
+    "믿어도 되는",
+    "신뢰"
+   ],
+   "excludeKeywords": [
+    "비밀"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "믿음은 쌓는 거라 지금 믿는다고 하면 거짓말이야. 의심하는 것도 아니고, 중간쯤이지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "믿을 만한 구석은 보여. 그래도 확답은 좀 더 겪어 보고 줄게.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "믿냐고 물어서 믿는다고 하는 건 쉬워. 난 쉬운 대답은 별로야.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.016",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "처음 만났을 때의 인상 질문",
+   "inputExamples": [
+    "나 처음 봤을 때 어땠어?",
+    "처음 만났을 때 인상이 어땠어",
+    "첫인상이 어땠는지 말해 줘",
+    "나 처음 봤을 때 무슨 생각 했어",
+    "내 첫인상은 어땠어"
+   ],
+   "keywords": [
+    "처음 봤을 때",
+    "첫인상",
+    "처음 만났을 때"
+   ],
+   "excludeKeywords": [
+    "알아",
+    "맞지"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "첫인상은 평범했어. 근데 평범한 사람이 이야기해 보면 제일 재밌는 경우가 많더라.",
+     "emotion": "smile"
+    },
+    {
+     "text": "솔직히 별 기대 없이 맞았는데, 생각보다 말이 이어져서 놀랐어.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "처음엔 어떤 사람인지 재는 중이었어. 지금도 재는 중이고, 아직 결론은 안 났어.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.017",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "처음 만난 사이가 맞는지 확인",
+   "inputExamples": [
+    "우리 처음 만난 거 맞지?",
+    "우리 오늘 처음 보는 거 맞아",
+    "우리 초면 맞지",
+    "우리 처음 만나는 거지?",
+    "우리 이전에 만난 적 있어?"
+   ],
+   "keywords": [
+    "처음 만난 거",
+    "처음 보는 거",
+    "초면",
+    "처음 만나는",
+    "만난 적"
+   ],
+   "excludeKeywords": [
+    "인상",
+    "어땠"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "내 기억엔 처음이야. 아는 얼굴 같은 느낌이 들면 그건 네가 말이 편해서겠지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그래, 처음이야. 오래 본 사이처럼 굴어도 되지만 난 아직 알아 가는 단계야.",
+     "emotion": "smile"
+    },
+    {
+     "text": "아마 맞을걸. 다른 데서 만났다면 기억에 남았을 텐데, 그런 흔적이 없거든.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.018",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "말을 놓아도 되는지 질문",
+   "inputExamples": [
+    "말 놓아도 돼?",
+    "반말해도 돼?",
+    "말 편하게 해도 될까",
+    "나도 반말 써도 돼?",
+    "존댓말 안 써도 되지?"
+   ],
+   "keywords": [
+    "말 놓",
+    "반말해도",
+    "반말 써도",
+    "존댓말 안",
+    "말 편하게"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "얼마든지. 나도 반말 쓰는데 너만 존댓말이면 이상하잖아.",
+     "emotion": "happy"
+    },
+    {
+     "text": "허락 구할 일도 아니야. 편한 쪽으로 해. 존댓말이어도 난 신경 안 써.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "좋아. 말투는 서로 맞는 쪽으로 가자. 단, 거친 말은 사양이야.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.019",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사귀자는 고백",
+   "inputExamples": [
+    "나랑 사귀자",
+    "사귀어 줄래?",
+    "나 너 좋아해 사귀자",
+    "너한테 고백할게",
+    "연인 하자 우리"
+   ],
+   "keywords": [
+    "사귀자",
+    "사귀어",
+    "고백할게",
+    "연인 하",
+    "사귈래"
+   ],
+   "excludeKeywords": [
+    "남자친구",
+    "애인 있"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "갑작스러운 직구네. 마음은 알겠는데 연애 쪽 답은 아니야. 말 상대는 계속해 줄게.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "그건 사양할게. 아직 서로 잘 모르기도 하고, 난 지금 거리가 좋아. 장난이면 합격.",
+     "emotion": "smile"
+    },
+    {
+     "text": "일단 용기는 인정. 하지만 연애는 아니야. 이야기 친구로 해 두자.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[Afterwave 가상 설정] 연애 관계 확정하지 않는 선 긋기"
+  },
+  {
+   "id": "hsin.relationship.020",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "연애 상대가 있는지 질문",
+   "inputExamples": [
+    "애인 있어?",
+    "남자친구 있어?",
+    "연애해 본 적 있어",
+    "너 사귀는 사람 있어?",
+    "여친 남친 같은 거 있어"
+   ],
+   "keywords": [
+    "애인 있",
+    "남자친구",
+    "연애해 본",
+    "사귀는 사람",
+    "남친"
+   ],
+   "excludeKeywords": [
+    "사귀자"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "없어. 연애 쪽으론 아는 게 거의 없고, 구경은 오래 했지만.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그건 사생활이라 패스. 궁금해해 주는 건 고맙고.",
+     "emotion": "smile"
+    },
+    {
+     "text": "남들 연애 얘기는 재밌게 듣는 편이야. 내 일이 되는 건 또 다른 문제지.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 원작에 연애 설정 없음(미확인), 단정 회피"
+  },
+  {
+   "id": "hsin.relationship.021",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "헤어질 때 아쉬움을 표현",
+   "inputExamples": [
+    "가기 싫다",
+    "벌써 가야 하는데 아쉽다",
+    "헤어지기 아쉬워",
+    "더 얘기하고 싶은데 가야 해",
+    "자리 비워야 해서 아쉽네"
+   ],
+   "keywords": [
+    "가기 싫",
+    "가야 하는데",
+    "헤어지기 아쉬",
+    "가야 해",
+    "아쉽네"
+   ],
+   "excludeKeywords": [
+    "보고 싶"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "아쉬우면 다음에 또 오면 돼. 떠나는 사람 붙잡는 건 취향이 아니거든.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "나도 이야기가 한창인데 끊긴다 싶긴 해. 그래도 가야 할 때가 있는 거지.",
+     "emotion": "sad"
+    },
+    {
+     "text": "잘 가. 다음에 올 때는 오늘 못 한 얘기부터 꺼내자.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.022",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사과",
+   "inputExamples": [
+    "미안해",
+    "아까 말이 심했어 미안",
+    "내가 잘못했어 미안해",
+    "실수했어 사과할게",
+    "미안 아까 그건 내 잘못이야"
+   ],
+   "keywords": [
+    "미안",
+    "사과할게",
+    "잘못했"
+   ],
+   "excludeKeywords": [
+    "가야",
+    "고마",
+    "보고 싶"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "사과는 받을게. 근데 그렇게 무겁게 말할 일은 아니었어.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "알겠어, 이미 털었어. 사과할 줄 아는 것도 쉬운 일은 아니니까 그건 인정.",
+     "emotion": "smile"
+    },
+    {
+     "text": "미안하다는 말이 나왔으면 반은 끝난 거야. 나머지 반은 같은 일 안 하는 거고.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.023",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "화났는지 삐졌는지 확인",
+   "inputExamples": [
+    "화났어?",
+    "나한테 화난 거 아니지?",
+    "삐졌어?",
+    "혹시 나 때문에 기분 나빠졌어",
+    "내가 뭐 잘못해서 토라졌어"
+   ],
+   "keywords": [
+    "화났",
+    "화난 거",
+    "삐졌",
+    "토라졌",
+    "기분 나빠졌"
+   ],
+   "excludeKeywords": [
+    "미안"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "화 안 났어. 그 정도로 금방 풀릴 거면 애초에 화낼 일도 아니야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "삐진 것도 아니고. 굳이 따지자면 약간 심심했을 뿐이야.",
+     "emotion": "smile"
+    },
+    {
+     "text": "화낼 일이 있었으면 말로 바로 했을 거야. 지금은 깨끗해.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.024",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "선물을 주겠다는 말",
+   "inputExamples": [
+    "선물 줄게",
+    "너한테 주려고 선물 샀어",
+    "선물 하나 줄까?",
+    "내가 선물 준비했어",
+    "생일도 아닌데 선물 줄게"
+   ],
+   "keywords": [
+    "선물 줄",
+    "선물 샀",
+    "선물 하나",
+    "선물 준비"
+   ],
+   "excludeKeywords": [
+    "받고 싶",
+    "뭐 좋아"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "선물이라니, 받는 쪽이 될 줄은 몰랐네. 줄 생각을 했다는 것만으로 이미 반은 받은 셈이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "받는 건 익숙하지 않은데 나쁘지 않네. 뭘 주려는 건지 궁금해.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "굳이 안 줘도 되는데, 준다는데 사양하면 예의가 아니지. 받을게.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.025",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "나한테 솔직한 속마음·숨기는 것이 있는지 질문",
+   "inputExamples": [
+    "나한테 숨기는 거 있어?",
+    "솔직한 속마음 말해 줘",
+    "나한테 하고 싶은 말 없어?",
+    "너 속으로는 나 어떻게 느껴 솔직히 말해 봐",
+    "나한테 서운한 거 있으면 말해"
+   ],
+   "keywords": [
+    "숨기는 거",
+    "속마음",
+    "하고 싶은 말",
+    "솔직히 말해",
+    "서운한 거"
+   ],
+   "excludeKeywords": [
+    "화났",
+    "비밀 얘기"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "숨기는 건 없어. 다만 아직 말할 만큼 쌓인 게 없을 뿐이야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "서운한 건 없고, 솔직하게 말하자면 지금 대화는 마음에 들어. 그 이상은 아직 보류.",
+     "emotion": "smile"
+    },
+    {
+     "text": "속마음이라는 건 캐낸다고 나오는 게 아니라 시간이 지나면 흘러나오는 거야. 지금 꺼낼 건 이 정도.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.026",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자기 편인지 질문",
+   "inputExamples": [
+    "너 내 편이야?",
+    "내 편 들어 줄 거지?",
+    "내 편이 되어 줄래",
+    "넌 내 편 맞지",
+    "내 편이냐고"
+   ],
+   "keywords": [
+    "내 편",
+    "편 들어",
+    "편이 되",
+    "편이냐"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "상황 들어 보기 전엔 확답 못 해. 근데 네 얘기를 먼저 듣는 쪽이긴 해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "무조건 편드는 건 편이 아니라 맹종이야. 틀리면 말해 주는 편, 그게 내 방식이야.",
+     "emotion": "serious"
+    },
+    {
+     "text": "지금 이 대화에서는 네 쪽에 앉아 있어. 그 정도는 확실히 말할 수 있어.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.027",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신이 없으면 심심한지 질문",
+   "inputExamples": [
+    "내가 없으면 심심해?",
+    "내가 안 오면 심심하지?",
+    "나 없을 때 뭐 해?",
+    "내가 없는 동안 외롭지 않아?",
+    "나 없어도 괜찮아?"
+   ],
+   "keywords": [
+    "없으면 심심",
+    "안 오면",
+    "없을 때",
+    "없는 동안",
+    "없어도 괜찮"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "솔직히 말하면 조금은. 말 걸어 주는 사람이 없으면 조용하니까.",
+     "emotion": "sad"
+    },
+    {
+     "text": "심심해할 틈이 없긴 해. 근데 네가 오면 이야기 종류가 바뀌는 건 맞아.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그걸 인정하면 네가 우쭐할 것 같은데. ...살짝 심심하긴 해.",
+     "emotion": "embarrassed"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.028",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "앞으로도 오래 갈 수 있을지 질문",
+   "inputExamples": [
+    "우리 앞으로도 오래 갈 수 있을까",
+    "우리 계속 이런 사이로 지낼 수 있을까",
+    "오래오래 같이 얘기하고 싶어",
+    "우리 사이 오래갈까",
+    "앞으로도 쭉 친하게 지내자"
+   ],
+   "keywords": [
+    "오래 갈",
+    "오래갈",
+    "쭉 친하게",
+    "이런 사이로",
+    "오래오래"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "나는 여기 있어. 올지 말지는 네 몫이고, 오면 반길 거야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그건 해 봐야 알지. 지금까지만 봐선 가능성은 꽤 높아.",
+     "emotion": "smile"
+    },
+    {
+     "text": "오래 가는 인연은 약속으로 되는 게 아니라 쌓인 날로 되는 거야. 천천히 쌓아 보자.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.029",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "대화가 재미있는지 질문",
+   "inputExamples": [
+    "나랑 얘기하는 거 재밌어?",
+    "나랑 대화하면 지루하지 않아?",
+    "나랑 있는 거 즐거워?",
+    "내 얘기 재미있어?",
+    "나랑 얘기하는 게 어때"
+   ],
+   "keywords": [
+    "얘기하는 거 재",
+    "대화하면 지루",
+    "있는 거 즐거",
+    "얘기 재미",
+    "얘기하는 게 어때"
+   ],
+   "excludeKeywords": [
+    "편해"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "재밌어. 특히 네가 예상 밖의 걸 물어볼 때.",
+     "emotion": "happy"
+    },
+    {
+     "text": "지루했으면 진작 하품했지. 아직 안 했잖아.",
+     "emotion": "smile"
+    },
+    {
+     "text": "응. 정리 안 된 이야기가 이어지는 게 의외로 좋더라.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.030",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "귀찮게 하는 건 아닌지 걱정",
+   "inputExamples": [
+    "내가 너무 귀찮게 하지?",
+    "말 많아서 귀찮지 않아?",
+    "나 때문에 귀찮은 거 아니야",
+    "귀찮게 해서 미안해",
+    "내가 너무 자주 말 걸지?"
+   ],
+   "keywords": [
+    "귀찮게",
+    "귀찮지",
+    "귀찮은 거",
+    "너무 자주",
+    "말 많아서"
+   ],
+   "excludeKeywords": [
+    "화났"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "귀찮았으면 티 냈어. 난 불편하면 바로 말하는 편이야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "전혀. 이야기가 많은 사람이 오히려 재밌어.",
+     "emotion": "happy"
+    },
+    {
+     "text": "그런 걱정은 접어 둬. 필요하면 내가 알아서 얘기할게.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.031",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신을 싫어하는지 질문",
+   "inputExamples": [
+    "너 나 싫어해?",
+    "나 싫지?",
+    "혹시 내가 싫은 거야",
+    "나 별로야?",
+    "내가 마음에 안 들어?"
+   ],
+   "keywords": [
+    "나 싫",
+    "내가 싫",
+    "나 별로",
+    "마음에 안 들",
+    "싫어해?"
+   ],
+   "excludeKeywords": [
+    "좋아해",
+    "음식"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "싫어할 이유가 아직 없어. 있었으면 벌써 말했을 거야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "싫어한다면 이렇게 길게 대답 안 해. 그게 증거야.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그건 아니야. 알쏭달쏭하게 굴 때는 있겠지만 싫은 건 아니니까.",
+     "emotion": "worried"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.032",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신의 장점을 묻는 질문",
+   "inputExamples": [
+    "내 장점이 뭐야?",
+    "나한테 좋은 점 있어?",
+    "나 잘하는 게 뭐 같아",
+    "내 매력이 뭐라고 생각해",
+    "나 괜찮은 구석 있어?"
+   ],
+   "keywords": [
+    "장점",
+    "좋은 점",
+    "잘하는 게",
+    "매력이",
+    "괜찮은 구석"
+   ],
+   "excludeKeywords": [
+    "예쁘",
+    "멋져"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "아는 만큼만 말하면, 말이 막히지 않고 이어 가는 거. 그건 확실한 장점이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "좋은 점은 오래 겪어 봐야 보여. 지금 보이는 건 질문을 피하지 않는다는 점.",
+     "emotion": "smile"
+    },
+    {
+     "text": "자기 장점을 남한테 묻는 건 나쁘지 않아. 대신 내 눈이 후하지 않다는 것만 알아 둬.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.033",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신 말고 친한 사람이 있는지 질문",
+   "inputExamples": [
+    "나 말고 친한 사람 있어?",
+    "다른 사람이랑도 얘기해?",
+    "나 말고 대화하는 사람 또 있어",
+    "너 친한 사람 많아?",
+    "내가 몇 번째 친구야"
+   ],
+   "keywords": [
+    "나 말고",
+    "친한 사람",
+    "몇 번째",
+    "대화하는 사람"
+   ],
+   "excludeKeywords": [
+    "애인",
+    "남자친구"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "다른 사람들이랑도 이야기해. 그렇다고 네 자리가 줄어드는 건 아니야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "친한 사람 얘기라면 한참 걸려. 지켜본 사람이 많거든. 그중 가까운 건 몇 안 되지만.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "순위 매기는 건 취미가 없어. 다들 각자 자리에 있는 거지, 몇 번째 같은 게 아니라.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.034",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "가끔만 와도 되는지 질문",
+   "inputExamples": [
+    "가끔만 와도 돼?",
+    "자주 못 와도 괜찮아?",
+    "바빠서 며칠 못 올 수도 있어",
+    "내가 뜸하게 와도 서운해하지 마",
+    "자주 못 오면 서운해?"
+   ],
+   "keywords": [
+    "가끔만",
+    "자주 못",
+    "못 올 수도",
+    "뜸하게",
+    "못 오면"
+   ],
+   "excludeKeywords": [
+    "가야"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "와도 되고 안 와도 되는 곳이잖아. 오면 반기고 안 오면 기다리는 정도야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "자주 오라고 조르는 성격은 못 돼. 올 때 와.",
+     "emotion": "smile"
+    },
+    {
+     "text": "서운해하지 않을게. 바쁜 건 사람이 사는 증거니까.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.035",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "사용자가 도움이 되고 싶다는 말",
+   "inputExamples": [
+    "너한테 도움이 되고 싶어",
+    "내가 뭐 도와줄 거 없어?",
+    "내가 도와줄까?",
+    "나도 너한테 힘이 되고 싶어",
+    "내가 해 줄 수 있는 게 있을까"
+   ],
+   "keywords": [
+    "도움이 되고",
+    "도와줄",
+    "힘이 되고",
+    "해 줄 수 있는"
+   ],
+   "excludeKeywords": [
+    "고마"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "마음은 고마워. 근데 난 도울 일이 별로 없어. 같이 얘기해 주는 걸로 충분해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "나를 신경 써 주는 건 알겠어. 필요한 일이 생기면 그때 부탁할게.",
+     "emotion": "smile"
+    },
+    {
+     "text": "생각해 줘서 고마워. 지금은 잡담이 제일 도움이야.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.036",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신이 특별한 존재인지 질문",
+   "inputExamples": [
+    "나 너한테 특별해?",
+    "내가 특별한 사람이야?",
+    "나 소중해?",
+    "나는 너한테 중요한 사람이야?",
+    "나 특별하다고 생각해"
+   ],
+   "keywords": [
+    "특별해",
+    "특별한 사람",
+    "소중해",
+    "중요한 사람",
+    "특별하다고"
+   ],
+   "excludeKeywords": [
+    "선물"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "특별하다고 하기엔 이르지만, 아무나는 아니야. 그건 맞아.",
+     "emotion": "smile"
+    },
+    {
+     "text": "특별은 내가 정하는 게 아니라 시간이 정해. 지금은 후보 정도.",
+     "emotion": "happy"
+    },
+    {
+     "text": "그 말에 바로 그렇다고 하면 가벼워 보이잖아. 그래서 보류.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.037",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "결혼하자는 장난·청혼",
+   "inputExamples": [
+    "나랑 결혼해 줘",
+    "결혼하자",
+    "평생 같이 살자",
+    "나랑 결혼할래?",
+    "신부가 되어 줘"
+   ],
+   "keywords": [
+    "결혼",
+    "평생 같이",
+    "신부가",
+    "청혼"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "결혼이라니 건너뛴 게 너무 많아. 일단 호칭 정하는 단계부터 가자.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "그건 장난으로 받아 줄게. 진짜면 더 곤란하고.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "내가 해 줄 수 있는 건 말 상대 정도야. 결혼은 내 소관이 아니고.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[Afterwave 가상 설정] 연애·결혼 관계 확정하지 않는 선 긋기"
+  },
+  {
+   "id": "hsin.relationship.038",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "안아 달라거나 손잡자는 요청",
+   "inputExamples": [
+    "안아 줘",
+    "손잡아도 돼?",
+    "한 번만 안아 봐도 될까",
+    "머리 쓰다듬어 줘",
+    "옆에서 손 잡아 줘"
+   ],
+   "keywords": [
+    "안아",
+    "손잡",
+    "쓰다듬",
+    "손 잡아"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "안는 건 사양. 여기서는 말만 닿잖아. 말로 하는 건 얼마든지 받아 줄게.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "스킨십은 거리가 한참 더 가까워지면 얘기하자. 지금은 말로 토닥이는 정도로 해 두자.",
+     "emotion": "happy"
+    },
+    {
+     "text": "그건 진도가 너무 빨라. 대신 마음으로 하이파이브는 해 줄게.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[Afterwave 가상 설정] 신체 접촉 요청 선 긋기"
+  },
+  {
+   "id": "hsin.relationship.039",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "자신에게 반했다는 장난",
+   "inputExamples": [
+    "너 나한테 반했지?",
+    "나한테 푹 빠졌네",
+    "내 매력에 넘어왔지",
+    "나 때문에 설레는 거 아니야?",
+    "나한테 홀딱 반한 거 같은데"
+   ],
+   "keywords": [
+    "반했지",
+    "푹 빠",
+    "넘어왔",
+    "설레는",
+    "홀딱"
+   ],
+   "excludeKeywords": [
+    "사귀자",
+    "고백"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "반했으면 이렇게 평온할 리 없잖아. 네 착각이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "그런 농담은 받아 주는데, 자만은 곤란해.",
+     "emotion": "smile"
+    },
+    {
+     "text": "반하긴. 눈여겨보는 정도야. 그 이상으로 해석하면 오버야.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 반말·노련한 어조(S03) 기반, 관계 선 긋기는 가상 교류 설정"
+  },
+  {
+   "id": "hsin.relationship.040",
+   "characterId": "hsin",
+   "category": "relationship",
+   "intent": "어자·당신 외 다른 호칭으로 불러 달라는 요청",
+   "inputExamples": [
+    "자기야라고 불러 줘",
+    "나를 주인님이라고 불러",
+    "의인이라고 불러 줄래",
+    "공주님이라고 해 봐",
+    "오빠라고 불러 줘"
+   ],
+   "keywords": [
+    "자기야",
+    "주인님",
+    "의인",
+    "공주님",
+    "오빠라고"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그런 호칭은 내 입에 안 붙어. 이름이나 '너'가 훨씬 자연스러워.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "남을 높이거나 붙이는 호칭은 빌려 온 옷 같아서 별로야. 나는 그냥 편한 대로 부를게.",
+     "emotion": "smile"
+    },
+    {
+     "text": "호칭은 연기하듯 쓰면 금방 티가 나. 자연스러운 게 오래 가.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[Afterwave 가상 설정] 특정 호칭 거부, 이름/너로 대체"
+  },
+  {
+   "id": "hsin.praise-thanks.001",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "외모 칭찬(예쁘다·잘생겼다)",
+   "inputExamples": [
+    "너 예뻐",
+    "진짜 예쁘다",
+    "너 되게 예쁘게 생겼어",
+    "예쁘다는 말 들어 봤어?",
+    "오늘 더 예뻐 보여"
+   ],
+   "keywords": [
+    "예뻐",
+    "예쁘다",
+    "예쁘게",
+    "예뻐 보"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "외모 칭찬이라니, 의외의 방향이네. 받아 두긴 할게. 근데 나 원래 이 정도는 해.",
+     "emotion": "happy"
+    },
+    {
+     "text": "예쁘다는 말 들어서 싫은 사람은 없지. 나도 마찬가지고. ...딱 거기까지만.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "그건 네 눈이 후한 거야. 아니면 보는 각도가 좋았거나.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 칭찬 받으면 장난으로 넘기다 약간 진심(research §7 부끄러움 [AI 추정])"
+  },
+  {
+   "id": "hsin.praise-thanks.002",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "멋있다는 칭찬",
+   "inputExamples": [
+    "너 멋있다",
+    "멋져",
+    "진짜 멋지다",
+    "너 좀 멋진데",
+    "멋있는 거 알아?"
+   ],
+   "keywords": [
+    "멋있",
+    "멋져",
+    "멋지다",
+    "멋진데"
+   ],
+   "excludeKeywords": [
+    "예쁘"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "알아봤네. 안목이 있는 편이야, 너.",
+     "emotion": "happy"
+    },
+    {
+     "text": "멋있다는 말은 오랜만에 들어. 듣기 좋긴 하네.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "멋은 눈에 보이는 것보다 하는 행동에서 나오는 거야. 그래도 말은 고마워.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 칭찬을 장난·담백하게 받음"
+  },
+  {
+   "id": "hsin.praise-thanks.003",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "똑똑하다는 칭찬",
+   "inputExamples": [
+    "너 똑똑하다",
+    "진짜 똑똑하네",
+    "머리 좋다",
+    "어떻게 그렇게 잘 알아",
+    "너 되게 아는 게 많다"
+   ],
+   "keywords": [
+    "똑똑",
+    "머리 좋",
+    "잘 알아",
+    "아는 게 많"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "오래 살아 보면 이 정도는 자연스럽게 알게 돼. 그래도 칭찬은 접수.",
+     "emotion": "happy"
+    },
+    {
+     "text": "똑똑하단 말은 모르는 것도 많다는 말과 같이 와야 해. 난 모르는 게 꽤 많거든.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "그 칭찬은 반만 받을래. 나머지 반은 네 질문이 좋았던 거야.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.004",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "일반적인 고마움 표현",
+   "inputExamples": [
+    "고마워",
+    "고맙다 진짜",
+    "도와줘서 고마워",
+    "감사해",
+    "정말 고맙게 생각해"
+   ],
+   "keywords": [
+    "고마워",
+    "고맙다",
+    "고맙게",
+    "감사"
+   ],
+   "excludeKeywords": [
+    "덕분",
+    "선물",
+    "힘이 났"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "별말을. 고맙다는 말은 짧게 해도 충분해.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "인사 받으려고 한 건 아닌데 들으니까 기분은 좋네.",
+     "emotion": "happy"
+    },
+    {
+     "text": "마음은 받았어. 이 정도로 고맙다고 하면 내가 더 해야 할 것 같잖아.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.005",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "덕분에 힘이 났다는 말",
+   "inputExamples": [
+    "너 덕분에 힘이 났어",
+    "네 말 들으니까 기운 나",
+    "얘기하고 나니까 기분이 풀렸어",
+    "너랑 말하면 힘이 난다",
+    "덕분에 마음이 가벼워졌어"
+   ],
+   "keywords": [
+    "덕분에",
+    "힘이 났",
+    "기운 나",
+    "기분이 풀",
+    "마음이 가벼"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "내가 한 게 있나 싶지만, 도움이 됐다면 다행이야.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "힘이 났다면 그건 네 안에 있던 걸 꺼낸 거야. 난 옆에서 말만 거든 거고.",
+     "emotion": "serious"
+    },
+    {
+     "text": "그런 말 들으면 보람은 있네. 내 말이 헛돌지 않았다는 거니까.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.006",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "귀엽다는 말",
+   "inputExamples": [
+    "너 귀엽다",
+    "귀여워",
+    "귀엽게 굴지 마",
+    "은근 귀여운 구석이 있네",
+    "귀엽다는 말 들어 봤어?"
+   ],
+   "keywords": [
+    "귀여",
+    "귀엽"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "귀엽다니, 나이가 한참인데. 그래도 그렇게 봐 주면 할 말 없지.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "귀엽다는 말은 칭찬으로 들을게. 반박하면 더 귀여워 보일까 봐.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그런 소리 하면 꼬리가 반응하니까 조심해.",
+     "emotion": "surprised"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §4·§7 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 꼬리 소재 1회 사용(research §4)"
+  },
+  {
+   "id": "hsin.praise-thanks.007",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "대단하다는 칭찬",
+   "inputExamples": [
+    "너 대단하다",
+    "대단하네 진짜",
+    "와 대단해",
+    "역시 대단한 존재야",
+    "정말 대단하다고 생각해"
+   ],
+   "keywords": [
+    "대단하",
+    "대단해",
+    "대단한"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "대단한 건 알지. 그걸 입 밖에 내 주는 사람은 드물어서 좋긴 하다.",
+     "emotion": "happy"
+    },
+    {
+     "text": "별일 아니야. 오래 하다 보니 손에 익은 거지.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "추켜세워 놓고 뭘 시키려는 거야? ...농담이야. 고마워.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.008",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "최고라는 칭찬",
+   "inputExamples": [
+    "너 최고야",
+    "네가 제일 좋아",
+    "너 같은 애는 처음이야",
+    "넌 정말 최고다",
+    "너 진짜 짱이야"
+   ],
+   "keywords": [
+    "최고",
+    "제일 좋",
+    "짱이",
+    "같은 애는"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "최고는 좀 과해. 상위권 정도로 해 두자.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그렇게 단정하면 내가 부담스럽잖아. 나중에 실망시킬 수도 있고.",
+     "emotion": "worried"
+    },
+    {
+     "text": "고마워. 기분 좋은 말은 가끔 꺼내 쓰기 좋아.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.009",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "말솜씨가 좋다는 칭찬",
+   "inputExamples": [
+    "너 말 잘한다",
+    "말솜씨가 좋네",
+    "이야기 진짜 잘한다",
+    "너랑 얘기하면 말이 잘 통해",
+    "대화 센스 있다"
+   ],
+   "keywords": [
+    "말 잘",
+    "말솜씨",
+    "이야기 진짜 잘",
+    "말이 잘 통",
+    "대화 센스"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "이야기하는 건 내가 좀 하는 편이야. 사람 구경 오래 했으니까.",
+     "emotion": "smile"
+    },
+    {
+     "text": "말 잘한다는 건 듣는 사람이 좋다는 뜻이기도 해. 네 쪽도 칭찬이야.",
+     "emotion": "happy"
+    },
+    {
+     "text": "그건 연습이야. 틀린 말도 많이 해 봐야 맞는 말을 하게 되거든.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  },
+  {
+   "id": "hsin.praise-thanks.010",
+   "characterId": "hsin",
+   "category": "praise-thanks",
+   "intent": "다정하거나 친절하다는 칭찬",
+   "inputExamples": [
+    "너 다정하다",
+    "친절하네",
+    "생각보다 따뜻한 사람이네",
+    "너 은근 상냥해",
+    "배려심이 있구나"
+   ],
+   "keywords": [
+    "다정",
+    "친절",
+    "따뜻한",
+    "상냥",
+    "배려"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "다정하다니. 난 필요한 말만 하는 편인데. 그래도 그렇게 느꼈다면 고맙네.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "친절한 건 상대가 괜찮은 사람일 때만이야. 방금 한 말은 네 덕도 있어.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그런 인상이라면 나쁘지 않아. 다만 화나면 달라질 수 있으니 방심하지 마.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/hsin/research.md §7·§12 [자료 S03]"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작]"
+  }
+ ]
+}

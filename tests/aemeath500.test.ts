@@ -24,7 +24,9 @@ describe('에이메스 패턴 500개 (draft-500.json)', () => {
   });
   it('기존 250개 중 수정된 패턴은 목록에 기록된 것뿐이고 나머지는 기준본과 완전히 같다', () => {
     const changed = patterns.slice(0, 250).filter((p, i) => JSON.stringify(p) !== JSON.stringify(base[i])).map((p) => p.id);
-    expect(changed.sort()).toEqual([...meta.modifiedFrom250].sort());
+    // Phase 5-A: 대화 품질 회귀 분석에서 확인된 오매칭 수정 3건(excludeKeywords만)은 meta.modifiedPhase5A에 기록되어 있다
+    const phase5A = ((meta as unknown as { modifiedPhase5A?: string[] }).modifiedPhase5A ?? []).filter((id) => base.some((p) => p.id === id));
+    expect(changed.sort()).toEqual([...meta.modifiedFrom250, ...phase5A].sort());
     expect(meta.modifiedFrom250).toEqual(expect.arrayContaining(['aemeath.followup.036', 'aemeath.emotion.003']));
   });
   it('신규 250개의 분류별 수량이 메타와 같고 합계가 250이다', () => {
@@ -56,7 +58,7 @@ describe('에이메스 패턴 500개 (draft-500.json)', () => {
   });
   it('앱의 에이메스 콘텐츠는 draft-500 하나뿐이고 과거 파일(30·100·250)이 로딩되지 않는다', () => {
     expect(PATTERN_CONTENT.aemeath).toHaveLength(500);
-    expect(Object.keys(PATTERN_CONTENT)).toEqual(['aemeath', 'cartethyia']);
+    expect(Object.keys(PATTERN_CONTENT)).toEqual(['aemeath', 'cartethyia', 'hsin', 'lily', 'shorekeeper']);
     const src = require('node:fs').readFileSync('src/engines/dialogue/content.ts', 'utf8');
     expect(src).toContain('draft-500.json');
     expect(src).not.toMatch(/draft-(30|100|250)\.json/);

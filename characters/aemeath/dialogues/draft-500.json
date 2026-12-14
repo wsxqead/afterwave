@@ -503,7 +503,13 @@
       "aemeath.daily.004",
       "aemeath.fallback.001",
       "aemeath.fallback.002"
-    ]
+    ],
+    "modifiedPhase5A": [
+      "aemeath.relationship.030",
+      "aemeath.lore.033",
+      "aemeath.life.018"
+    ],
+    "modifiedPhase5ANote": "Phase 5-A: 대화 품질 회귀 분석에서 확인된 명백한 오매칭만 excludeKeywords로 수정(ID·응답 문장 불변) — relationship.030(화제 전환 요청을 \"헤어지기 아쉽다\"로 오인), lore.033(\"내 얼굴 위에 올라와서\"를 모습 질문으로 오인), life.018(\"국물 쏟음\"을 라면 이야기로 오인)."
   },
   "patterns": [
     {
@@ -10792,7 +10798,13 @@
       ],
       "excludeKeywords": [
         "회사",
-        "학교"
+        "학교",
+        "음악",
+        "게임",
+        "영화",
+        "노래",
+        "음식",
+        "주제"
       ],
       "conditions": [
         "kw:strong"
@@ -13277,7 +13289,11 @@
         "내 얼굴",
         "내가 어떻게 보"
       ],
-      "excludeKeywords": [],
+      "excludeKeywords": [
+        "올라와",
+        "위에",
+        "깼"
+      ],
       "conditions": [
         "kw:strong"
       ],
@@ -19297,7 +19313,10 @@
       ],
       "excludeKeywords": [
         "야식",
-        "메뉴"
+        "메뉴",
+        "쏟",
+        "엎",
+        "흘렸"
       ],
       "conditions": [
         "kw:strong"

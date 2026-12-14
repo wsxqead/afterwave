@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { useChat } from '@/stores/chat';
+import { useChat, setDialogueEngine } from '@/stores/chat';
+import { appEngine, mockEngine } from '@/engines/dialogue';
 
 describe('chat store', () => {
   beforeEach(() => {
@@ -8,7 +9,9 @@ describe('chat store', () => {
   });
   afterEach(() => vi.useRealTimers());
 
-  it('개인 대화(패턴 없는 캐릭터): 전송 → 입력 중 → mock 응답', () => {
+  it('개인 대화(Mock 엔진 주입): 전송 → 입력 중 → mock 응답', () => {
+    // 다섯 캐릭터 모두 패턴이 생겼으므로 Mock 경로는 엔진을 직접 바꿔 시험한다(Phase 5-4)
+    setDialogueEngine(mockEngine);
     const s = useChat.getState();
     const id = s.ensureDirect('shorekeeper')!;
     s.send(id, '안녕');
@@ -21,6 +24,7 @@ describe('chat store', () => {
     expect(msgs[1]!.mock).toBe(true);
     expect(msgs[1]!.emotion).toBe('neutral');
     expect(useChat.getState().typing[id]).toEqual([]);
+    setDialogueEngine(appEngine);
   });
 
   it('에이메스 개인 대화는 오프라인 패턴 엔진 응답(Mock 아님)이며 재생성은 다른 문장', () => {

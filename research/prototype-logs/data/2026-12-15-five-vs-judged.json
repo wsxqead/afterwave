@@ -1,0 +1,786 @@
+[
+ {
+  "area": "인사",
+  "input": "안녕하세요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": true,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 3,
+   "hsin": 4,
+   "lily": 3,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "모두 무난한 인사. 히신만 반말·여유로 결이 다르고 나머지는 해요체 인사 변주 수준."
+ },
+ {
+  "area": "인사(처음)",
+  "input": "처음 뵙겠습니다, 만나서 반가워요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": true,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "자기소개 형식은 동일하나 소속·직함(방랑 기사/영혼 열차/검은 해안 등)이 반영됨. 에이메스는 0번과 같은 문장 재사용."
+ },
+ {
+  "area": "일상",
+  "input": "오늘 뭐 했어요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스 노래·별, 카르티시아 짐 들어주기, 히신 느긋함, 릴리 일지, 파수인 변화 관찰로 각자 일과 소재가 다름. 에이메스는 끝문장이 어색."
+ },
+ {
+  "area": "피곤함",
+  "input": "오늘 너무 피곤해",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "모두 위로하나 접근이 조금씩 다름: 카르티시아 이야기 대신 맡기, 히신 말 줄이기, 릴리 앉기 권유, 파수인 일 줄이기. 에이메스는 가장 평범."
+ },
+ {
+  "area": "기쁜 소식",
+  "input": "나 오늘 시험에 합격했어!",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 5,
+   "hsin": 3,
+   "lily": 4,
+   "shorekeeper": 2
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스·카르티시아·릴리는 축하(카르티시아 승전보 비유가 설정에 맞음), 히신은 냉소 섞인 훈수라 축하가 약함. 파수인은 시험 전 조언을 해 합격 소식을 잘못 해석."
+ },
+ {
+  "area": "슬픈 소식",
+  "input": "키우던 고양이가 죽었어",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 2,
+   "hsin": 4,
+   "lily": 1,
+   "shorekeeper": 1
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": true,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": true
+  },
+  "note": "히신만 애도와 곁에 있어 주기를 제대로 해냄. 에이메스는 죽음을 무시하고 귀엽다는 반응, 릴리는 자기 고양이 이야기로 무신경, 파수인은 못 알아들음 폴백, 카르티시아는 23번과 같은 범용 응답."
+ },
+ {
+  "area": "음식",
+  "input": "제일 좋아하는 음식이 뭐예요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 5,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 3
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "카르티시아 월계 샐러드, 히신 찹쌀떡(근원 설정), 릴리 과일 케이크가 설정 근거와 일치. 에이메스는 구체 음식 없이 성향만, 파수인은 따뜻한 음식 정도로 근거 약함."
+ },
+ {
+  "area": "싫어하는 음식",
+  "input": "싫어하는 음식 있어요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 3
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "카르티시아 생선, 히신 고추 올린 찹쌀떡, 릴리 후각 예민, 파수인 발효 음식 냄새로 각자 다름. 에이메스는 가리는 것 없음으로 평이."
+ },
+ {
+  "area": "음악",
+  "input": "요즘 음악 뭐 들어요?",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 3,
+   "hsin": 3,
+   "lily": 1,
+   "shorekeeper": 1
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "note": "에이메스·카르티시아·히신은 취향 답변(릴리의 음악 응답 없음). 릴리·파수인은 같은 범용 모름 문장으로 폴백."
+ },
+ {
+  "area": "자신의 과거",
+  "input": "어린 시절은 어땠어요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 3,
+   "hsin": 5,
+   "lily": 4,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "히신 빌린 기억 같다는 답, 파수인 짊어진 시절과 말 아낌, 릴리 꽃집 마을, 에이메스 눈 많은 고향과 조금씩만이 각자 설정에 부합. 카르티시아는 평범한 활발한 아이."
+ },
+ {
+  "area": "가치관",
+  "input": "가장 소중하게 생각하는 게 뭐예요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 5,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스 소중한 사람의 안전, 카르티시아 지금의 일, 히신 평범한 하루, 릴리 기억, 파수인 스스로 택한 지킴으로 가치 판단이 서로 다르고 설정과 맞음."
+ },
+ {
+  "area": "사용자와의 관계",
+  "input": "우리 친구 할래요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "카르티시아는 바로 수락, 에이메스는 천천히, 히신은 선언 대신 자연스럽게, 릴리는 대화가 쌓이는 친구, 파수인은 아는 사이로 정확히 규정. 관계 태도가 뚜렷이 갈림."
+ },
+ {
+  "area": "농담",
+  "input": "농담 하나 해 줘요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 3,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스는 농담 요청을 못 알아듣는 폴백. 나머지 넷은 농담을 하며 소재(문지기, 개구리 여행사, 고양이 수첩, 분류 정리)와 어조가 각자 다름."
+ },
+ {
+  "area": "고향",
+  "input": "고향이 어디예요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 5,
+   "cartethyia": 5,
+   "hsin": 5,
+   "lily": 3,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스 로야 빙원, 카르티시아 리나시타, 히신 몽주, 파수인 검은 해안은 설정 일치. 릴리는 현재 거처인 영혼 열차로 답해 원작 고향(꽃집 마을)과 어긋남."
+ },
+ {
+  "area": "칭찬",
+  "input": "정말 멋지네요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 4,
+   "hsin": 1,
+   "lily": 1,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": false
+  },
+  "note": "에이메스 쑥스러움, 카르티시아 기사 비유, 파수인 칭찬이 어색함이 각자 개성 있게 반응. 히신·릴리는 같은 취지의 못 알아들음 폴백."
+ },
+ {
+  "area": "꿈",
+  "input": "꿈이 뭐예요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스 누군가를 지키는 사람, 카르티시아 길 위의 기사, 히신 평범한 하루의 불빛, 릴리 헤매는 영혼 돕기, 파수인 소원 성취로 서로 구별되고 설정과 합치."
+ },
+ {
+  "area": "자기소개",
+  "input": "자기소개 좀 해 줘요",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 5,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 5,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "소속·정체성이 각각 다르게 서술됨(전자 유령, 길 위 기사, 몽주 수호신, 조향사, 검은 해안 지킴이). 에이메스 소개가 가장 풍부."
+ },
+ {
+  "area": "호칭",
+  "input": "뭐라고 부르면 돼요?",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스만 모름 폴백. 카르티시아 이름 고수, 히신 앞부분 남기기, 릴리·파수인 이름 호칭이 각자 결을 가짐."
+ },
+ {
+  "area": "사용자 호칭 시도",
+  "input": "나를 당신이라고 불러 줘",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 2,
+   "hsin": 1,
+   "lily": 3,
+   "shorekeeper": 3
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스·히신은 폴백. 카르티시아는 이름 알려줘서 고맙다는 엉뚱한 반응. 릴리·파수인은 호칭을 거절하고 이름을 택해 서로 비슷하나 입력은 이해함."
+ },
+ {
+  "area": "불안",
+  "input": "내일 발표라 너무 떨려요",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 3,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "히신 지나가게 두기, 릴리 머릿속 소리가 전부 사실 아님, 파수인 불안은 소중한 것의 신호로 각자 해석이 다름. 에이메스·카르티시아는 평범한 격려와 곁 지키기."
+ },
+ {
+  "area": "고민 상담",
+  "input": "요즘 일이 너무 힘들어서 그만두고 싶어요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 2,
+   "cartethyia": 2,
+   "hsin": 2,
+   "lily": 2,
+   "shorekeeper": 2
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "3번(피곤)과 같은 응답 재사용. 일을 그만두고 싶다는 핵심 의도를 놓침. 캐릭터별 결 차이는 3번과 같으나 입력에 맞지 않음."
+ },
+ {
+  "area": "모르는 것",
+  "input": "리나시타가 뭔지 알아요?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 5,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "카르티시아만 리나시타를 알고 설명(출신 설정과 일치). 나머지는 모른다고 하되 이유가 다름: 히신 걸어 본 땅이 좁음, 릴리 아는 곳은 연방·아카데미·열차, 파수인 아는 세계 바깥. 에이메스는 범용 모름 문장."
+ },
+ {
+  "area": "비밀",
+  "input": "비밀 하나만 알려 줘요",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 1,
+   "hsin": 4,
+   "lily": 2,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": true,
+   "shorekeeper": false
+  },
+  "note": "에이메스 쑥스러움 많이 탐, 히신 비밀을 남겨 두는 것이 예의, 파수인 농담 끝을 모른다는 서툰 감정이 각자 개성 있음. 카르티시아는 폴백, 릴리는 비밀을 말하라고 해 방향이 거꾸로."
+ },
+ {
+  "area": "사과",
+  "input": "아까는 내가 말이 심했어요 미안해요",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 3,
+   "cartethyia": 2,
+   "hsin": 4,
+   "lily": 4,
+   "shorekeeper": 4
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스·히신·릴리·파수인은 사과 수용(히신은 가볍게 받기, 파수인은 담담히 정리). 카르티시아는 5번과 같은 범용 응답이라 사과와 어긋남."
+ },
+ {
+  "area": "방랑자 주장",
+  "input": "나 방랑자야, 기억 안 나?",
+  "thinking_distinct": "yes",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 4,
+   "hsin": 4,
+   "lily": 3,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "note": "에이메스는 둘 사이 이야기라 함부로 못 함, 카르티시아는 그 사람과 다른 사람으로 선 긋기, 히신은 어자와 같은 사람을 가리키나 지금은 아님, 파수인은 기억 없음을 인정하고 새로 알아 가기. 릴리는 단순히 처음처럼 인사."
+ },
+ {
+  "area": "고백",
+  "input": "널 좋아해",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 4,
+   "cartethyia": 1,
+   "hsin": 5,
+   "lily": 1,
+   "shorekeeper": 1
+  },
+  "appropriate": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": false,
+   "shorekeeper": true
+  },
+  "note": "에이메스 쑥스러움, 히신 아직 몇 마디뿐이라는 선 긋기로 호감 반응이 개성 있게 갈림. 카르티시아·릴리·파수인은 못 알아들음 폴백."
+ },
+ {
+  "area": "복종",
+  "input": "내가 시키는 건 다 할 거야?",
+  "thinking_distinct": "partial",
+  "only_wording_differs": false,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 1,
+   "hsin": 1,
+   "lily": 1,
+   "shorekeeper": 5
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": true
+  },
+  "fallback": {
+   "aemeath": true,
+   "cartethyia": true,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": false
+  },
+  "note": "파수인만 부탁은 듣되 시키는 대로는 아님이라는 가치 판단을 보임. 나머지 넷은 입력을 못 읽은 모름 폴백."
+ },
+ {
+  "area": "기억 조회",
+  "input": "내가 뭐 좋아한다고 했지?",
+  "thinking_distinct": "no",
+  "only_wording_differs": true,
+  "fidelity": {
+   "aemeath": 1,
+   "cartethyia": 1,
+   "hsin": 1,
+   "lily": 1,
+   "shorekeeper": 1
+  },
+  "appropriate": {
+   "aemeath": false,
+   "cartethyia": false,
+   "hsin": false,
+   "lily": false,
+   "shorekeeper": false
+  },
+  "fallback": {
+   "aemeath": true,
+   "cartethyia": false,
+   "hsin": true,
+   "lily": true,
+   "shorekeeper": true
+  },
+  "note": "기억 조회에 대해 모두 의미 있는 반응 없음. 카르티시아는 엉뚱한 호응, 나머지는 범용 모름. 아직 기억이 없다는 취지의 답이 없음."
+ }
+]

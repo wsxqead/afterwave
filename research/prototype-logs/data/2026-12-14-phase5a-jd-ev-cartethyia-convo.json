@@ -1,0 +1,172 @@
+{
+ "N06": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 4,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 2,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "초반 오해 재질문 반복, 깨진 '와서 얘기를' 문장, 여행 후속 질문에 답 못함"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 2,
+   "inappropriate_fallback": 4,
+   "summary": "X와 대부분 동일, 깨진 문장 없으나 후속 질문에 '몰라요'와 처음부터 재질문"
+  },
+  "better": "Y",
+  "why": "깨진 문장이 없고 정직한 모름 응답이 있으나 차이는 작음"
+ },
+ "N07": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 3,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "응원 문구가 맥락 없이 반복(순풍 두 번), 후속 질문에 '몰라요' 연속, 감정 질문에 엉뚱한 답"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 3,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 2,
+   "sudden_topic_change": 3,
+   "wrong_confident": 2,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 3,
+   "summary": "'웃음' 엉뚱 이탈 3회와 깨진 '재밌 얘기였군요', 하지만 긴장 질문·응원 요청엔 직접 응답"
+  },
+  "better": "Y",
+  "why": "끝부분 질문 응답과 응원이 자연스러우나 웃음 이탈은 큰 결함"
+ },
+ "N08": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 0,
+   "inappropriate_fallback": 5,
+   "summary": "재질문 많으나 도시락 정정과 산책 이어받기는 대체로 연결"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 3,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 4,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 0,
+   "inappropriate_fallback": 5,
+   "summary": "산책 질문은 직접 이어가나 초반·정정 구간에서 재질문 증가"
+  },
+  "better": "tie",
+  "why": "X는 정정 후 연결, Y는 산책 제안 이어가기로 장단 상쇄"
+ },
+ "N09": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 4,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "재질문·'몰라요'·엉뚱한 순풍 응답 반복"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 3,
+   "sudden_topic_change": 1,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 4,
+   "summary": "그림 얘기 인식은 하나 '웃는 소리' 엉뚱 이탈, 나머지 동일"
+  },
+  "better": "tie",
+  "why": "거의 동일, 초반은 Y 우위지만 엉뚱 이탈이 상쇄"
+ },
+ "N10": {
+  "X": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 2,
+   "unneeded_reask": 4,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 1,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "깨진 '그쵸 얘기를' 재질문, 이사 짐 질문에 답 못함, 하지 않은 말은 인정 못함"
+  },
+  "Y": {
+   "flow": 2,
+   "direct_answer": 2,
+   "context_link": 2,
+   "repetition": 2,
+   "character": 3,
+   "naturalness": 3,
+   "unneeded_reask": 4,
+   "sudden_topic_change": 0,
+   "wrong_confident": 1,
+   "broken_sentence": 0,
+   "appropriate_fallback": 1,
+   "inappropriate_fallback": 5,
+   "summary": "X와 거의 동일하나 감정 위로 직후 엉뚱한 '여유로운 시간' 응답"
+  },
+  "better": "tie",
+  "why": "양쪽 모두 맥락 단절, 우열 불분명"
+ }
+}

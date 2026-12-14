@@ -3,12 +3,13 @@ import type { DialoguePattern } from '@/types/characterData';
 import type { DialogueEngine, DialogueRequest, DialogueTurn } from './types';
 import { pickMockResponders } from './mockEngine';
 import { MATCH_THRESHOLD, rank, scorePattern, timeOfDay, type MatchContext } from './matcher';
-import { compact, extractUserName, hasNegation, looksLikeQuestion, normalize } from './normalize';
+import { extractUserName, hasNegation, looksLikeQuestion, normalize } from './normalize';
 import { analyzeTraits, endsWithPrompt, splitClauses } from './traits';
 import { reaskedSlot, withoutReask } from './reask';
 import { fallbackKind, type FallbackKind } from './fallback';
 import { buildContext, focusTerm, resolveEllipsis, TOPICS, type Ellipsis } from './context';
 import { ACK_KINDS, answerFor, pickTemplate, savedKey, savedMemory, scheduleFollowup, visibleFor, type MemoryTemplates } from './memoryLayer';
+import { CRISIS_HELP, isCrisisMessage } from './safety';
 import { asksAboutTerm, knows, loreSay, searchLore } from '@/lorebook';
 
 export type PatternContent = Readonly<Record<string, readonly DialoguePattern[]>>;
@@ -39,6 +40,8 @@ export function stripAddress(input: string, names: readonly string[]): string {
 
 const CLAIM = /(.{0,12}?)\s*['"“‘「](.{2,40}?)['"”’」]\s*(?:라고|이라고|고)\s*(?:했|말했|그랬|적었)/;
 /** 따옴표 없이 "너 ~한다고 했잖아" */
+/** "어제 네가 같이 여행 가자고 했잖아"처럼 2인칭 주어로 상대(캐릭터)가 한 말을 주장하는 문장 */
+const CLAIM_YOU = /^(.{0,20}?(?:너|네가|니가|넌|너는))\s*(.{3,40}?)\s*(?:라고|이라고|다고|자고|냐고|으라고)\s*(?:했|말했|그랬)/;
 const CLAIM_PLAIN = /^(.{0,12}?)\s*(?:아까|전에|예전에|분명히)?\s*(.{3,40}?)\s*(?:라고|이라고|다고|한다고|좋아한다고|싫어한다고)\s*(?:했|말했|그랬)/;
 const SELF_REF = /(?:^|\s)(?:너|넌|네가|니가|너는|너도)(?:\s|$)/;
 const compactText = (t: string) => normalize(t).replace(/\s+/g, '');
@@ -111,6 +114,11 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       opts.onDebug?.(debug, req, speakerId);
       return { speakerId, text: line.text, emotion: line.emotion, mock: false, patternId: `memory.${key}`, debug, usedMemoryIds: usedIds };
     };
+    // 위기 표현은 캐릭터 패턴·기억과 무관하게 공통 정책(safety.ts)으로 먼저 처리한다
+    if (tpl && isCrisisMessage(raw)) {
+      const t = templateTurn('safety.crisis', { help: CRISIS_HELP }, '위기 표현 공통 정책(safety.ts)');
+      if (t) return t;
+    }
     // 기억 명령(조회·삭제·정정·기억 요청·확인)은 일반 패턴 매칭과 분리해 먼저 처리한다
     if (tpl) {
       const ans = answerFor(memEvents);
@@ -156,10 +164,13 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       .filter((id): id is string => !!id && patterns.find((p) => p.id === id)?.category !== 'fallback')
       .reverse();
     const names = opts.callNames?.[speakerId] ?? [];
+    // 작별 인사는 문장 전체의 성격이다. 절 분리로 "오늘도 즐거웠어요"만 떼어 평가해도 작별로 본다(Phase 5-A).
+    const wholeFarewell = analyzeTraits(raw, names).farewell;
     const evaluate = (input: string) => {
       const text = stripAddress(input, names);
       // 말의 대상(에이메스 자신인지)은 호칭을 떼기 전 입력으로 판단한다("에이메스 졸려?"는 에이메스에게 묻는 말)
       const traits = { ...analyzeTraits(text, names), aboutChar: analyzeTraits(input, names).aboutChar };
+      if (wholeFarewell) traits.farewell = true;
       return rank(pool.map((p) => scorePattern(p, text, ctx, traits)));
     };
 
@@ -167,8 +178,10 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
     const notes: string[] = [];
     // "○○가 '…'라고 했잖아": 캐릭터가 한 적 없는 말을 했다고 주장하면 수긍하지 않는다(실제로 한 말이면 일반 흐름)
     if (tpl) {
-      const claim = CLAIM.exec(raw) ?? CLAIM_PLAIN.exec(raw);
-      if (claim && (SELF_REF.test(claim[1] ?? '') || (opts.callNames?.[speakerId] ?? []).some((n) => (claim[1] ?? '').includes(n)) || /^(너|네가|니가|넌)\s/.test(raw.trim()))) {
+      // 세 형태 중 "상대(캐릭터)가 한 말"로 읽히는 첫 번째를 쓴다(앞 정규식이 주어 없이 먼저 걸려 뒤 형태를 가리지 않도록)
+      const aboutSpeaker = (m: RegExpExecArray | null) => !!m && (SELF_REF.test(m[1] ?? '') || /(너|네가|니가|넌)(\s|$)/.test(m[1] ?? '') || (opts.callNames?.[speakerId] ?? []).some((n) => (m[1] ?? '').includes(n)) || /^(너|네가|니가|넌)\s/.test(raw.trim()));
+      const claim = [CLAIM.exec(raw), CLAIM_PLAIN.exec(raw), CLAIM_YOU.exec(raw)].find(aboutSpeaker) ?? null;
+      if (claim) {
         const quoted = compactText(claim[2]!);
         const said = quoted.length >= 2 && mine.some((m) => compactText(m.text).includes(quoted));
         if (!said) {
@@ -210,7 +223,8 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
     let focus: string | null = null;
 
     // 직전 사용자 발화와 이어 말한 입력: 현재 입력만으로는 맞지 않을 때 직전 발화와 합쳐 다시 평가한다(임계값은 그대로, 합쳐 평가한 쪽이 충분히 높을 때만)
-    if (!opts.legacy && !ell?.resolved && (ranked[0]?.score ?? 0) < MATCH_THRESHOLD && cctx.lastUser && prior.length > 0 && raw.length <= 40) {
+    // (질문은 그 자체로 새 요청이라 직전 사용자 발화와 합치지 않는다: "진짜 그게 다예요?"가 앞 발화와 합쳐져 엉뚱한 응답이 나왔다)
+    if (!opts.legacy && !ell?.resolved && (ranked[0]?.score ?? 0) < MATCH_THRESHOLD && cctx.lastUser && prior.length > 0 && raw.length <= 40 && !looksLikeQuestion(raw)) {
       const lastMsg = prior[prior.length - 1];
       const recentUser = lastMsg?.role === 'character' ? prior[prior.length - 2] : lastMsg;
       if (recentUser?.role === 'user' && recentUser.text !== raw) {
@@ -243,7 +257,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       // 문장 전체가 한 패턴에 확실히 맞는데(≥0.85) 요청 절 하나만 고르면 나머지 내용을 버리게 되므로, 전체가 요청 절보다 확실히 높으면 전체를 유지한다.
       const wholeBeatsRequest = requests.length > 0 && !wholeSemantic && wholeScore >= 0.85 && wholeScore >= (pickTop?.score ?? 0) + 0.05;
       if (wholeBeatsRequest) notes.push('문장 전체 해석이 요청 절보다 확실해 절 분리를 쓰지 않음');
-      const useClause = (requests.length > 0 && !wholeBeatsRequest) || (!keepWhole && (semantic.length > 0 ? !wholeSemantic || (pickTop?.semHits ?? 0) > (ranked[0]?.semHits ?? 0) : (pickTop?.score ?? 0) > wholeScore));
+      const useClause = (requests.length > 0 && !wholeBeatsRequest) || (!keepWhole && (semantic.length > 0 ? !wholeSemantic || (pickTop?.semHits ?? 0) > (ranked[0]?.semHits ?? 0) : (pickTop?.score ?? 0) > wholeScore + (wholeScore >= MATCH_THRESHOLD ? 0.1 : 0)));
       if (pick && useClause) {
         ranked = pick.ranked;
         focus = pick.c.text;
@@ -327,7 +341,9 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
         const anaphoric = /(^|\s)(그|그거|그것|그건|그게|그럼|그러면|그래서|거기|걔|아까|방금|이거|이건|저거)(\s|$|[은는이가도를을])/.test(raw);
         const newTopicQuestion = looksLikeQuestion(raw) && !anaphoric && !(term && raw.includes(term));
         // 짧은 이어 말하기·지시어 입력에만 쓴다(새 이야기를 억지로 직전 주제에 잇지 않는다)
-        const shortFollow = anaphoric || compact(normalize(raw)).length <= 9 || (!!term && raw.includes(term));
+        // Phase 5-A: 직전 이야기를 가리키는 지시어가 있는 서술("그럼 그거 해볼래요")에만 쓴다. 질문·요청은 그 자체로 새 요청이라 "어떤 점이 궁금한지"를 되묻지 않고,
+        // 지시어 없는 짧은 입력("그냥", "별로")은 주제를 억지로 잇지 않는다(일반 폴백).
+        const shortFollow = anaphoric && !looksLikeQuestion(raw) && !analyzeTraits(raw, names).request;
         if (term && !newTopicQuestion && shortFollow) {
           const t = templateTurn('ctx.continue', { term }, `직전 이야기(「${lastUserText}」)의 중심 단어「${term}」를 짚어 이어 가기를 되물음`);
           if (t) return t;

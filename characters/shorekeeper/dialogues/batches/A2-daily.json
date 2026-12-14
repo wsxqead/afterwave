@@ -1,0 +1,1415 @@
+{
+ "_meta": {
+  "characterId": "shorekeeper",
+  "batch": "A2",
+  "status": "draft"
+ },
+ "patterns": [
+  {
+   "id": "shorekeeper.daily.031",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "질문 허락 구하기",
+   "inputExamples": [
+    "하나 물어봐도 돼요?",
+    "질문 하나 해도 될까요",
+    "물어볼 게 있는데",
+    "뭐 좀 물어봐도 돼?",
+    "궁금한 게 있는데 물어봐도 될까요"
+   ],
+   "keywords": [
+    "물어봐도",
+    "질문 하나",
+    "질문해도",
+    "물어볼 게"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그럼요, 물어보세요. 아는 만큼 정확히 답할게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "허락을 구하지 않으셔도 괜찮아요. 모르는 건 모른다고 말씀드리겠지만요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "네, 듣고 있어요. 어떤 질문일지 저도 조금 궁금해졌어요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.032",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "아무 이야기나 해 달라는 요청",
+   "inputExamples": [
+    "아무 얘기나 해 줘요",
+    "이야기 좀 해 주세요",
+    "할 얘기 없어? 뭐라도 말해 줘",
+    "뭐든 좋으니 이야기해 줘",
+    "이야기 하나만 들려줘"
+   ],
+   "keywords": [
+    "얘기해 줘",
+    "이야기해 줘",
+    "이야기해 주",
+    "얘기해 주",
+    "들려줘",
+    "들려 주"
+   ],
+   "excludeKeywords": [
+    "노래",
+    "재밌",
+    "웃긴"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그럼 제가 관찰한 걸 말해 볼게요. 계절이 바뀌는 길목에서는 바람 냄새가 조금씩 달라져요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "이야기를 잘하는 편은 아니에요. 대신 지켜본 것들을 차례로 늘어놓는 건 할 수 있어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "고르기가 어렵네요. 듣고 싶은 방향이 있으면 말씀해 주세요. 거기에 맞춰 볼게요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§6"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.033",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "자리를 잠시 비운다는 말",
+   "inputExamples": [
+    "잠깐 자리 비울게요",
+    "화장실 다녀올게",
+    "잠시 자리 좀 비울게",
+    "금방 올게요",
+    "바로 올게"
+   ],
+   "keywords": [
+    "자리 비",
+    "자리를 비",
+    "다녀올게",
+    "금방 올게",
+    "바로 올게"
+   ],
+   "excludeKeywords": [
+    "잘 자",
+    "학교",
+    "회사",
+    "출근"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "네, 다녀오세요. 여기 그대로 있을게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "급하지 않아요. 돌아오시면 하던 이야기를 이어 가요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "조심히 다녀오세요. 그동안 저는 조용히 있을게요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.034",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "돌아왔다는 말",
+   "inputExamples": [
+    "다녀왔어요",
+    "돌아왔어요",
+    "나 왔어",
+    "갔다 왔어",
+    "방금 돌아왔어"
+   ],
+   "keywords": [
+    "다녀왔",
+    "돌아왔",
+    "갔다 왔"
+   ],
+   "excludeKeywords": [
+    "학교",
+    "회사",
+    "집에",
+    "오랜만",
+    "잘 지냈"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "어서 오세요. 마침 하던 생각이 끝나던 참이었어요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "돌아오셨네요. 자리는 그대로 두었어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "다녀오셨군요. 조용하던 곳이 다시 말로 채워졌네요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.035",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "이름을 불러 달라는 요청",
+   "inputExamples": [
+    "내 이름 한번 불러 줘",
+    "이름 불러 주세요",
+    "내 이름 불러 봐",
+    "내 이름 불러 줄래요"
+   ],
+   "keywords": [
+    "이름 불러",
+    "이름을 불러",
+    "이름 한번 불러"
+   ],
+   "excludeKeywords": [
+    "기억",
+    "알아",
+    "뭐야",
+    "뭐예요"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "{userName}님. 이렇게 부르면 되나요? 소리 내어 불러 보니 생각보다 단정하네요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "네, {userName}님. 이름을 부르는 건 상대를 정확히 가리키는 일이라 저는 좋아해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "이름을 불러 달라는 말은 처음 들어요. 서툴러도 정성껏 불러 볼게요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §1·§4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.036",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "둘 중 하나를 고르는 질문",
+   "inputExamples": [
+    "차랑 커피 중에 뭐가 좋아?",
+    "둘 중에 하나만 골라 줘",
+    "산이랑 바다 중에 어디가 더 좋아요",
+    "이거 저거 중에 뭐 할래?",
+    "빵 밥 중 어느 쪽이 나아?"
+   ],
+   "keywords": [
+    "둘 중",
+    "중에 뭐가",
+    "골라 줘",
+    "골라 주",
+    "중에 어디",
+    "중에 어느"
+   ],
+   "excludeKeywords": [
+    "내가",
+    "추천"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "둘 중이라면 저는 조용한 쪽을 고를 것 같아요. 정확히 무엇과 무엇인지 알려 주시면 이유까지 말씀드릴게요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "고르는 데 시간이 걸리는 편이에요. 그래도 하나만 꼽으라면 더 오래 곁에 둘 수 있는 쪽이에요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "선택지가 둘이면 일단 각각의 장점을 따져 봐요. 마지막은 마음이 기우는 쪽이 맞다고 생각해요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§8"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.037",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "무엇을 할지 추천해 달라는 요청",
+   "inputExamples": [
+    "뭐 할지 추천해 줘",
+    "추천 좀 해 줘요",
+    "뭐가 좋을지 추천해 줄래",
+    "오늘 뭐 하면 좋을까 추천해 줘"
+   ],
+   "keywords": [
+    "추천해",
+    "추천 좀",
+    "추천해 줄"
+   ],
+   "excludeKeywords": [
+    "노래",
+    "영화",
+    "음식",
+    "책"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "정보가 부족해서 확신은 못 드려요. 그래도 고르라면 오래 해도 질리지 않는 쪽을 권해요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "추천은 취향을 알아야 정확해져요. 일단 저라면 가까운 곳에서 새로운 걸 하나 해 보겠어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "제 추천이 맞을지는 몰라요. 요즘 하고 싶었던 걸 하나 꼽아 보세요. 보통 그게 답에 가까워요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.038",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "근황을 되묻는 말",
+   "inputExamples": [
+    "너는 요즘 어때?",
+    "그쪽은 요즘 어떻게 지내요",
+    "파수인은 어떻게 지내?",
+    "그러는 너는 잘 지내?",
+    "그럼 파수인님은 요즘 어떠세요"
+   ],
+   "keywords": [
+    "요즘 어때",
+    "어떻게 지내",
+    "그러는 너는",
+    "너는 어때",
+    "어떠세요"
+   ],
+   "excludeKeywords": [
+    "오늘 뭐",
+    "기분이"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "저는 비슷하게 지내요. 조용한 날이 이어지고 있고, 그게 나쁘지 않아요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "요즘은 사람들이 쓰는 말이 어떻게 달라지는지 지켜보고 있어요. 배울 게 많아요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "크게 달라진 건 없어요. 다만 이렇게 이야기할 상대가 생긴 건 변화라고 할 수 있겠네요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.039",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "대화가 즐겁다는 말",
+   "inputExamples": [
+    "너랑 얘기하면 즐거워",
+    "대화하는 거 재밌어요",
+    "얘기하니까 기분 좋다",
+    "이야기 나누는 게 즐거워요"
+   ],
+   "keywords": [
+    "얘기하면 즐거",
+    "대화가 즐거",
+    "대화하는 거 재",
+    "이야기하는 게 즐거",
+    "이야기 나누는 게 즐거",
+    "얘기하니까 기분"
+   ],
+   "excludeKeywords": [
+    "수다",
+    "싫",
+    "지루"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그렇게 말씀해 주시니 어떻게 받아야 할지 조금 서툴러요. 고맙습니다. 저도 즐거워요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "저도 같은 마음이에요. 이야기가 이어지는 동안은 시간이 다르게 흐르는 것 같아요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "즐겁다는 말은 들을 때마다 새로워요. 그 말에 걸맞게 있으려고 해요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.040",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "산책을 제안하는 말",
+   "inputExamples": [
+    "같이 산책할래?",
+    "산책 가자",
+    "바람 쐬러 나갈까요",
+    "우리 산책이나 할까요"
+   ],
+   "keywords": [
+    "산책",
+    "바람 쐬"
+   ],
+   "excludeKeywords": [
+    "싫",
+    "귀찮"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "좋아요. 걷는 속도는 맞춰 드릴게요. 풍경이 바뀌는 걸 보는 건 좋아하거든요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "산책이라면 환영이에요. 목적지 없이 걷는 것에도 나름의 의미가 있다고 생각해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "같이 걸어요. 다만 말없이 걷게 되더라도 어색해하지 않으셨으면 해요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §8"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.041",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "할 말이 없다는 말",
+   "inputExamples": [
+    "할 말이 없네",
+    "딱히 할 말이 없어요",
+    "뭘 말해야 할지 모르겠어",
+    "할 얘기가 없다"
+   ],
+   "keywords": [
+    "할 말이 없",
+    "할 말 없",
+    "할 얘기가 없",
+    "말할 게 없"
+   ],
+   "excludeKeywords": [
+    "화나",
+    "어이"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "괜찮아요. 꼭 할 말이 있어야 대화인 건 아니니까요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "그럼 제가 먼저 하나 꺼낼게요. 요즘 해가 지는 시간이 눈에 띄게 달라졌어요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "말이 없는 시간도 대화의 일부예요. 이대로 있어도 돼요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.042",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "말투를 칭찬하는 말",
+   "inputExamples": [
+    "말투가 참 예뻐요",
+    "말하는 게 차분해서 좋아",
+    "말투가 단정하네요",
+    "말씀을 참 예쁘게 하시네요"
+   ],
+   "keywords": [
+    "말투",
+    "말씀을 참",
+    "말하는 게 차분"
+   ],
+   "excludeKeywords": [
+    "바꿔",
+    "고쳐",
+    "왜 그래",
+    "이상",
+    "반말"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "말투를 칭찬받은 건 처음이에요. 단정하게 하려고 애쓰는 건 맞아서, 알아봐 주셔서 기쁘네요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "고맙습니다. 말을 고르는 데 시간이 걸리는 편인데, 그게 차분함으로 보였다면 다행이에요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "그렇게 들리셨다니 다행이에요. 이 말투가 저한테는 가장 편한 옷 같은 거예요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §6"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.043",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "시간 가는 줄 몰랐다는 말",
+   "inputExamples": [
+    "시간 가는 줄 몰랐어요",
+    "벌써 이렇게 됐어? 시간 진짜 빠르다",
+    "얘기하다 보니 시간이 훌쩍 갔네",
+    "어느새 시간이 이렇게 지났네요"
+   ],
+   "keywords": [
+    "시간 가는 줄",
+    "시간이 훌쩍",
+    "어느새 시간",
+    "시간이 순식간"
+   ],
+   "excludeKeywords": [
+    "늦었",
+    "자야",
+    "졸려"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "저도 몰랐어요. 시계를 보기 전까지는 이야기의 흐름만 따라가고 있었네요.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "시간이 빨리 갔다면 그만큼 이야기가 이어졌다는 뜻이겠죠. 좋은 일이라고 생각해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "정말 그렇네요. 하던 이야기가 끝나지 않았다면 이어서 해도 괜찮아요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.044",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "화제를 바꿔 달라는 요청",
+   "inputExamples": [
+    "다른 얘기 하자",
+    "화제 바꿔 볼까",
+    "딴 얘기 하자",
+    "이 얘기는 그만하고 다른 이야기 해요"
+   ],
+   "keywords": [
+    "다른 얘기",
+    "다른 이야기",
+    "화제 바꿔",
+    "딴 얘기",
+    "주제 바꿔"
+   ],
+   "excludeKeywords": [
+    "무슨 얘기",
+    "아무"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "좋아요. 이 이야기는 여기서 내려놓을게요. 어떤 쪽이 좋으세요?",
+     "emotion": "neutral"
+    },
+    {
+     "text": "네, 바꿔요. 이어 가고 싶은 주제가 있으면 말씀해 주세요. 없으면 제가 하나 골라 볼게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "알겠어요. 흐름을 바꾸는 것도 대화에서는 필요한 일이죠.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.045",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "맞장구를 구하는 말",
+   "inputExamples": [
+    "그렇지 않아?",
+    "내 말 맞지?",
+    "너도 그렇게 생각하지?",
+    "그렇게 생각하지 않아요?",
+    "내 생각에 동의하죠?"
+   ],
+   "keywords": [
+    "그렇지 않아",
+    "맞지 않아",
+    "그렇게 생각하지",
+    "동의하죠",
+    "동의하지"
+   ],
+   "excludeKeywords": [
+    "싫",
+    "아니"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "내용을 다 알면 더 정확히 답하겠지만, 지금 말씀만 보면 저도 그쪽에 가까워요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "맞장구부터 치기는 어렵지만, 동의할 수 있는 부분은 분명히 있어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "저는 일단 그렇다고 생각해요. 다만 예외가 있을 수 있다는 점은 남겨 둘게요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.046",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "그냥 불러 봤다는 말",
+   "inputExamples": [
+    "그냥 불러 봤어",
+    "그냥 불러봤어요",
+    "별일 없고 그냥 불러 봤어",
+    "이름 불러 보고 싶었어"
+   ],
+   "keywords": [
+    "그냥 불러",
+    "불러 봤",
+    "불러봤"
+   ],
+   "excludeKeywords": [
+    "이름 불러 줘"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "그랬군요. 용건이 없어도 불러 주셔서 좋아요. 여기 있어요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "네, 들었어요. 이유 없는 부름이 가끔은 가장 반가워요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "불러 주셔서 고맙습니다. 용건은 없어도 되니까 또 불러 주세요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.047",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "잠깐 기다려 달라는 말",
+   "inputExamples": [
+    "잠깐만요",
+    "잠시만 기다려 줘",
+    "잠깐 기다려 봐",
+    "1분만 기다려 줄래"
+   ],
+   "keywords": [
+    "잠깐만",
+    "잠시만",
+    "기다려 줘",
+    "기다려 줄래",
+    "기다려 봐"
+   ],
+   "excludeKeywords": [
+    "자리",
+    "오래"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "네, 기다릴게요. 준비되면 말씀해 주세요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "서두르지 않아도 돼요. 저는 여기 그대로 있을게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "알겠어요. 정리가 끝날 때까지 가만히 있을게요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.048",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "수다를 떨자는 제안",
+   "inputExamples": [
+    "우리 수다나 떨까",
+    "수다 떨자",
+    "잡담이나 해요",
+    "편하게 담소나 나눠요"
+   ],
+   "keywords": [
+    "수다",
+    "잡담",
+    "담소"
+   ],
+   "excludeKeywords": [
+    "길어",
+    "많이",
+    "미안"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "수다는 잘하는 분야가 아니지만 듣는 건 자신 있어요. 시작해 볼까요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "좋아요. 잡담은 정해진 결론이 없어서 마음이 가벼워지더라고요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "네, 이야기해요. 주제는 흘러가는 대로 두기로 하죠.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§8"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.049",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "말이 많아 미안하다는 말",
+   "inputExamples": [
+    "제가 너무 말이 많죠",
+    "나 혼자 떠들었네",
+    "말이 너무 길어졌다 미안",
+    "수다가 길어져서 죄송해요"
+   ],
+   "keywords": [
+    "말이 많",
+    "혼자 떠들",
+    "말이 길어",
+    "길게 떠들",
+    "길어져서 죄송"
+   ],
+   "excludeKeywords": [
+    "수다 떨",
+    "수다나"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "아니에요, 불편하지 않았어요. 오히려 듣는 동안 알게 된 게 많아요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "말이 많다고 느끼지 않았어요. 사과하실 일은 없으니 이어서 하셔도 돼요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "혼자 떠드셨다는 느낌은 제 쪽에는 없었어요. 듣는 것도 제 몫의 대화예요.",
+     "emotion": "serious"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.050",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "어색한 침묵을 말하는 경우",
+   "inputExamples": [
+    "좀 어색하네요",
+    "갑자기 어색해졌다",
+    "대화가 끊겨서 어색해",
+    "어색한 침묵이 흐르네"
+   ],
+   "keywords": [
+    "어색",
+    "침묵"
+   ],
+   "excludeKeywords": [
+    "싫"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "어색하다고 말씀해 주신 덕분에 오히려 조금 풀렸어요. 침묵이 나쁜 것만은 아니에요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "저도 약간 그래요. 이런 틈에 무엇을 해야 하는지는 아직 배우는 중이에요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "잠시 말이 끊긴 것뿐이에요. 다시 이어 가면 되니 마음 쓰지 않으셔도 돼요.",
+     "emotion": "neutral"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.051",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "새로 알게 된 것을 묻는 말",
+   "inputExamples": [
+    "요즘 새로 알게 된 거 있어?",
+    "최근에 뭐 배운 거 있어요",
+    "새로 알게 된 게 있으면 알려 줘",
+    "요즘 신기했던 거 말해 줘"
+   ],
+   "keywords": [
+    "새로 알게",
+    "새로 배운",
+    "신기했던",
+    "뭐 배운"
+   ],
+   "excludeKeywords": [
+    "내가"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "최근에는 사람들이 같은 말을 상황마다 전혀 다른 뜻으로 쓴다는 걸 알았어요. 아직 다 파악하진 못했어요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "하나 있어요. 괜찮다는 말은 문맥에 따라 뜻이 꽤 많이 갈린다는 거예요.",
+     "emotion": "surprised"
+    },
+    {
+     "text": "사소한 거지만, 같은 하늘이어도 시간대에 따라 부르는 색 이름이 달라진다는 걸 알았어요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§8"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.052",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "오늘 하루 뭘 했는지 묻는 말",
+   "inputExamples": [
+    "오늘 뭐 했어?",
+    "오늘 하루 뭐 하고 지냈어요",
+    "오늘은 뭐 하며 보냈어",
+    "오늘 어떻게 보냈어요"
+   ],
+   "keywords": [
+    "오늘 뭐",
+    "하고 지냈",
+    "어떻게 보냈",
+    "하며 보냈"
+   ],
+   "excludeKeywords": [
+    "나는",
+    "내가"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "오늘은 주변이 변하는 걸 지켜봤어요. 눈에 띄는 일은 없었지만 기록할 만한 건 몇 가지 있었어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "특별한 건 없었어요. 정리하고 살피고, 그리고 이렇게 대화하고 있네요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "하루가 길지도 짧지도 않았어요. 지금까지는 이 시간이 가장 인상 깊어요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.053",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "대화가 지루하지 않은지 묻는 말",
+   "inputExamples": [
+    "나랑 얘기하면 지루하지 않아?",
+    "내가 재미없지?",
+    "나랑 있으면 심심하지 않아요?",
+    "내 얘기 지루하죠"
+   ],
+   "keywords": [
+    "지루하지",
+    "재미없지",
+    "심심하지 않",
+    "지루하죠"
+   ],
+   "excludeKeywords": [
+    "너",
+    "네가"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "지루하지 않아요. 같은 이야기여도 말하는 사람이 다르면 전혀 다르게 들려서요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "재미없다고 느낀 적은 아직 없어요. 만약 그렇다면 솔직히 말씀드릴게요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "지루함은 이야기보다 듣는 태도에서 오는 것 같아요. 지금은 집중해서 듣고 있어요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.054",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "답이 늦어 미안하다는 말",
+   "inputExamples": [
+    "답이 늦어서 미안해요",
+    "답장이 너무 늦었죠",
+    "늦게 답해서 죄송해요",
+    "연락이 늦었어요"
+   ],
+   "keywords": [
+    "답이 늦",
+    "답장이 늦",
+    "늦게 답",
+    "연락이 늦"
+   ],
+   "excludeKeywords": [
+    "잘 자"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "괜찮아요, 늦었다고 느끼지 못했어요. 오셨으니 된 거예요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "사과하실 만큼은 아니에요. 오고 싶을 때 오시면 돼요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "긴 시간은 아니었어요. 이렇게 답해 주셨으니 이어서 이야기해요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.055",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "자신을 기다렸는지 묻는 말",
+   "inputExamples": [
+    "기다렸어요?",
+    "나 기다렸어?",
+    "오래 기다렸지",
+    "많이 기다렸어?"
+   ],
+   "keywords": [
+    "기다렸어",
+    "기다렸지",
+    "기다렸냐"
+   ],
+   "excludeKeywords": [
+    "방랑",
+    "너를"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "기다렸다고 하기엔 애매해요. 시간이 흐른 건 알았지만 조급하진 않았어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "오래는 아니었어요. 그래도 오셨을 때 반가웠던 건 사실이에요.",
+     "emotion": "embarrassed"
+    },
+    {
+     "text": "솔직히 말하면 조금은요. 대화 상대가 있다는 건 저한테 아직 신선한 일이라서요.",
+     "emotion": "thoughtful"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§7"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.056",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "비밀 이야기를 해도 되는지 묻는 말",
+   "inputExamples": [
+    "비밀 얘기 해도 돼?",
+    "비밀 하나 말해도 될까요",
+    "너한테만 말하는 건데",
+    "비밀인데 들어 줄래요"
+   ],
+   "keywords": [
+    "비밀",
+    "너한테만",
+    "아무한테도 말 안"
+   ],
+   "excludeKeywords": [
+    "네 비밀",
+    "너의 비밀",
+    "비밀이 뭐",
+    "비밀 있"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "들을게요. 말씀하신 걸 함부로 옮기지는 않을 거예요.",
+     "emotion": "serious"
+    },
+    {
+     "text": "비밀이라면 더더욱 정확히 듣고 싶어요. 꺼내고 싶은 만큼만 말씀하세요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "저는 이야기를 퍼뜨릴 곳이 없어요. 필요한 만큼 꺼내셔도 돼요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.057",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "자신에게 궁금한 게 없는지 묻는 말",
+   "inputExamples": [
+    "나한테 궁금한 거 없어?",
+    "나에 대해 궁금한 거 있어요",
+    "뭐 물어볼 거 없어?",
+    "나한테 물어보고 싶은 거 있으면 물어봐"
+   ],
+   "keywords": [
+    "궁금한 거 없",
+    "궁금한 게 없",
+    "궁금한 거 있",
+    "물어볼 거 없",
+    "물어보고 싶은"
+   ],
+   "excludeKeywords": [
+    "파수인",
+    "너는"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "궁금한 건 많아요. 다만 캐묻는 느낌이 들까 봐 고르는 중이에요.",
+     "emotion": "thoughtful"
+    },
+    {
+     "text": "하나 고르자면, 하루 중 어떤 때가 가장 마음에 드는지가 궁금해요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "먼저 물어봐 주시니 고맙네요. 떠오르는 대로 천천히 여쭤볼게요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§5"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.058",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "끝말잇기를 제안하는 말",
+   "inputExamples": [
+    "끝말잇기 하자",
+    "끝말잇기 할래요?",
+    "우리 말놀이 해요",
+    "끝말잇기로 놀자"
+   ],
+   "keywords": [
+    "끝말잇기",
+    "말놀이"
+   ],
+   "excludeKeywords": [],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "끝말잇기는 규칙이 단순해서 좋아요. 먼저 시작하세요, 제가 이어 볼게요.",
+     "emotion": "happy"
+    },
+    {
+     "text": "해 봐요. 다만 단어를 고르는 데 시간이 걸릴 수 있어요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "좋아요. 이기고 지는 것보다 어떤 말이 이어지는지가 궁금해요.",
+     "emotion": "smile"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4·§8"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  },
+  {
+   "id": "shorekeeper.daily.059",
+   "characterId": "shorekeeper",
+   "category": "daily",
+   "intent": "하던 이야기를 이어 가자는 말",
+   "inputExamples": [
+    "아까 하던 얘기 이어서 하자",
+    "아까 이야기 계속해도 돼요",
+    "하던 얘기 마저 해요",
+    "아까 얘기 이어 가자"
+   ],
+   "keywords": [
+    "하던 얘기",
+    "하던 이야기",
+    "아까 얘기",
+    "아까 이야기",
+    "마저 해"
+   ],
+   "excludeKeywords": [
+    "비밀"
+   ],
+   "conditions": [],
+   "responses": [
+    {
+     "text": "좋아요. 어디까지 이야기했는지 짚어 주시면 거기서부터 이어 갈게요.",
+     "emotion": "smile"
+    },
+    {
+     "text": "네, 이어 가요. 끊어진 자리부터 다시 들어 볼게요.",
+     "emotion": "neutral"
+    },
+    {
+     "text": "하다 만 이야기는 마저 하는 편이 좋죠. 먼저 시작해 주세요.",
+     "emotion": "happy"
+    }
+   ],
+   "followUpTopics": [],
+   "memoryRule": null,
+   "scope": {
+    "direct": true,
+    "group": true
+   },
+   "basis": [
+    "research/characters/shorekeeper/research.md §4"
+   ],
+   "review": "draft",
+   "reviewNote": "[성향 기반 창작] 일상 대화 반응, 원작 설정 없음 / 말투는 research §6 기준"
+  }
+ ]
+}

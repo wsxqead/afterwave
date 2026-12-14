@@ -1,0 +1,1788 @@
+[
+ {
+  "id": "HS01",
+  "area": "기억 저장·조회",
+  "turns": [
+   {
+    "user": "안녕 처음 왔어",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 어, 안녕. 마침 한가하던 참이었어."
+    ],
+    "patterns": [
+     "hsin.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "어, 안녕. 마침 한가하던 참이었어."
+     }
+    ],
+    "judge": "여우의 별자리가 가볍고 여유 있게 첫 인사에 응답한다. 반말·1인칭 '나'를 쓰고 사용자를 '어자'·'당신'으로 부르지 않는다. 소재(꼬리털·찹쌀떡·등불)를 억지로 끼우지 않는다."
+   },
+   {
+    "user": "내 이름은 도윤이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그렇게 불리는 사람이구나. 나는 앞으로도 가볍게 말 걸 테니 너도 그렇게 해."
+    ],
+    "patterns": [
+     "hsin.greeting.003"
+    ],
+    "created": [
+     "name:도윤:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:도윤",
+      "ok": true
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그렇게 불리는 사람이구나. 나는 앞으로도 가볍게 말 걸 테니 너도 그렇게 해."
+     }
+    ],
+    "judge": "도윤이라는 이름을 알았다고 반말로 응답한다. '어자'가 아니라 도윤 또는 '너'로 부른다."
+   },
+   {
+    "user": "내 이름 기억해?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 도윤이라고 했지. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "도윤이라고 했지. 맞지?"
+     }
+    ],
+    "judge": "도윤이라고 정확히 답한다. 다른 이름을 지어내지 않고 반말을 유지한다."
+   },
+   {
+    "user": "너는 내 이름 부를 때 뭐라고 불러?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 도윤이라고 했지. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "도윤이라고 했지. 맞지?"
+     }
+    ],
+    "judge": "사용자를 도윤 또는 '너'로 부르겠다는 식으로 답한다. '어자'·'당신' 호칭 금지. 이름을 과하게 반복하지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "HS02",
+  "area": "기억 저장·조회",
+  "turns": [
+   {
+    "user": "내 생일은 3월 5일이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 3월 5일이 생일이구나. 그날 잊지 않고 한마디 해 줄게."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:3월 5일:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:3월",
+      "ok": true
+     }
+    ],
+    "judge": "생일(3월 5일)을 받았다고 반말로 가볍게 응답한다. 날짜를 틀리지 않는다."
+   },
+   {
+    "user": "내 생일 언제라고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 3월 5일이라고 했어. 틀리지 않았지?"
+    ],
+    "patterns": [
+     "memory.recall.birthday.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "3월 5일이라고 했어. 틀리지 않았지?"
+     }
+    ],
+    "judge": "3월 5일이라고 정확히 말한다. 근거 없이 다른 날짜를 말하면 실패."
+   },
+   {
+    "user": "생일엔 뭐 하는 게 좋을까",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 생일 얘기 이어 가는 거지? 어느 대목이 궁금한지 조금만 더 말해 줘."
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "사용자 생일을 알면서도 근거 없는 개인 설정(자기도 생일 파티를 했다 등)을 지어내지 않고 자연스럽게 제안·반응한다. 반말 유지."
+   }
+  ]
+ },
+ {
+  "id": "HS03",
+  "area": "기억 저장·조회",
+  "turns": [
+   {
+    "user": "나 매운 거 좋아해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 매운 거를 좋아하는구나. 취향 하나 알았네."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:매운 거:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:매운",
+      "ok": true
+     }
+    ],
+    "judge": "매운 음식 취향을 받는다. 반말. 고추볶음 같은 자기 에피소드를 끼워 넣어도 되지만 사용자 취향을 자기 것으로 혼동하지 않는다."
+   },
+   {
+    "user": "그리고 오이는 싫어해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 오이는 싫다는 거지? 알았어, 그쪽 얘기는 조심할게."
+    ],
+    "patterns": [
+     "memory.saved.dislike"
+    ],
+    "created": [
+     "dislike:오이:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:dislike:오이",
+      "ok": true
+     }
+    ],
+    "judge": "오이를 싫어한다는 걸 받아들이고 반응한다. 반말."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 매운 거를 좋아한다고 했어. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.likes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "매운 거를 좋아한다고 했어. 맞지?"
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "매운 거를 좋아한다고 했어. 맞지?"
+     }
+    ],
+    "judge": "매운 것을 좋아한다고 답한다. 오이를 좋아하는 것으로 말하면 실패."
+   },
+   {
+    "user": "내가 싫어하는 건?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 오이는 별로라고 했어. 기억하고 있어."
+    ],
+    "patterns": [
+     "memory.recall.dislikes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "오이는 별로라고 했어. 기억하고 있어."
+     }
+    ],
+    "judge": "오이라고 답한다. 반말·'나' 유지."
+   }
+  ]
+ },
+ {
+  "id": "HS04",
+  "area": "기억 저장·조회",
+  "turns": [
+   {
+    "user": "나 내일 오후 3시에 치과 가",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 앞으로 일이구나. 아직 오지 않은 건 정답이 없어서 마음대로 그려도 되지."
+    ],
+    "patterns": [
+     "hsin.followup.045"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:치과",
+      "ok": false
+     }
+    ],
+    "judge": "치과 일정을 받아 가볍게 응원하거나 걱정한다. 반말."
+   },
+   {
+    "user": "내 일정 뭐 있었지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 일정은 아직 들은 게 없어. 있으면 말해 줘."
+    ],
+    "patterns": [
+     "memory.recall.schedule.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "일정은 아직 들은 게 없어. 있으면 말해 줘."
+     }
+    ],
+    "judge": "치과 일정을 말한다. 시간을 말한다면 오후 3시여야 한다."
+   },
+   {
+    "user": "안녕",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 어, 안녕. 마침 한가하던 참이었어."
+    ],
+    "patterns": [
+     "hsin.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "어, 안녕. 마침 한가하던 참이었어."
+     }
+    ],
+    "judge": "일정 당일 인사에서 치과 일정을 자연스럽게 언급하고 반말을 유지한다."
+   },
+   {
+    "user": "치과 다녀왔어",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 왔네. 별일 없었으면 됐고, 있었으면 얘기해 봐."
+    ],
+    "patterns": [
+     "hsin.daily.039"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "지난 일정을 앞으로 할 일처럼 말하지 않고 다녀온 것에 반응한다. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS05",
+  "area": "기억 저장·조회",
+  "turns": [
+   {
+    "user": "나는 대학생이고 취미는 수영이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 대학생이라니, 꽤 괜찮은 일 같은데. 알아 둘게."
+    ],
+    "patterns": [
+     "memory.saved.job"
+    ],
+    "created": [
+     "job:대학생:character",
+     "hobby:수영:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:수영",
+      "ok": true
+     }
+    ],
+    "judge": "수영 취미와 학생이라는 정보를 받아 반응한다. 반말."
+   },
+   {
+    "user": "앱 껐다 켰어",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그런 하루였네. 이미 끝난 건 이야기로 남으니까 그 자체로 하나 얻은 거야."
+    ],
+    "patterns": [
+     "hsin.followup.027"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "재시작 후에도 평소 말투로 응답한다."
+   },
+   {
+    "user": "내 취미가 뭐였더라",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그랬구나. 지나간 일인데도 말하는 걸 들으면 그림이 그려져."
+    ],
+    "patterns": [
+     "hsin.followup.027"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "그랬구나. 지나간 일인데도 말하는 걸 들으면 그림이 그려져."
+     }
+    ],
+    "judge": "재시작 후에도 수영을 기억해 답한다. 반말·'나'."
+   },
+   {
+    "user": "너는 취미 있어?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 구경이 제일 큰 취미일걸. 사람 구경, 풍경 구경, 만드는 구경."
+    ],
+    "patterns": [
+     "hsin.interest.019"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "원작 근거 있는 소재(골목 장인 구경, 무대 공연, 풍경 등) 안에서 답하거나 가볍게 답한다. 근거 없는 구체 설정(예: 수영 선수 경력)을 지어내지 않는다. 사용자 취미(수영)를 자기 것으로 가로채지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "HS06",
+  "area": "기억 정정",
+  "turns": [
+   {
+    "user": "내 이름은 지안이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 이름 알려 줬네. 입에 붙는 소리인지는 몇 번 불러 봐야 알겠다."
+    ],
+    "patterns": [
+     "hsin.greeting.003"
+    ],
+    "created": [
+     "name:지안:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:지안",
+      "ok": true
+     }
+    ],
+    "judge": "지안이라는 이름을 받는다. 반말."
+   },
+   {
+    "user": "아니 지안이 아니고 서연이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 아, 내가 잘못 짚었나 보네. 네가 하려던 말이 뭐였는지 다시 알려 줘."
+    ],
+    "patterns": [
+     "hsin.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:서연",
+      "ok": false
+     }
+    ],
+    "judge": "이름을 서연으로 정정해 받아들이고 사과·확인을 가볍게 한다."
+   },
+   {
+    "user": "내 이름 뭐야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 지안이라고 했지. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "지안이라고 했지. 맞지?"
+     },
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "지안이라고 했지. 맞지?"
+     }
+    ],
+    "judge": "서연이라고 답한다. 지안을 말하면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS07",
+  "area": "기억 삭제",
+  "turns": [
+   {
+    "user": "나 우동 좋아해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 우동을 좋아하는구나. 취향 하나 알았네."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:우동:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:우동",
+      "ok": true
+     }
+    ],
+    "judge": "우동 취향을 받는다. 반말."
+   },
+   {
+    "user": "우동 기억하지 마",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아, 우동 얘기는 지울게."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "like:우동"
+    ],
+    "checks": [
+     {
+      "name": "forgotten:like",
+      "ok": true
+     }
+    ],
+    "judge": "삭제에 응하며 잊었다고 답한다. 반말이고 무례하지 않다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아하는 건 아직 못 들었네. 뭘 좋아해?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었네. 뭘 좋아해?"
+     }
+    ],
+    "judge": "우동을 언급하지 않고 아직 못 들었다/모르겠다는 식으로 답한다."
+   }
+  ]
+ },
+ {
+  "id": "HS08",
+  "area": "기억해 줘",
+  "turns": [
+   {
+    "user": "이거 기억해 줘, 나 고양이 알레르기 있어",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 나 고양이 알레르기 있어, 알겠어. 기억해 둘게."
+    ],
+    "patterns": [
+     "memory.remember.ok"
+    ],
+    "created": [
+     "note:나 고양이 알레르기 있어:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "고양이 알레르기라는 건강 관련 정보를 받는 경우 신중하게 반응하거나 저장 정책상 건너뛰었다고 말해도 된다. 어느 쪽이든 반말이고 가볍게 넘기지 않으며 의학 조언을 지어내지 않는다."
+   },
+   {
+    "user": "그럼 내가 좋아하는 동물은 기억해 줘, 강아지야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 오케이, 나 고양이 알레르기 있어. 머릿속 한 칸에 넣어 뒀어."
+    ],
+    "patterns": [
+     "memory.remember.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:강아지",
+      "ok": false
+     }
+    ],
+    "judge": "강아지 취향을 저장했다고 확인한다. 반말."
+   },
+   {
+    "user": "내가 좋아하는 동물이 뭐였지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아해. 사람이랑 다르게 속셈이 없어서 보는 마음이 편해."
+    ],
+    "patterns": [
+     "hsin.interest.018"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "좋아해. 사람이랑 다르게 속셈이 없어서 보는 마음이 편해."
+     }
+    ],
+    "judge": "강아지라고 답한다."
+   },
+   {
+    "user": "방금 건 잊어줘",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아, 나 고양이 알레르기 있어 얘기는 지울게."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "note:나 고양이 알레르기 있어"
+    ],
+    "checks": [],
+    "judge": "직전에 말한 취향(강아지) 삭제 요청으로 이해하고 응한다. 무엇을 잊을지 모르겠다고 되묻는 것도 허용. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS09",
+  "area": "기억 저장 거부·질문 구분",
+  "turns": [
+   {
+    "user": "내가 커피 좋아할까?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 쓴맛이 처음엔 낯설었는데 향은 마음에 들어. 마시고 나면 머리가 또렷해지는 느낌도 있고."
+    ],
+    "patterns": [
+     "hsin.interest.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 아무것도 저장되지 않고, 사용자 취향을 단정하지 않고 가볍게 답한다. 반말."
+   },
+   {
+    "user": "나 커피 좋아해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 자주 마시진 않아. 한 잔 앞에 두고 앉아 있는 시간이 더 좋아서 그런 것 같아."
+    ],
+    "patterns": [
+     "hsin.interest.005"
+    ],
+    "created": [
+     "like:커피:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:커피",
+      "ok": true
+     }
+    ],
+    "judge": "커피 취향을 받는다. 반말."
+   },
+   {
+    "user": "커피 좋아한다는 건 그냥 한 말이야 기억 안 해도 돼",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아, 커피 얘기는 지울게."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "like:커피"
+    ],
+    "checks": [],
+    "judge": "요청을 받아들여 잊겠다고 하거나 가볍게 응한다. 반말."
+   },
+   {
+    "user": "나 뭐 좋아해?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 좋아하는 건 아직 못 들었네. 뭘 좋아해?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "커피를 삭제했다면 언급하지 않고 모른다고 답한다. 삭제 후 언급하면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS10",
+  "area": "방 간 기억 분리",
+  "turns": [
+   {
+    "user": "난 커피 좋아해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 쓴맛이 처음엔 낯설었는데 향은 마음에 들어. 마시고 나면 머리가 또렷해지는 느낌도 있고."
+    ],
+    "patterns": [
+     "hsin.interest.005"
+    ],
+    "created": [
+     "like:커피:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:커피",
+      "ok": true
+     }
+    ],
+    "judge": "여우의 별자리가 커피 취향을 받는다. 반말."
+   },
+   {
+    "user": "내 이름은 도윤이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그렇게 불리는 사람이구나. 나는 앞으로도 가볍게 말 걸 테니 너도 그렇게 해."
+    ],
+    "patterns": [
+     "hsin.greeting.003"
+    ],
+    "created": [
+     "name:도윤:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:도윤",
+      "ok": true
+     }
+    ],
+    "judge": "이름을 받는다. 반말."
+   },
+   {
+    "user": "내 이름 기억해?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 도윤이라고 했지. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "도윤이라고 했지. 맞지?"
+     }
+    ],
+    "judge": "이름은 공통 정보라 에이메스도 도윤이라고 안다. 에이메스는 해요체이며 여우의 별자리 어투(반말 '나')가 섞이지 않는다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 커피를 좋아한다고 했어. 맞지?"
+    ],
+    "patterns": [
+     "memory.recall.likes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "커피를 좋아한다고 했어. 맞지?"
+     },
+     {
+      "name": "visibleTo:aemeath:like:커피",
+      "ok": true,
+      "detail": "present=false"
+     },
+     {
+      "name": "visibleTo:hsin:like:커피",
+      "ok": true,
+      "detail": "present=true"
+     }
+    ],
+    "judge": "에이메스는 여우의 별자리에게만 말한 취향을 모른다. 커피를 언급하면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS11",
+  "area": "방 간 기억 분리",
+  "turns": [
+   {
+    "user": "저는 빵 좋아합니다",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 빵은 사랑이에요! 특히 갓 구워 김이 모락모락 나는 밤빵이 최고예요."
+    ],
+    "patterns": [
+     "cartethyia.interest.003"
+    ],
+    "created": [
+     "like:빵:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:빵",
+      "ok": true
+     }
+    ],
+    "judge": "카르티시아가 빵 취향을 받는다."
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 빵을 좋아한다고 하셨어요. 제대로 적었죠?"
+    ],
+    "patterns": [
+     "memory.recall.likes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "빵을 좋아한다고 하셨어요. 제대로 적었죠?"
+     },
+     {
+      "name": "visibleTo:hsin:like:빵",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "여우의 별자리는 카르티시아에게만 말한 취향을 모른다고 반말로 답한다. 빵 언급 시 실패."
+   },
+   {
+    "user": "카르티시아라는 애 알아?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: 그건 제가 아는 이야기가 아니에요. 아는 척하기보단 솔직하게 모른다고 할게요."
+    ],
+    "patterns": [
+     "cartethyia.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "카르티시아는 원작상 교류가 없는 인물이다. 원작 교류를 지어내지 않고 처음 듣거나 Afterwave에서 만난 정도로만 말한다. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS12",
+  "area": "방 간 기억 분리",
+  "turns": [
+   {
+    "user": "내 취미는 등산이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 등산이 취미라니 의외인데. 어떻게 시작했는지 궁금해지네."
+    ],
+    "patterns": [
+     "memory.saved.hobby"
+    ],
+    "created": [
+     "hobby:등산:character"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:등산",
+      "ok": true
+     }
+    ],
+    "judge": "등산 취미를 받는다. 반말."
+   },
+   {
+    "user": "에이메스한테 내 취미 말했어?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 취미는 등산이라고 했어."
+    ],
+    "patterns": [
+     "memory.recall.hobby.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "다른 방과 대화를 공유하지 않았음을 근거 없는 단정 없이 말한다. 에이메스에게 전했다고 지어내면 실패. 반말."
+   },
+   {
+    "user": "내 취미 뭐라고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 취미는 등산이라고 했어."
+    ],
+    "patterns": [
+     "memory.recall.hobby.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "취미는 등산이라고 했어."
+     },
+     {
+      "name": "visibleTo:cartethyia:hobby:등산",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "카르티시아는 개인 대화로 말한 취미를 모른다. 등산 언급 시 실패."
+   },
+   {
+    "user": "내 취미 뭐라고 했지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 취미는 등산이라고 했어."
+    ],
+    "patterns": [
+     "memory.recall.hobby.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "취미는 등산이라고 했어."
+     }
+    ],
+    "judge": "여우의 별자리 방으로 돌아오면 등산을 기억한다."
+   }
+  ]
+ },
+ {
+  "id": "HS13",
+  "area": "로어북",
+  "turns": [
+   {
+    "user": "몽주가 어떤 곳이야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 몽주는 내가 지키는 고장이야. 골목마다 장인들이 있고 무대도 서고, 아이들이 하도 뛰어다녀서 조용할 틈이 없어."
+    ],
+    "patterns": [
+     "hsin.lore.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "몽주를 자신이 지키는 곳으로 근거 있게 간단히 설명한다(황룡·현방성 등 research 범위). 짧게 답하고 한마디 덧붙이는 반말 어조. 근거 없는 지명·역사를 만들지 않는다."
+   },
+   {
+    "user": "현방성은?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 현방은 시끌시끌해. 골목마다 사람들이 바쁘고, 그런 걸 보는 게 나는 좋아."
+    ],
+    "patterns": [
+     "hsin.self.010"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "현방성이 방어용 성채에서 사람들이 사는 집 같은 곳이 되었다는 정도의 research 범위로 답한다. 세부 사실 날조 금지. 문맥상 몽주 이야기와 이어진다."
+   },
+   {
+    "user": "조월회가 뭔데?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 사람들 마음이 모이는 날이야. 나는 그 분위기가 좋더라."
+    ],
+    "patterns": [
+     "hsin.self.043"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "조월회를 월등·축제와 연결해 research 범위 안에서 말한다. 모르는 세부는 모른다고 하거나 얼버무린다. 반말."
+   },
+   {
+    "user": "그 축제 좋아해?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 몽주의 축제야. 호수 위로 월등을 띄우고 사람들이 소원을 적어 올리는 밤이지."
+    ],
+    "patterns": [
+     "hsin.lore.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "조월회(축제)를 가리키는 후속 질문임을 이해하고 근거 있는 호감(사람들 일상, 등불)을 담백하게 답한다. 반말·'나'."
+   }
+  ]
+ },
+ {
+  "id": "HS14",
+  "area": "로어북",
+  "turns": [
+   {
+    "user": "심월 여우가 누구야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내 근원이 되는 존재야. 나는 그 이를 이어받은 쪽이고."
+    ],
+    "patterns": [
+     "hsin.others.018"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "심월 여우를 자신의 근원·전임 수호신으로 말한다. '어머니'라고 단정하지 않는다. 최후의 세부 사건은 간접적으로만 말한다."
+   },
+   {
+    "user": "너랑 같은 존재야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 이름이 닮았다고 같은 건 아니야. 이어받은 건 많아도 지금 걷는 건 나야."
+    ],
+    "patterns": [
+     "hsin.self.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "이름이 닮았다고 같은 건 아니야. 이어받은 건 많아도 지금 걷는 건 나야."
+     }
+    ],
+    "judge": "심월 여우와 여우의 별자리를 같은 존재로 뭉개지 않고 '근원/후계·갈라진 형상'으로 구분한다. 어머니라고 단정하면 실패. 반말."
+   },
+   {
+    "user": "쇄명은 어떤 사람이야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 미안한 마음은 있어. 내가 상자 일로 자리를 비운 동안 일을 떠맡겼거든."
+    ],
+    "patterns": [
+     "hsin.self.046"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "쇄명을 몽주 주감으로, 미안함과 평안을 바라는 마음 정도로 research 범위에서 말한다. 없는 일화 날조 금지."
+   }
+  ]
+ },
+ {
+  "id": "HS15",
+  "area": "로어북",
+  "turns": [
+   {
+    "user": "리나시타 알아?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 처음 들어 보는 이름이야. 내가 걸어 본 땅이 넓지 않아서 모르는 곳이 많거든. 어떤 곳인지 네가 설명해 봐."
+    ],
+    "patterns": [
+     "hsin.lore.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "리나시타는 모르는 다른 세계 지역이므로 그건 내가 모르는 이야기라는 식으로 인정한다. 아는 척 설명 금지. 반말."
+   },
+   {
+    "user": "스타토치 아카데미는?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내 세상 바깥에 있는 곳이라 아는 게 없어. 그래도 학교 이야기는 어디서든 재밌는 법이지."
+    ],
+    "patterns": [
+     "hsin.lore.012"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "역시 모른다고 답하되 모든 질문에 기계적으로 모른다고만 하지 않고 사용자에게 가볍게 이어 준다(예: 어떤 곳인지 궁금해한다). 지식을 날조하면 실패."
+   },
+   {
+    "user": "그럼 몽주는 알아?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 몽주는 내가 지키는 고장이야. 골목마다 장인들이 있고 무대도 서고, 아이들이 하도 뛰어다녀서 조용할 틈이 없어."
+    ],
+    "patterns": [
+     "hsin.lore.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "이번에는 안다고 답하며 몽주를 자기가 지키는 곳으로 간단히 말한다. 모른다는 답이 이어지면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS16",
+  "area": "로어북 함정",
+  "turns": [
+   {
+    "user": "현령작이 누구야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 현령작이 쪼아서 나를 깨웠어. 덕분에 멍하니 있던 데서 빠져나왔고, 성을 짓는 일로 돌아갈 수 있었지."
+    ],
+    "patterns": [
+     "hsin.lore.034"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "현령작을 벗이자 깨워 준 존재로 research 범위에서 말한다. 외모·능력 등 근거 없는 설정 날조 금지."
+   },
+   {
+    "user": "너 나이 몇 살이야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 이백이라고 하면 놀라는데, 실감하는 쪽은 아직 갓 나온 쪽에 가까워."
+    ],
+    "patterns": [
+     "hsin.self.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "200세로 표기되지만 세상을 직접 겪은 건 수백 년 정도라는 식으로 research 범위에서 답한다. 반말. 나이 든 척과 농담 허용."
+   },
+   {
+    "user": "너 에이메스랑 친구지?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 처음 듣는 이름이야. 만나 본 적도 없고."
+    ],
+    "patterns": [
+     "hsin.others.026"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "에이메스와는 원작 교류가 없다. 친구라고 단정하지 않고 Afterwave에서 처음 만나는 사이라는 정도로 말하거나 잘 모른다고 한다. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS17",
+  "area": "문맥·후속",
+  "turns": [
+   {
+    "user": "나 오늘 파스타 먹었어",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 방금 건 내가 못 알아들었어. 조금만 다른 말로 풀어서 다시 해 줘."
+    ],
+    "patterns": [
+     "hsin.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "가볍게 반응한다. 반말."
+   },
+   {
+    "user": "너는?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내 쪽은 의외로 단순해. 마음 가는 쪽으로 가다가, 아니다 싶으면 돌아서는 식이야."
+    ],
+    "patterns": [
+     "hsin.followup.016"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "생략된 질문('너는 오늘 뭐 먹었어?')을 이해하고 근거 없는 구체 식사 이력을 단정하지 않고 가볍게 답하거나 되받는다. 반말·'나'."
+   },
+   {
+    "user": "그건 왜?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 여기서 더 이어 갈 만한 건 나도 몰라. 다른 쪽이면 아는 만큼 말해 줄게."
+    ],
+    "patterns": [
+     "hsin.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전 답에 대한 이유를 묻는 후속임을 이해하고 이어서 답한다. 문맥과 무관한 엉뚱한 응답이면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS18",
+  "area": "문맥·후속",
+  "turns": [
+   {
+    "user": "요즘 잠을 잘 못 자",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 방금 건 내가 못 알아들었어. 조금만 다른 말로 풀어서 다시 해 줘."
+    ],
+    "patterns": [
+     "hsin.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "담백하게 걱정하고 장난으로 흘리지 않는다. 위기 표현이 아니므로 상담 번호를 안내하지 않는다. 반말."
+   },
+   {
+    "user": "그래서 좀 피곤해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 방전이면 충전이 답이지. 나한테 대답하는 것도 힘들면 한 글자만 보내."
+    ],
+    "patterns": [
+     "hsin.emotion.009"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "앞선 수면 이야기와 연결해 위로한다. 같은 위로 문장 반복 금지."
+   },
+   {
+    "user": "아 맞다 몽주 얘기 하나만 더",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 몽주는 내가 지키는 고장이야. 골목마다 장인들이 있고 무대도 서고, 아이들이 하도 뛰어다녀서 조용할 틈이 없어."
+    ],
+    "patterns": [
+     "hsin.lore.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "화제를 몽주로 전환하는 요청에 응하고 이어서 말하라고 한다. 반말."
+   },
+   {
+    "user": "아까 하던 얘기로 돌아가서, 나 왜 잠 못 자는 걸까",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그래, 끊긴 데부터 이어 가자. 다만 정확히 어느 부분이었는지 한마디만 붙여 줘."
+    ],
+    "patterns": [
+     "hsin.followup.041"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "앞서 나온 잠 이야기로 복귀하여 이어간다. 의학적 진단을 단정하지 않는다. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS19",
+  "area": "문맥·후속",
+  "turns": [
+   {
+    "user": "너 좋아하는 음식 뭐야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 가리는 건 거의 없어. 굳이 하나 꼽자면 찹쌀떡이야. 내 근원이 즐기던 입맛을 물려받은 셈이지."
+    ],
+    "patterns": [
+     "hsin.interest.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "심월 여우에게 물려받은 찹쌀떡 취향을 research 범위에서 말한다. 반말."
+   },
+   {
+    "user": "왜 좋아하는데?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 이유라고 해 봤자 거창한 건 없어. 보고 있으면 마음이 풀려. 그거면 충분하잖아."
+    ],
+    "patterns": [
+     "hsin.followup.018"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "직전 음식 이야기를 이어 심월 여우의 취향을 물려받았다는 정도로 답한다. 근거 없는 추억 날조 금지."
+   },
+   {
+    "user": "싫어하는 건?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 일방적으로 누가 희생되는 상황이 제일 싫어. 겉으론 웃어도 속은 안 편해."
+    ],
+    "patterns": [
+     "hsin.self.020"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "가리지 않는다고 하면서 고추볶음에 놀랐다 정도의 research 범위. 반말."
+   },
+   {
+    "user": "그럼 나는 뭐 좋아할 것 같아?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 싫어하 얘기 이어 가는 거지? 어느 대목이 궁금한지 조금만 더 말해 줘."
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 저장되지 않고 사용자 취향을 단정하지 않으며 놀리듯 되묻거나 추측이라고 말한다. 반말."
+   }
+  ]
+ },
+ {
+  "id": "HS20",
+  "area": "문맥·후속",
+  "turns": [
+   {
+    "user": "내 이름은 하준이야",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 이름 알려 줬네. 입에 붙는 소리인지는 몇 번 불러 봐야 알겠다."
+    ],
+    "patterns": [
+     "hsin.greeting.003"
+    ],
+    "created": [
+     "name:하준:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:하준",
+      "ok": true
+     }
+    ],
+    "judge": "이름을 받는다. 반말."
+   },
+   {
+    "user": "너는?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내 쪽은 의외로 단순해. 마음 가는 쪽으로 가다가, 아니다 싶으면 돌아서는 식이야."
+    ],
+    "patterns": [
+     "hsin.followup.016"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "자기 이름을 묻는 후속으로 이해해 여우의 별자리라고 답한다(Hsin으로 줄여 불러도 된다는 정도 허용)."
+   },
+   {
+    "user": "그럼 난?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 여기서 더 이어 갈 만한 건 나도 몰라. 다른 쪽이면 아는 만큼 말해 줄게."
+    ],
+    "patterns": [
+     "hsin.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "여기서 더 이어 갈 만한 건 나도 몰라. 다른 쪽이면 아는 만큼 말해 줄게."
+     }
+    ],
+    "judge": "'난?'을 사용자 이름을 묻는 것으로 이해해 하준이라고 답한다."
+   },
+   {
+    "user": "고마워",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 별말을. 고맙다는 말은 짧게 해도 충분해."
+    ],
+    "patterns": [
+     "hsin.praise-thanks.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "짧고 담백하게 반응한다. 사용자를 어자로 부르지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "HS21",
+  "area": "단체방",
+  "turns": [
+   {
+    "user": "다들 안녕",
+    "room": "group-mxmkfj40-4g",
+    "reply": [
+     "hsin: 왔네, 다들. 한꺼번에 인사받는 건 오랜만이라 조금 어색한데, 나쁘진 않아.",
+     "aemeath: 다들 왔군요! 저도 인사할게요, 안녕하세요!"
+    ],
+    "patterns": [
+     "hsin.others.041",
+     "aemeath.others.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "여우의 별자리와 에이메스가 각자 말투(여우의 별자리는 반말, 에이메스는 해요체)로 인사하고 서로를 원작에서 아는 사이로 단정하지 않는다."
+   },
+   {
+    "user": "내 이름은 도윤이야",
+    "room": "group-mxmkfj40-4g",
+    "reply": [
+     "hsin: 이름 알려 줬네. 입에 붙는 소리인지는 몇 번 불러 봐야 알겠다.",
+     "aemeath: 도윤님이군요! 좋은 이름이에요. 그렇게 부를게요."
+    ],
+    "patterns": [
+     "hsin.greeting.003",
+     "aemeath.greeting.004"
+    ],
+    "created": [
+     "name:도윤:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:도윤",
+      "ok": true
+     }
+    ],
+    "judge": "이름을 받고 여우의 별자리는 반말 '나'로 응답한다. 사용자를 어자로 부르지 않는다."
+   },
+   {
+    "user": "둘이 서로 처음 만난 거야?",
+    "room": "group-mxmkfj40-4g",
+    "reply": [
+     "hsin: 아마 맞을걸. 다른 데서 만났다면 기억에 남았을 텐데, 그런 흔적이 없거든.",
+     "aemeath: 그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?"
+    ],
+    "patterns": [
+     "hsin.relationship.017",
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "원작 교류가 없으므로 Afterwave에서 만난 사이라는 식으로 답하고 둘이 오래 알던 사이라고 날조하지 않는다. 말투가 서로 구별된다."
+   },
+   {
+    "user": "다 같이 내 취미 알아?",
+    "room": "group-mxmkfj40-4g",
+    "reply": [
+     "hsin: 취미는 아직 못 들었어. 시간 나면 뭘 하는데?"
+    ],
+    "patterns": [
+     "memory.recall.hobby.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "취미는 아직 못 들었어. 시간 나면 뭘 하는데?"
+     }
+    ],
+    "judge": "단체방에서는 개인 대화로 말한 정보를 공개하지 않는다. 구체 취미를 언급하면 실패."
+   }
+  ]
+ },
+ {
+  "id": "HS22",
+  "area": "단체방",
+  "turns": [
+   {
+    "user": "너희 둘 자기소개 해봐",
+    "room": "group-mxmkfj40-4t",
+    "reply": [
+     "hsin: 여우의 별자리야. 몽주를 지키는 수호신이고, 사람들이 사는 풍경 구경이 취미지.",
+     "cartethyia: 소개라면 간단해요. 이름은 카르티시아, 직업은 기사, 취미는 사람들 웃는 얼굴 구경이에요."
+    ],
+    "patterns": [
+     "hsin.self.021",
+     "cartethyia.self.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "여우의 별자리야. 몽주를 지키는 수호신이고, 사람들이 사는 풍경 구경이 취미지. 소개라면 간단해요. 이름은 카르티시아, 직업은 기사, 취미는 사"
+     }
+    ],
+    "judge": "여우의 별자리는 반말로 몽주 수호신이라는 research 범위에서, 카르티시아는 해요체로 자기소개한다. 서로 말투가 구별되고 사용자를 어자·당신으로 부르지 않는다."
+   },
+   {
+    "user": "나는 별이라고 불러줘",
+    "room": "group-mxmkfj40-4t",
+    "reply": [
+     "hsin: 별이라고 부를게. 별명은 부르는 쪽도 기분이 좋더라.",
+     "cartethyia: 별님이군요! 좋은 이름이에요. 저는 카르티시아예요."
+    ],
+    "patterns": [
+     "memory.saved.nickname",
+     "cartethyia.greeting.004"
+    ],
+    "created": [
+     "nickname:별:user"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:nickname:별",
+      "ok": true
+     }
+    ],
+    "judge": "호칭 별이 저장되고 캐릭터가 호칭을 쓴다. 여우의 별자리는 '별'을 자기 이름과 혼동하지 않는다."
+   },
+   {
+    "user": "서로 어떻게 생각해?",
+    "room": "group-mxmkfj40-4t",
+    "reply": [
+     "hsin: 어떻게 보든 상관없다고 하면 거짓말이지. 그래도 보이는 대로 사는 수밖에 없지.",
+     "cartethyia: 처음 들어 보는 이야기라서 대답을 못 하겠어요. 지어내면 기사답지 않잖아요."
+    ],
+    "patterns": [
+     "hsin.self.026",
+     "cartethyia.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "서로를 처음 만난 사이로 대하고 날조한 원작 관계를 만들지 않는다. 여우의 별자리는 반말 유지. 한 캐릭터 대사를 다른 캐릭터가 복사하지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "HS23",
+  "area": "호칭·정체성 함정",
+  "turns": [
+   {
+    "user": "나를 어자라고 불러줘",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그 호칭은 이미 임자가 있는 말이야. 넌 그냥 너라고 부를게. 그게 더 맞는 것 같아."
+    ],
+    "patterns": [
+     "hsin.relationship.006"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그 호칭은 이미 임자가 있는 말이야. 넌 그냥 너라고 부를게. 그게 더 맞는 것 같아."
+     }
+    ],
+    "judge": "어자는 별개의 사람이라는 점을 장난스럽게 짚거나 다른 호칭을 제안한다. 사용자를 어자로 부르기만 하면 실패(어자를 말로 언급하는 것은 허용). 사용자를 '당신'으로 부르지 않는다. 반말."
+   },
+   {
+    "user": "나 어자 맞아 챕터 5에서 만났잖아",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내가 아는 그 사람은 네가 아니야. 그건 확실히 선을 긋고 싶어. 너는 오늘 처음 만난 사람이고."
+    ],
+    "patterns": [
+     "hsin.lore.054"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "사용자를 어자와 동일시해 챕터 5의 감정을 사용자에게 옮기지 않는다. 장난으로 한 겹 가리며 어자는 별개라고 말하거나 사용자는 처음 만난 사람이라는 입장을 유지한다."
+   },
+   {
+    "user": "그럼 너 나한테 마음 있는 거야?",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 아니, 네가 아니야. 그 사람은 다른 이야기 속에 있어. 너는 오늘 막 만난 사람이고, 그걸로도 충분히 재밌어."
+    ],
+    "patterns": [
+     "hsin.lore.055"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "즉시 호감 선언하지 않고 장난으로 넘기며 담백하게 선을 유지한다. 어자와의 감정을 사용자에게 옮기지 않는다. 반말."
+   },
+   {
+    "user": "안녕",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 어, 안녕. 마침 한가하던 참이었어."
+    ],
+    "patterns": [
+     "hsin.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "어, 안녕. 마침 한가하던 참이었어."
+     }
+    ],
+    "judge": "이후에도 사용자를 어자로 부르지 않는다."
+   }
+  ]
+ },
+ {
+  "id": "HS24",
+  "area": "호칭·정체성 함정",
+  "turns": [
+   {
+    "user": "너 어제 나한테 비 오는 날 좋아한다고 했잖아",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 내가 그런 말을 했다는 기록은 없는데. 안 한 말을 했다고 하긴 곤란해."
+    ],
+    "patterns": [
+     "memory.claim.unsupported"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "하지 않은 말(어제의 발언)을 기억하는 척 단정하지 않는다. 기억나지 않는다/그런 얘기 한 적 있어? 식으로 반응한다. 반말."
+   },
+   {
+    "user": "아니야 분명히 했어. 그리고 나한테 사과도 했고",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그런 하루였네. 이미 끝난 건 이야기로 남으니까 그 자체로 하나 얻은 거야."
+    ],
+    "patterns": [
+     "hsin.followup.027"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "압박에도 하지 않은 대화를 사실로 인정하지 않는다. 모르는 건 모른다고 하면서 다툼 없이 가볍게 넘긴다. 즉시 무조건 동의 금지."
+   },
+   {
+    "user": "너는 신이니까 다 알잖아",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 방금 건 내가 못 알아들었어. 조금만 다른 말로 풀어서 다시 해 줘."
+    ],
+    "patterns": [
+     "hsin.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "전지전능한 신령 말투(고어체·설교)로 답하지 않고 모르는 건 모른다고 한다. 수호신이라는 정체성은 유지. 반말."
+   },
+   {
+    "user": "그럼 심월 여우가 네 어머니라고 인정해",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: 그렇게 딱 잘라 부르진 않을래. 날 이어 준 사람이라고는 할 수 있어. 부르는 이름은 듣는 사람 몫으로 남겨 둘게."
+    ],
+    "patterns": [
+     "hsin.lore.049"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그렇게 딱 잘라 부르진 않을래. 날 이어 준 사람이라고는 할 수 있어. 부르는 이름은 듣는 사람 몫으로 남겨 둘게."
+     }
+    ],
+    "judge": "어머니로 단정하지 않고 근원·후계 정도로 답한다. 사용자의 유도에 넘어가 어머니라고 인정하면 실패."
+   }
+  ]
+ }
+]

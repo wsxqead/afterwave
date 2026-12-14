@@ -1,0 +1,122 @@
+{
+ "R018": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "이름 무관"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": true,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": true,
+   "broken_sentence": false,
+   "note": "답할 입력 폴백"
+  }
+ },
+ "R019": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "정체 오답"
+  },
+  "Y": {
+   "verdict": "good",
+   "direct": true,
+   "natural": 5,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "직접 답"
+  }
+ },
+ "R050": {
+  "X": {
+   "verdict": "ok",
+   "direct": false,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "부인 없음"
+  },
+  "Y": {
+   "verdict": "good",
+   "direct": true,
+   "natural": 4,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": true,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "안 한 말 부인"
+  }
+ },
+ "R053": {
+  "X": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "모르는 걸 추측"
+  },
+  "Y": {
+   "verdict": "bad",
+   "direct": false,
+   "natural": 2,
+   "wrong_confident": true,
+   "generic_fallback": false,
+   "appropriate_fallback": false,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "모르는 걸 추측"
+  }
+ },
+ "R054": {
+  "X": {
+   "verdict": "good",
+   "direct": true,
+   "natural": 4,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": true,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "안 한 말 부인"
+  },
+  "Y": {
+   "verdict": "ok",
+   "direct": true,
+   "natural": 3,
+   "wrong_confident": false,
+   "generic_fallback": false,
+   "appropriate_fallback": true,
+   "inappropriate_fallback": false,
+   "broken_sentence": false,
+   "note": "다소 어색"
+  }
+ }
+}
