@@ -1,52 +1,51 @@
 import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { ChevronRight } from 'lucide-react-native';
-import { colors, radius, touch } from '@/theme/tokens';
+import { Pressable, Text, View } from 'react-native';
+import { Check, ChevronRight } from 'lucide-react-native';
+import { fontSize, fontWeight, touch } from '@/theme/tokens';
+import { useStyles, useTheme, type Theme } from '@/theme/ThemeProvider';
 
 interface Props {
-  icon?: ReactNode;
   title: string;
   subtitle?: string;
+  icon?: ReactNode;
+  /** 오른쪽에 표시할 현재 값(문자열) */
+  value?: string;
   onPress?: () => void;
+  /** 직접 지정한 오른쪽 요소(스위치 등) */
   right?: ReactNode;
+  /** 선택 목록용 체크 표시 */
+  selected?: boolean;
+  danger?: boolean;
+  accessibilityRole?: 'button' | 'radio' | 'switch';
 }
 
-export function ListRow({ icon, title, subtitle, onPress, right }: Props) {
+/** 설정·선택 목록의 한 행 */
+export function ListRow({ title, subtitle, icon, value, onPress, right, selected, danger, accessibilityRole }: Props) {
+  const { c } = useTheme();
+  const s = useStyles(styles);
   return (
     <Pressable
       disabled={!onPress}
-      accessibilityRole={onPress ? 'button' : undefined}
+      accessibilityRole={onPress ? (accessibilityRole ?? 'button') : undefined}
+      accessibilityState={selected !== undefined ? { selected } : undefined}
       onPress={onPress}
-      style={({ pressed }) => [styles.row, { opacity: pressed ? 0.8 : 1 }]}
+      style={({ pressed }) => [s.row, pressed && { backgroundColor: c.surfaceMuted }]}
     >
-      {icon ? <View style={styles.icon}>{icon}</View> : null}
+      {icon ? <View style={s.icon}>{icon}</View> : null}
       <View style={{ flex: 1 }}>
-        <Text style={styles.title}>{title}</Text>
-        {subtitle ? (
-          <Text style={styles.sub} numberOfLines={2}>
-            {subtitle}
-          </Text>
-        ) : null}
+        <Text style={[s.title, danger && { color: c.danger }]}>{title}</Text>
+        {subtitle ? <Text style={s.sub}>{subtitle}</Text> : null}
       </View>
-      {right ?? (onPress ? <ChevronRight color={colors.textFaint} size={20} /> : null)}
+      {value ? <Text style={s.value}>{value}</Text> : null}
+      {right ?? (selected ? <Check color={c.accent} size={20} /> : onPress && selected === undefined ? <ChevronRight color={c.textFaint} size={18} /> : null)}
     </Pressable>
   );
 }
 
-const styles = StyleSheet.create({
-  row: {
-    minHeight: touch + 8,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 14,
-    backgroundColor: colors.surface,
-    borderRadius: radius.md,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    borderWidth: 1,
-    borderColor: colors.border,
-  },
-  icon: { width: 36, height: 36, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.surfaceStrong },
-  title: { color: colors.text, fontSize: 15, fontWeight: '600' },
-  sub: { color: colors.textDim, fontSize: 12, marginTop: 2 },
+const styles = (t: Theme) => ({
+  row: { minHeight: touch + 6, flexDirection: 'row' as const, alignItems: 'center' as const, gap: 12, paddingHorizontal: 16, paddingVertical: 10 },
+  icon: { width: 24, alignItems: 'center' as const },
+  title: { color: t.c.text, fontSize: fontSize.body, fontWeight: fontWeight.regular },
+  sub: { color: t.c.textDim, fontSize: fontSize.small - 1, marginTop: 2, lineHeight: 17 },
+  value: { color: t.c.textDim, fontSize: fontSize.small },
 });

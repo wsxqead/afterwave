@@ -13,9 +13,10 @@ export interface ResolvedArt {
  *  - hero:   홈 대표 캐릭터. bust → fullBody → portrait → splash
  *  - card:   캐릭터 목록 카드(3:4). bust → portrait → fullBody → splash
  *  - detail: 캐릭터 상세.   fullBody → bust → portrait → splash
- *  - splash: 홈 배경·소개 일러스트. splash → bust → fullBody → portrait
+ *  - splash: 소개 일러스트. splash → bust → fullBody → portrait
+ *  - portrait: 프로필 이미지 확대. portrait → bust → fullBody → splash
  */
-export type ArtVariant = 'visual' | 'hero' | 'card' | 'detail' | 'splash';
+export type ArtVariant = 'visual' | 'hero' | 'card' | 'detail' | 'splash' | 'portrait';
 
 const CHAIN: Record<ArtVariant, Exclude<ArtKind, 'expression'>[]> = {
   visual: ['bust', 'fullBody', 'portrait', 'splash'],
@@ -23,6 +24,7 @@ const CHAIN: Record<ArtVariant, Exclude<ArtKind, 'expression'>[]> = {
   card: ['bust', 'portrait', 'fullBody', 'splash'],
   detail: ['fullBody', 'bust', 'portrait', 'splash'],
   splash: ['splash', 'bust', 'fullBody', 'portrait'],
+  portrait: ['portrait', 'bust', 'fullBody', 'splash'],
 };
 
 /** 작은 프로필(아바타)용: portrait → bust → fullBody → splash. 감정 이미지는 쓰지 않는다. */

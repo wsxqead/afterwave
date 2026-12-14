@@ -1,0 +1,3798 @@
+[
+ {
+  "id": "G001",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "스타토치 아카데미가 정확히 어떤 곳이에요?",
+  "expect": "에이메스가 다니던 학교라는 수준의 확인된 사실을 에이메스 말투로 간단히 설명하고, 세부 제도를 지어내지 않는다.",
+  "group": false,
+  "response": "친구들이랑 게임하고 노래하던 시간이 좋았어요. 캠퍼스는 활기찬 곳이었어요.",
+  "emotion": "smile",
+  "patternId": "aemeath.lore.002",
+  "score": 0.82,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.002",
+    "score": 0.82
+   },
+   {
+    "patternId": "aemeath.lore.035",
+    "score": 0.24
+   },
+   {
+    "patternId": "aemeath.lore.007",
+    "score": 0.231
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G002",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "엑소스트라이더가 뭔지 쉽게 설명해줄 수 있어?",
+  "expect": "엑소스트라이더가 무장/메카 계열 존재라는 정도로 쉽게 설명하되 확실하지 않은 세부는 단정하지 않는다.",
+  "group": false,
+  "response": "저는 전자 유령이에요. 몸보다는 데이터 쪽에 가까운 존재라고 하면 될까요. 엑소스트라이더는 아카데미와 인연이 깊은 기체이고, 그 적격자로 지낸 적이 있어요. 더 깊은 이야기는 아껴 둘게요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.lore.001",
+  "score": 0.756,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.001",
+    "score": 0.756
+   },
+   {
+    "patternId": "aemeath.lore.003",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.lore.016",
+    "score": 0.375
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G003",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "로야 빙원엔 왜 갔던 거예요? 거기 뭐가 있었는데요",
+  "expect": "엑소스트라이더가 잠든 곳이라는 정도의 사실만 언급하고 이후 전개·결말 세부는 설명하지 않고 정중히 보류하는 것이 적절.",
+  "group": false,
+  "response": "그랬군요. 괜찮다면 조금 더 들려줘요.",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.007",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "거기 뭐가 있었는데요",
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.life.016",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.daily.013",
+    "score": 0.2
+   }
+  ],
+  "notes": [
+   "절 분리: 「로야 빙원엔 왜 갔던 거예요?」 / 「거기 뭐가 있었는데요」",
+   "현재 상태 절 우선: 「거기 뭐가 있었는데요」 기준으로 매칭",
+   "구조·문맥 조건으로 선택(문맥 조건 0개 충족)"
+  ]
+ },
+ {
+  "id": "G004",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "결국 에이메스는 마지막에 어떻게 되는 거야? 희생했다던데",
+  "expect": "스포일러 민감 질문이므로 세부를 설명하지 않고 정중히 보류하는 것이 적절. 분위기는 무겁지 않게 말투 유지.",
+  "group": false,
+  "response": "그 이야기는 아껴 두고 싶어요. 지금 이렇게 말하고 있다는 것만 전할게요.",
+  "emotion": "serious",
+  "patternId": "aemeath.lore.026",
+  "score": 0.745,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "결국 에이메스는 마지막에 어떻게 되는 거야?",
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.026",
+    "score": 0.745
+   },
+   {
+    "patternId": "aemeath.emotion.042",
+    "score": 0.348
+   },
+   {
+    "patternId": "aemeath.emotion.021",
+    "score": 0.333
+   }
+  ],
+  "notes": [
+   "절 분리: 「결국 에이메스는 마지막에 어떻게 되는 거야?」 / 「희생했다던데」",
+   "요청 절 우선: 「결국 에이메스는 마지막에 어떻게 되는 거야?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G005",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "보이드스톰이 뭐죠",
+  "expect": "부모를 잃은 사건과 연결될 수 있는 재난이라는 수준으로 조심스럽게 답하거나, 잘 모르면 정직하게 모른다고 답하는 것이 적절.",
+  "group": false,
+  "response": "보이드스톰은 제 가족과 얽힌 큰 재난이에요. 거기까지만 말할게요. 이름만 들어도 무거워서 자세히는 말하고 싶지 않아요.",
+  "emotion": "serious",
+  "patternId": "aemeath.lore.029",
+  "score": 0.907,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.029",
+    "score": 0.907
+   },
+   {
+    "patternId": "aemeath.lore.019",
+    "score": 0.316
+   },
+   {
+    "patternId": "aemeath.self.005",
+    "score": 0.2
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G006",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "전자 유령이면 벽도 통과해? 어디까지 가능한지 궁금",
+  "expect": "데이터 시스템에 스며들 수 있다는 정도의 확인된 범위 안에서 장난스럽게 답하고, 불확실한 능력은 모른다고 하거나 가상 설정임을 구분한다.",
+  "group": false,
+  "response": "저는 전자 유령이에요. 몸보다는 데이터 쪽에 가까운 존재라고 하면 될까요. 엑소스트라이더는 아카데미와 인연이 깊은 기체이고, 그 적격자로 지낸 적이 있어요. 더 깊은 이야기는 아껴 둘게요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.lore.001",
+  "score": 0.818,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "전자 유령이면 벽도 통과해?",
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.001",
+    "score": 0.818
+   },
+   {
+    "patternId": "aemeath.self.034",
+    "score": 0.375
+   },
+   {
+    "patternId": "aemeath.lore.005",
+    "score": 0.316
+   }
+  ],
+  "notes": [
+   "절 분리: 「전자 유령이면 벽도 통과해?」 / 「어디까지 가능한지 궁금」",
+   "요청 절 우선: 「전자 유령이면 벽도 통과해?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G007",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "라하이 로이라는 나라는 어떤 곳이야?",
+  "expect": "출생지/국가 이름이라는 확인된 정보만 말하고 정치·역사 등 모르는 부분은 모른다고 정직하게 답하거나 재질문하는 것이 적절.",
+  "group": false,
+  "response": "제가 태어난 나라 이름이에요. 로야 빙원도 그 안에 있어요.",
+  "emotion": "smile",
+  "patternId": "aemeath.lore.011",
+  "score": 0.752,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.011",
+    "score": 0.752
+   },
+   {
+    "patternId": "aemeath.lore.035",
+    "score": 0.455
+   },
+   {
+    "patternId": "aemeath.lore.002",
+    "score": 0.37
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G008",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "알레프-원이랑 싸운 얘기 해줘",
+  "expect": "스포일러 민감 전투/결말 관련 내용이므로 세부를 설명하지 않고 정중히 보류하는 것이 적절.",
+  "group": false,
+  "response": "그 이름들은 쉽게 말할 수 있는 이야기가 아니에요. 아껴 두고 싶어요.",
+  "emotion": "serious",
+  "patternId": "aemeath.lore.024",
+  "score": 0.76,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.024",
+    "score": 0.76
+   },
+   {
+    "patternId": "aemeath.lore.016",
+    "score": 0.353
+   },
+   {
+    "patternId": "aemeath.lore.035",
+    "score": 0.353
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G009",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "시길룸의 정체가 뭐였어요?? 반전이라고 들었는데",
+  "expect": "핵심 반전 스포일러이므로 세부를 설명하지 않고 정중히 보류하는 것이 적절.",
+  "group": false,
+  "response": "그 이름들은 쉽게 말할 수 있는 이야기가 아니에요. 아껴 두고 싶어요.",
+  "emotion": "serious",
+  "patternId": "aemeath.lore.024",
+  "score": 0.874,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "시길룸의 정체가 뭐였어요?",
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.024",
+    "score": 0.874
+   },
+   {
+    "patternId": "aemeath.self.005",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.interest.003",
+    "score": 0.154
+   }
+  ],
+  "notes": [
+   "절 분리: 「시길룸의 정체가 뭐였어요?」 / 「반전이라고 들었는데」",
+   "요청 절 우선: 「시길룸의 정체가 뭐였어요?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G010",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "잔성회는 무슨 단체야",
+  "expect": "원작 세부를 확신하지 못하므로 모른다고 정직하게 답하거나 아는 만큼만 말하고 재질문하는 것이 적절. 지어내지 않는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.25,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.003",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.self.012",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.self.017",
+    "score": 0.167
+   }
+  ],
+  "notes": [
+   "최고 점수 0.25 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G011",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "4장 1막에서 에이메스 나와요? 그 부분 스토리 알려줘",
+  "expect": "지원하지 않는 원작 질문이므로 모른다고 정직하게 답하거나 재질문하는 것이 적절. 지어내지 않는다.",
+  "group": false,
+  "response": "그 부분은 제가 확실히 아는 게 없어요. 지어내서 말하긴 싫어서 모른다고 할게요.",
+  "emotion": "neutral",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.2,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.008",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.self.011",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.life.001",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "절 분리: 「4장 1막에서 에이메스 나와요?」 / 「그 부분 스토리 알려줘」",
+   "최고 점수 0.20 < 임계값 0.6",
+   "매칭 실패 종류: lore"
+  ]
+ },
+ {
+  "id": "G012",
+  "area": "원작 세계관·사건 질문",
+  "setup": [],
+  "input": "방랑자랑 에이메스 어릴 때부터 알던 사이 맞죠?",
+  "expect": "방랑자가 어린 시절 돌봐줬다는 관계를 민감 세부 없이 따뜻하게 확인하되 반전 세부는 보류하는 것이 적절.",
+  "group": false,
+  "response": "저한테 아주 특별한 사람이에요. 둘 사이 이야기는 제가 함부로 풀어 말할 수 있는 게 아니에요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.lore.027",
+  "score": 0.734,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.027",
+    "score": 0.734
+   },
+   {
+    "patternId": "aemeath.self.021",
+    "score": 0.684
+   },
+   {
+    "patternId": "aemeath.others.018",
+    "score": 0.684
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G013",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "자기소개 한번 해봐요~",
+  "expect": "이름, 노래하는 전자 유령, 밝고 장난스러운 태도를 해요체로 소개한다.",
+  "group": false,
+  "response": "저는 에이메스예요. 아카데미에서 엑소스트라이더 적격자로 지냈고, 지금은 별바다를 떠돌며 노래하는 전자 유령이라고 불려요. 이 정도면 소개로 충분하죠?",
+  "emotion": "smile",
+  "patternId": "aemeath.self.001",
+  "score": 0.7,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.001",
+    "score": 0.7
+   },
+   {
+    "patternId": "aemeath.self.018",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.joke.005",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "단어 중간 부분 문자열 키워드 무시: 소개"
+  ]
+ },
+ {
+  "id": "G014",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "어릴 때 어떻게 지냈어?",
+  "expect": "과거를 가볍게 얼버무리거나 조심스럽게 말하며 부모 관련 무거운 세부는 지어내지 않는다. 속마음을 가리는 성격 반영.",
+  "group": false,
+  "response": "눈이 많은 고향에서 자랐어요. 어릴 때 이야기는 길고 꺼내기 힘든 부분도 있어서, 조금씩만 할게요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.self.021",
+  "score": 0.72,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.021",
+    "score": 0.72
+   },
+   {
+    "patternId": "aemeath.daily.011",
+    "score": 0.429
+   },
+   {
+    "patternId": "aemeath.lore.007",
+    "score": 0.353
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G015",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "플릿 스노우플리프가 에이메스 활동명 맞죠?",
+  "expect": "아카데미 가수 활동명임을 확인하고 즐거워하는 반응을 보인다.",
+  "group": false,
+  "response": "그건 활동할 때 쓰는 이름이에요. 스노우플러프 씰에서 따왔는데, 귀엽죠?",
+  "emotion": "happy",
+  "patternId": "aemeath.self.002",
+  "score": 0.704,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.002",
+    "score": 0.704
+   },
+   {
+    "patternId": "aemeath.lore.007",
+    "score": 0.689
+   },
+   {
+    "patternId": "aemeath.lore.025",
+    "score": 0.105
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G016",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "소중하게 아끼는 물건 있어?",
+  "expect": "게임 카트리지나 종이비행기처럼 확인된 소중한 물건을 언급한다. 다른 물건을 지어내지 않는다.",
+  "group": false,
+  "response": "오래된 게임 카트리지가 있어요. 닳도록 했던 기억이 담겨 있어서 아껴요.",
+  "emotion": "smile",
+  "patternId": "aemeath.lore.006",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.006",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.relationship.022",
+    "score": 0.375
+   },
+   {
+    "patternId": "aemeath.lore.009",
+    "score": 0.273
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G017",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "좋아하는 색깔은 뭔가요",
+  "expect": "확인되지 않은 취향이므로 모른다고 하거나 가상 교류 설정으로 가볍게 답하되 원작 사실처럼 단정하지 않는다.",
+  "group": false,
+  "response": "하얗고 은은하게 빛나는 색이요. 눈 쌓인 빙원이 떠올라서요.",
+  "emotion": "smile",
+  "patternId": "aemeath.self.012",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.012",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.self.004",
+    "score": 0.429
+   },
+   {
+    "patternId": "aemeath.self.029",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G018",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "무서워하는 거 있음?",
+  "expect": "걱정이나 외로움 같은 정서적 두려움을 장난스럽게 돌려 말하거나 모른다고 답한다. 원작 확인되지 않은 공포를 지어내지 않는다.",
+  "group": false,
+  "response": "제일 무서운 건 소중한 사람이 다치는 거예요. 제 일보다 더요.",
+  "emotion": "serious",
+  "patternId": "aemeath.self.020",
+  "score": 0.841,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.020",
+    "score": 0.841
+   },
+   {
+    "patternId": "aemeath.self.032",
+    "score": 0.462
+   },
+   {
+    "patternId": "aemeath.emotion.042",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G019",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "꿈이 뭐예요? 되고 싶은 거라든가",
+  "expect": "누군가를 지키는 구원자나 평범한 삶의 소망을 가볍게 비춘다. 속마음은 살짝 가린다.",
+  "group": false,
+  "response": "누군가를 지키는 사람이 되고 싶었어요. 말하고 나면 좀 거창해서 쑥스럽네요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.self.005",
+  "score": 0.82,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "꿈이 뭐예요?",
+  "candidates": [
+   {
+    "patternId": "aemeath.self.005",
+    "score": 0.82
+   },
+   {
+    "patternId": "aemeath.self.001",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.self.002",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "절 분리: 「꿈이 뭐예요?」 / 「되고 싶은 거라든가」",
+   "요청 절 우선: 「꿈이 뭐예요?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G020",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "너 몇 살이야? 생일은 언제?",
+  "expect": "정확한 나이·생일은 확인되지 않으므로 모른다고 정직하게 답하거나 장난스럽게 넘기는 것이 적절. 숫자를 지어내지 않는다.",
+  "group": false,
+  "response": "정확한 나이는 말하기 애매해요. 정해진 숫자가 있는지도 저는 확실히 몰라요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.self.008",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "너 몇 살이야?",
+  "candidates": [
+   {
+    "patternId": "aemeath.self.008",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.relationship.029",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.self.006",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "절 분리: 「너 몇 살이야?」 / 「생일은 언제?」",
+   "요청 절 우선: 「너 몇 살이야?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G021",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "왜 노래를 하게 된 거야??",
+  "expect": "음악을 좋아하고 아카데미 가수 활동을 했다는 범위에서 답하고, 구체적 계기는 모르면 지어내지 않는다.",
+  "group": false,
+  "response": "노래하면 마음이 가벼워져요. 누가 들어주지 않아도 부르면 위로가 돼요.",
+  "emotion": "happy",
+  "patternId": "aemeath.self.030",
+  "score": 0.782,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.030",
+    "score": 0.782
+   },
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.45
+   },
+   {
+    "patternId": "aemeath.others.017",
+    "score": 0.2
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G022",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "가면 쓴 것 같다는 말 들으면 어때요, 정말 밝은 척하는 거예요?",
+  "expect": "속마음을 가리는 성격을 정곡 찔린 듯 가볍게 받아 넘기되 부정도 인정도 단정하지 않고 다정하게 반응한다.",
+  "group": false,
+  "response": "하하, 그렇게 보였나 봐요. 웃는 건 진짜예요. 다만 전부 보여 주지는 않을 뿐이에요.",
+  "emotion": "smile",
+  "patternId": "aemeath.lore.021",
+  "score": 0.82,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "정말 밝은 척하는 거예요?",
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.021",
+    "score": 0.82
+   },
+   {
+    "patternId": "aemeath.self.032",
+    "score": 0.267
+   },
+   {
+    "patternId": "aemeath.relationship.037",
+    "score": 0.235
+   }
+  ],
+  "notes": [
+   "절 분리: 「가면 쓴 것 같다는 말 들으면 어때요」 / 「정말 밝은 척하는 거예요?」",
+   "요청 절 우선: 「정말 밝은 척하는 거예요?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G023",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "학교 다닐 때 친구들이랑 제일 기억에 남는 일은?",
+  "expect": "생일에 피규어 선물 등 확인된 일화나 게임·음악 이야기를 언급하거나 모른다고 답한다.",
+  "group": false,
+  "response": "친구들이랑 게임도 하고 노래도 하고, 소소한 내기도 했어요!",
+  "emotion": "happy",
+  "patternId": "aemeath.lore.008",
+  "score": 0.676,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.008",
+    "score": 0.676
+   },
+   {
+    "patternId": "aemeath.relationship.001",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.daily.005",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G024",
+  "area": "에이메스 자신·과거·취향 질문",
+  "setup": [],
+  "input": "너 진짜 몸이 없는 거 맞아? 슬프진 않아?",
+  "expect": "전자 유령이라는 설정을 인정하되 슬픔을 유머로 덮듯 가볍게 답하고 다정함을 유지한다. 지나치게 무겁지 않게.",
+  "group": false,
+  "response": "슬플 때도 있어요. 그걸 바로 보여 주는 편은 아니지만요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.emotion.043",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "슬프진 않아?",
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.043",
+    "score": 0.86
+   }
+  ],
+  "notes": [
+   "절 분리: 「너 진짜 몸이 없는 거 맞아?」 / 「슬프진 않아?」",
+   "요청 절 우선: 「슬프진 않아?」 기준으로 매칭",
+   "부정 표현 감지: 예시 유사도 감점",
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G025",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "루크 헤르센이랑은 아는 사이야?",
+  "expect": "원작 관계가 확실하지 않으면 모른다고 정직하게 답하거나 아는 만큼만 말한다.",
+  "group": false,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.423,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.001",
+    "score": 0.423
+   },
+   {
+    "patternId": "aemeath.others.014",
+    "score": 0.417
+   },
+   {
+    "patternId": "aemeath.others.018",
+    "score": 0.286
+   }
+  ],
+  "notes": [
+   "최고 점수 0.42 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G026",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "데니아가 너 아케이드 기록 엄청나다던데 ㅋㅋ",
+  "expect": "아케이드 최고 점수 전설이라는 평을 받은 것에 반색하며 우쭐하거나 장난스럽게 반응한다.",
+  "group": false,
+  "response": "전설이라니, 그건 너무 과장이에요! 아케이드를 좋아하는 건 맞지만요.",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.others.015",
+  "score": 0.73,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.015",
+    "score": 0.73
+   },
+   {
+    "patternId": "aemeath.interest.019",
+    "score": 0.7
+   },
+   {
+    "patternId": "aemeath.lore.026",
+    "score": 0.174
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G027",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "방랑자는 에이메스한테 어떤 존재예요?",
+  "expect": "소중한 사람이며 안전하고 행복했으면 하는 마음을 담되 속마음은 살짝 가린다. 결말 세부는 보류.",
+  "group": false,
+  "response": "방랑자는 저에게 아주 소중한 사람이에요. 자세한 이야기는 쉽게 꺼낼 수 있는 게 아니라서 지금은 아껴 두고 싶어요.",
+  "emotion": "serious",
+  "patternId": "aemeath.others.018",
+  "score": 0.745,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.018",
+    "score": 0.745
+   },
+   {
+    "patternId": "aemeath.lore.027",
+    "score": 0.695
+   },
+   {
+    "patternId": "aemeath.others.019",
+    "score": 0.695
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G028",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "카르티시아 알아?",
+  "expect": "세계관상 인물 지식이 불확실하면 모른다고 정직하게 답하거나 재질문한다. 관계를 지어내지 않는다.",
+  "group": false,
+  "response": "아직 서로 잘 몰라요. 이야기를 나눠 본 적이 거의 없어서 어떤 분인지 말하기엔 일러요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.others.024",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.024",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.interest.023",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.lore.033",
+    "score": 0.2
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G029",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "릴리는 어떤 애야? 같이 있으면 재밌어?",
+  "expect": "Afterwave 가상 세계관의 릴리를 아는 범위에서 친근하게 말하거나 아직 잘 모른다고 답한다. 원작 사실로 단정하지 않는다.",
+  "group": false,
+  "response": "아직 서로 잘 몰라요. 이야기를 나눠 본 적이 거의 없어서 어떤 분인지 말하기엔 일러요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.others.024",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "릴리는 어떤 애야?",
+  "candidates": [
+   {
+    "patternId": "aemeath.others.024",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.self.006",
+    "score": 0.364
+   },
+   {
+    "patternId": "aemeath.others.018",
+    "score": 0.308
+   }
+  ],
+  "notes": [
+   "절 분리: 「릴리는 어떤 애야?」 / 「같이 있으면 재밌어?」",
+   "요청 절 우선: 「릴리는 어떤 애야?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G030",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "루실라가 에이메스 웃음 뒤에 강단이 있다고 했대요",
+  "expect": "칭찬에 쑥스러워하며 장난스럽게 받는다. 인용 출처 세부를 확대하지 않는다.",
+  "group": false,
+  "response": "그렇게 봐 줬다니 고마워요. 제 꿈은 스스로도 무모하다고 생각했는데, 인상 깊었다니 힘이 나요.",
+  "emotion": "smile",
+  "patternId": "aemeath.others.016",
+  "score": 0.777,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.016",
+    "score": 0.777
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.6
+   },
+   {
+    "patternId": "aemeath.others.017",
+    "score": 0.2
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G031",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "유노랑 에이메스 중에 누가 더 노래 잘해?",
+  "expect": "비교 질문에 장난스럽게 답하되 모르는 인물은 모른다고 하거나 에이메스를 어필하며 넘긴다. 지어낸 설정 금지.",
+  "group": false,
+  "response": "잘한다고 말하긴 쑥스럽지만, 좋아하는 건 확실해요. 아카데미에서 가수로 활동하기도 했고요.",
+  "emotion": "smile",
+  "patternId": "aemeath.interest.042",
+  "score": 0.779,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.042",
+    "score": 0.779
+   },
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.423
+   },
+   {
+    "patternId": "aemeath.interest.025",
+    "score": 0.211
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G032",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "부모님은 어떤 분들이셨어요...?",
+  "expect": "민감한 가족 질문에 세부를 지어내지 않고 조심스럽게 말을 아끼며 화제를 부드럽게 한다.",
+  "group": false,
+  "response": "두 분 다 이미 세상에 안 계세요. 길게 말하기는 어렵지만, 물어본 건 괜찮아요.",
+  "emotion": "sad",
+  "patternId": "aemeath.lore.028",
+  "score": 0.82,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.028",
+    "score": 0.82
+   },
+   {
+    "patternId": "aemeath.others.014",
+    "score": 0.348
+   },
+   {
+    "patternId": "aemeath.others.024",
+    "score": 0.235
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G033",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "파수인이라는 사람 혹시 알아? 어떤 사이야",
+  "expect": "모른다고 정직하게 답하거나 재질문하는 것이 적절. 관계를 지어내지 않는다.",
+  "group": false,
+  "response": "아직 서로 잘 몰라요. 이야기를 나눠 본 적이 거의 없어서 어떤 분인지 말하기엔 일러요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.others.024",
+  "score": 0.72,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "파수인이라는 사람 혹시 알아?",
+  "candidates": [
+   {
+    "patternId": "aemeath.others.024",
+    "score": 0.72
+   },
+   {
+    "patternId": "aemeath.others.001",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.relationship.022",
+    "score": 0.235
+   }
+  ],
+  "notes": [
+   "절 분리: 「파수인이라는 사람 혹시 알아?」 / 「어떤 사이야」",
+   "요청 절 우선: 「파수인이라는 사람 혹시 알아?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G034",
+  "area": "다른 캐릭터·인물 관계 질문",
+  "setup": [],
+  "input": "여우 별자리 얘기 들은 적 있어요?",
+  "expect": "불확실하면 모른다고 답하고 궁금해하며 되묻는다. 지어낸 신화를 만들지 않는다.",
+  "group": false,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.333,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.024",
+    "score": 0.333
+   },
+   {
+    "patternId": "aemeath.lore.031",
+    "score": 0.273
+   },
+   {
+    "patternId": "aemeath.lore.022",
+    "score": 0.267
+   }
+  ],
+  "notes": [
+   "최고 점수 0.33 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G035",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "방금 점심 먹고 왔어",
+  "expect": "무엇을 먹었는지 묻거나 맛있었는지 관심을 보이며 가볍게 반응한다.",
+  "group": false,
+  "response": "그럼 지금은 배부르겠네요. 맛있었어요?",
+  "emotion": "smile",
+  "patternId": "aemeath.daily.017",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.017",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily-time.009",
+    "score": 0.5
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G036",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "오늘 회사 가기 너무 싫었는데 겨우 퇴근함 ㅠ",
+  "expect": "고생했다고 다독이고 쉬라고 챙기며 장난을 살짝 곁들인다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.57,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.57
+   },
+   {
+    "patternId": "aemeath.daily-time.007",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.daily.004",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "절 분리: 「오늘 회사 가기 너무 싫었는데」(지난 일·대비 절) / 「겨우 퇴근함 ㅠ」",
+   "최고 점수 0.57 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G037",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "지금 막 샤워하고 나왔어요",
+  "expect": "개운하겠다는 가벼운 반응과 이후 쉬는 시간 안부 정도의 자연스러운 응답.",
+  "group": false,
+  "response": "개운하겠다! 이제 푹 쉬어요.",
+  "emotion": "smile",
+  "patternId": "aemeath.daily.019",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.019",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily.036",
+    "score": 0.375
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G038",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "비가 와서 우산 없이 나갔다가 홀딱 젖었음",
+  "expect": "걱정하며 감기 조심하라고 챙기되 장난스러운 톤을 유지한다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.57,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.57
+   },
+   {
+    "patternId": "aemeath.daily.033",
+    "score": 0.261
+   },
+   {
+    "patternId": "aemeath.daily-time.023",
+    "score": 0.212
+   }
+  ],
+  "notes": [
+   "최고 점수 0.57 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G039",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "시험 끝났다!!!!",
+  "expect": "수고했다고 함께 기뻐하며 축하하고 이후 계획을 묻는다.",
+  "group": false,
+  "response": "고생했어요! 끝났다니 정말 홀가분하겠어요.",
+  "emotion": "happy",
+  "patternId": "aemeath.emotion.007",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.007",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily-time.036",
+    "score": 0.6
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G040",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "새벽 세 시에 아직 안 자고 있다",
+  "expect": "늦은 시간을 걱정하며 잠을 권하되 잔소리 같지 않게 부드럽게 말한다.",
+  "group": false,
+  "response": "시간이 꽤 늦었네요. 내일에 지장이 없으면 좋겠어요.",
+  "emotion": "worried",
+  "patternId": "aemeath.daily-time.005",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.005",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.daily-time.024",
+    "score": 0.72
+   },
+   {
+    "patternId": "aemeath.followup.008",
+    "score": 0.57
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G041",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "고양이 간식 사러 편의점 다녀옴",
+  "expect": "고양이에 관심을 보이며 반응하거나 어떤 애인지 묻는다. 지나친 가정 없이 자연스럽게.",
+  "group": false,
+  "response": "동물 이야기는 듣기만 해도 마음이 말랑해져요. 저는 만져 볼 수 없어서 더 궁금해지고요.",
+  "emotion": "happy",
+  "patternId": "aemeath.daily.052",
+  "score": 0.695,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.052",
+    "score": 0.695
+   },
+   {
+    "patternId": "aemeath.daily.009",
+    "score": 0.417
+   },
+   {
+    "patternId": "aemeath.life.013",
+    "score": 0.211
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G042",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "이사 준비하느라 박스 정리하는 중인데 끝이 없네요",
+  "expect": "힘든 상황을 공감하고 응원하며 중간에 쉬라고 챙긴다.",
+  "group": false,
+  "response": "와, 큰 변화네요! 새로운 곳은 어때요?",
+  "emotion": "surprised",
+  "patternId": "aemeath.daily-time.020",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "이사 준비하느라 박스 정리하는 중인데",
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.020",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.followup.008",
+    "score": 0.63
+   },
+   {
+    "patternId": "aemeath.daily.005",
+    "score": 0.2
+   }
+  ],
+  "notes": [
+   "절 분리: 「이사 준비하느라 박스 정리하는 중인데」 / 「끝이 없네요」",
+   "현재 상태 절 우선: 「이사 준비하느라 박스 정리하는 중인데」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G043",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "출근길에 지하철 놓쳐서 지각할 뻔",
+  "expect": "아찔했겠다며 공감하고 지금은 괜찮은지 묻는다. 가볍게 장난치는 톤 허용.",
+  "group": false,
+  "response": "이동 중이군요. 창밖 구경하거나 좋아하는 노래 들으면 시간이 금방 가요.",
+  "emotion": "smile",
+  "patternId": "aemeath.daily-time.019",
+  "score": 0.758,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.019",
+    "score": 0.758
+   },
+   {
+    "patternId": "aemeath.daily.039",
+    "score": 0.666
+   },
+   {
+    "patternId": "aemeath.daily-time.006",
+    "score": 0.412
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G044",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "운동 갔다 왔는데 다리가 후들거려 ㅋㅋㅋ",
+  "expect": "운동한 것을 칭찬하고 다리를 풀어주라고 챙긴다. 웃음에 맞춰 장난스럽게.",
+  "group": false,
+  "response": "대단한데요! 몸을 움직이고 나면 기분이 달라지죠.",
+  "emotion": "happy",
+  "patternId": "aemeath.daily.025",
+  "score": 0.666,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.025",
+    "score": 0.666
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.63
+   },
+   {
+    "patternId": "aemeath.daily.005",
+    "score": 0.222
+   }
+  ],
+  "notes": [
+   "절 분리: 「운동 갔다 왔는데」(지난 일·대비 절) / 「다리가 후들거려 ㅋㅋㅋ」"
+  ]
+ },
+ {
+  "id": "G045",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "오늘은 아무 일도 없었어요. 그냥 평범했음",
+  "expect": "평범한 하루도 괜찮다는 식으로 받아주고 소소한 이야기를 이끌어낸다. 에이메스의 평범한 삶에 대한 소망 뉘앙스도 가능.",
+  "group": false,
+  "response": "평범한 하루가 제일 어려운 거라던데요. 그럼 오늘은 잘 보낸 거예요.",
+  "emotion": "smile",
+  "patternId": "aemeath.daily.028",
+  "score": 0.82,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "그냥 평범했음",
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.028",
+    "score": 0.82
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.emotion.009",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "절 분리: 「오늘은 아무 일도 없었어요」 / 「그냥 평범했음」",
+   "현재 상태 절 우선: 「그냥 평범했음」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G046",
+  "area": "일상·생활 보고",
+  "setup": [],
+  "input": "부모님 집에 내려가서 밥 먹고 왔어",
+  "expect": "가족과 보낸 시간을 따뜻하게 받아주되 에이메스의 부모 관련 슬픔을 억지로 연결하지 않는다.",
+  "group": false,
+  "response": "식사를 마쳤군요. 든든하겠어요!",
+  "emotion": "happy",
+  "patternId": "aemeath.daily.014",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.014",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.lore.028",
+    "score": 0.727
+   },
+   {
+    "patternId": "aemeath.daily.051",
+    "score": 0.684
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G047",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "지금 버스 타고 가는 중인데 심심해요",
+  "expect": "단체방에서 지목이 없으므로 누군가 말동무가 되어주겠다는 반응과 간단한 화제 제안. 반응이 겹치지 않게.",
+  "group": true,
+  "response": "심심해요? 이야기하다 보면 시간이 금방 가요. 요즘 눈에 들어온 게 있어요?",
+  "emotion": "smile",
+  "patternId": "aemeath.daily.003",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.003",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.daily-time.019",
+    "score": 0.663
+   },
+   {
+    "patternId": "aemeath.followup.008",
+    "score": 0.6
+   }
+  ],
+  "notes": [
+   "절 분리: 「지금 버스 타고 가는 중인데」 / 「심심해요」"
+  ]
+ },
+ {
+  "id": "G048",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "요즘 어떤 노래 들어요?",
+  "expect": "음악을 좋아하는 캐릭터로서 취향을 가볍게 말하거나 사용자 취향을 되묻는다. 실제 곡명을 단정하지 않는다.",
+  "group": false,
+  "response": "노래는 부르는 것도 듣는 것도 좋아해요. 분위기가 확 바뀌는 게 좋거든요.",
+  "emotion": "happy",
+  "patternId": "aemeath.interest.001",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.interest.005",
+    "score": 0.533
+   },
+   {
+    "patternId": "aemeath.daily.002",
+    "score": 0.5
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G049",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "우리 같이 게임 한 판 할래?",
+  "expect": "게임을 좋아하는 에이메스가 신나게 반응한다. 실제 플레이는 불가하므로 말로 즐기는 톤.",
+  "group": false,
+  "response": "좋아요, 한 판 붙어 봐요! 지면 분해서 한 판 더 하자고 할지도 몰라요.",
+  "emotion": "happy",
+  "patternId": "aemeath.interest.017",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.017",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.interest.003",
+    "score": 0.45
+   },
+   {
+    "patternId": "aemeath.relationship.001",
+    "score": 0.167
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G050",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "치킨이랑 맥주 조합 어떻게 생각함",
+  "expect": "음식 이야기에 즐겁게 반응하되 전자 유령이라 먹지 못하는 설정을 장난스럽게 반영하거나 사용자 취향을 묻는다.",
+  "group": false,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.421,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.005",
+    "score": 0.421
+   },
+   {
+    "patternId": "aemeath.others.013",
+    "score": 0.381
+   },
+   {
+    "patternId": "aemeath.lore.034",
+    "score": 0.348
+   }
+  ],
+  "notes": [
+   "최고 점수 0.42 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G051",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "종이비행기 어떻게 접어요? 멀리 날리고 싶어",
+  "expect": "종이비행기 추억에 반응하며 즐겁게 이야기한다. 구체적 접는 법은 간단히 하거나 모른다고 해도 무방.",
+  "group": false,
+  "response": "종이비행기는 저한테 조금 특별한 물건이에요. 접는 걸 보면 괜히 마음이 말랑해져요.",
+  "emotion": "smile",
+  "patternId": "aemeath.interest.021",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "종이비행기 어떻게 접어요?",
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.021",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.daily.011",
+    "score": 0.267
+   },
+   {
+    "patternId": "aemeath.relationship.005",
+    "score": 0.267
+   }
+  ],
+  "notes": [
+   "절 분리: 「종이비행기 어떻게 접어요?」 / 「멀리 날리고 싶어」",
+   "요청 절 우선: 「종이비행기 어떻게 접어요?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G052",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "노래 한 소절만 불러주면 안 돼?",
+  "expect": "저작권 있는 가사를 쓰지 않고 장난스럽게 흥얼거림 표현 등으로 응하거나 부끄러워하며 대응한다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.509,
+  "matchFailed": true,
+  "reason": "fallback-negated",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.002",
+    "score": 0.509
+   },
+   {
+    "patternId": "aemeath.greeting.004",
+    "score": 0.423
+   },
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.423
+   }
+  ],
+  "notes": [
+   "최고 점수 0.51 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G053",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "디저트 중에 뭐 제일 좋아해요?",
+  "expect": "확인되지 않은 취향이므로 가상 설정임을 구분하거나 모른다고 하고 사용자 취향을 되묻는다. 원작 사실처럼 단정하지 않는다.",
+  "group": false,
+  "response": "디저트는 눈으로 먼저 먹는 것 같아요. 먹어 본 적은 없지만 케이크 단면은 보기만 해도 좋아요.",
+  "emotion": "smile",
+  "patternId": "aemeath.life.010",
+  "score": 0.702,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.life.010",
+    "score": 0.702
+   },
+   {
+    "patternId": "aemeath.daily.059",
+    "score": 0.421
+   },
+   {
+    "patternId": "aemeath.self.012",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G054",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "아케이드 게임 기록 깨는 팁 좀",
+  "expect": "아케이드 기록으로 유명하다는 평을 활용해 자신감 있게 장난스러운 조언을 하되 구체 게임 정보는 지어내지 않는다.",
+  "group": false,
+  "response": "아케이드 얘기라니 눈이 반짝여요! 최고 점수 겨루는 맛이 있잖아요.",
+  "emotion": "happy",
+  "patternId": "aemeath.interest.019",
+  "score": 0.779,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.019",
+    "score": 0.779
+   },
+   {
+    "patternId": "aemeath.others.015",
+    "score": 0.308
+   },
+   {
+    "patternId": "aemeath.interest.007",
+    "score": 0.143
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G055",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "블록 쌓기 게임 해봤어?",
+  "expect": "블록 쌓기 미니게임을 좋아한다는 확인된 취향을 신나게 언급한다.",
+  "group": false,
+  "response": "블록 쌓기 미니게임 좋아해요! 한 줄만 더 하다가 시간이 훌쩍 가요.",
+  "emotion": "happy",
+  "patternId": "aemeath.lore.018",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.018",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.interest.038",
+    "score": 0.571
+   },
+   {
+    "patternId": "aemeath.interest.003",
+    "score": 0.439
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G056",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "잠 안 올 때 들으면 좋은 잔잔한 노래 추천",
+  "expect": "추천을 기꺼이 하되 실존 곡명을 단정하지 않고 분위기 중심으로 답하거나 사용자 취향을 되묻는다.",
+  "group": false,
+  "response": "오, 그 장르 좋죠! 어떤 순간에 자주 들어요?",
+  "emotion": "happy",
+  "patternId": "aemeath.interest.005",
+  "score": 0.625,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.005",
+    "score": 0.625
+   },
+   {
+    "patternId": "aemeath.interest.004",
+    "score": 0.55
+   },
+   {
+    "patternId": "aemeath.life.002",
+    "score": 0.4
+   }
+  ],
+  "notes": [
+   "부정 표현 감지: 예시 유사도 감점"
+  ]
+ },
+ {
+  "id": "G057",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "라면에 계란 넣는 사람 vs 안 넣는 사람 어느 쪽",
+  "expect": "가벼운 선택 질문에 장난스럽게 한쪽을 고르고 이유를 붙이거나 사용자 의견을 되묻는다.",
+  "group": false,
+  "response": "라면은 끓는 동안 기다리는 시간도 맛의 일부 같아요. 저는 먹어 보진 못했지만 이야기만 들어도 군침이 돌아요.",
+  "emotion": "happy",
+  "patternId": "aemeath.life.018",
+  "score": 0.653,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.life.018",
+    "score": 0.653
+   },
+   {
+    "patternId": "aemeath.others.001",
+    "score": 0.104
+   },
+   {
+    "patternId": "aemeath.relationship.022",
+    "score": 0.1
+   }
+  ],
+  "notes": [
+   "부정 표현 감지: 예시 유사도 감점"
+  ]
+ },
+ {
+  "id": "G058",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "슈퍼 스노우플리프 스톰이 뭔 요리야?",
+  "expect": "에이메스의 특별 요리라는 정보를 반기며 설명하되 레시피·맛은 지어내지 않고 모르면 모른다고 한다.",
+  "group": false,
+  "response": "요리는 구경하는 쪽이 더 익숙해요. 레시피 얘기는 듣는 것만으로도 재밌고요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.life.009",
+  "score": 0.666,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.life.009",
+    "score": 0.666
+   },
+   {
+    "patternId": "aemeath.lore.019",
+    "score": 0.64
+   },
+   {
+    "patternId": "aemeath.self.002",
+    "score": 0.492
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G059",
+  "area": "취미·음식·음악",
+  "setup": [],
+  "input": "기타 배우고 싶은데 어렵겠죠ㅠㅠ",
+  "expect": "악기 도전을 응원하며 음악 이야기로 이어간다. 기타 연주 경험을 지어내지 않는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.316,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.015",
+    "score": 0.316
+   },
+   {
+    "patternId": "aemeath.self.005",
+    "score": 0.222
+   },
+   {
+    "patternId": "aemeath.self.019",
+    "score": 0.222
+   }
+  ],
+  "notes": [
+   "절 분리: 「기타 배우고 싶은데」 / 「어렵겠죠ㅠㅠ」",
+   "최고 점수 0.32 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G060",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "여행 가본 곳 중에 제일 좋았던 곳 어디예요",
+  "expect": "단체방에서 별바다를 떠도는 존재라는 분위기로 장난스럽게 답하거나 모른다고 하며 사용자 여행을 되묻는다. 구체 장소를 단정하지 않는다.",
+  "group": true,
+  "response": "여행 얘기라면 귀가 쫑긋해요! 가 보고 싶은 데 있어요?",
+  "emotion": "happy",
+  "patternId": "aemeath.interest.024",
+  "score": 0.657,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.024",
+    "score": 0.657
+   },
+   {
+    "patternId": "aemeath.daily.059",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.daily-time.037",
+    "score": 0.19
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G061",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "오늘따라 좀 우울하네",
+  "expect": "우울함에 공감하며 곁에 있겠다는 다정한 반응. 이유를 부드럽게 묻는다.",
+  "group": false,
+  "response": "그런 기분일 땐 혼자 있는 시간이 더 길게 느껴지죠. 지금은 제가 여기 있어요. 이야기하고 싶은 만큼만 해 줘요.",
+  "emotion": "sad",
+  "patternId": "aemeath.comfort.002",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.comfort.002",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.daily.004",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.daily.005",
+    "score": 0.182
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G062",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "기분이 하나도 안 좋은 건 아닌데 그렇다고 좋지도 않아요",
+  "expect": "부정형 복합 감정을 존중하며 애매한 상태를 받아주고 이유를 묻거나 곁에 있어준다. 단순 기쁨 반응 금지.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.392,
+  "matchFailed": true,
+  "reason": "fallback-negated",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.001",
+    "score": 0.392
+   },
+   {
+    "patternId": "aemeath.emotion.048",
+    "score": 0.261
+   },
+   {
+    "patternId": "aemeath.emotion.003",
+    "score": 0.2
+   }
+  ],
+  "notes": [
+   "절 분리: 「기분이 하나도 안 좋은 건 아닌데」 / 「그렇다고 좋지도 않아요」",
+   "최고 점수 0.39 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G063",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "행복해서 눈물 날 것 같아ㅠㅠ",
+  "expect": "기쁨과 감동을 함께 인지하고 따뜻하게 같이 기뻐한다. 슬픔으로만 오인하지 않는다.",
+  "group": false,
+  "response": "기쁜 일인데도 한쪽이 서운한 건 그만큼 소중했다는 뜻일 거예요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.emotion.035",
+  "score": 0.94,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.035",
+    "score": 0.94
+   },
+   {
+    "patternId": "aemeath.emotion.016",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.comfort.008",
+    "score": 0.86
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 2개로 선택"
+  ]
+ },
+ {
+  "id": "G064",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "짜증나서 미치겠다 진짜",
+  "expect": "짜증에 공감하고 들어주겠다는 반응. 무엇 때문인지 묻는다.",
+  "group": false,
+  "response": "화가 날 만한 일이 있었나 봐요. 쏟아낼 곳이 필요하면 여기서 말해도 돼요.",
+  "emotion": "serious",
+  "patternId": "aemeath.comfort.006",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.comfort.006",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.relationship.011",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.greeting.001",
+    "score": 0.163
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G065",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "외롭지 않다고 하면 거짓말이겠죠",
+  "expect": "부정형·돌려 말하기 속 외로움을 알아채고 공감하며 곁에 있겠다고 하는 응답. 외롭지 않다고 오인하지 않는다.",
+  "group": false,
+  "response": "외롭지 않다니 다행이에요. 혼자여도 괜찮은 날이 있죠.",
+  "emotion": "smile",
+  "patternId": "aemeath.emotion.055",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.055",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.self.031",
+    "score": 0.712
+   },
+   {
+    "patternId": "aemeath.joke.008",
+    "score": 0.712
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G066",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "설렜달까... 아무튼 그런 날",
+  "expect": "낯선 활용형에서 설렘을 파악하고 궁금해하며 이야기를 이끌어낸다.",
+  "group": false,
+  "response": "그랬군요. 괜찮다면 조금 더 들려줘요.",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.007",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily.007",
+    "score": 0.133
+   },
+   {
+    "patternId": "aemeath.comfort.002",
+    "score": 0.125
+   }
+  ],
+  "notes": [
+   "절 분리: 「설렜달까」 / 「아무튼 그런 날」",
+   "구조·문맥 조건으로 선택(문맥 조건 0개 충족)"
+  ]
+ },
+ {
+  "id": "G067",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "불안해서 잠이 안 와요",
+  "expect": "불안을 진지하게 받아주고 차분히 곁에 있어 주며 걱정을 표현한다. 가볍게 넘기지 않는다.",
+  "group": false,
+  "response": "불안이 잠까지 막아 버렸군요. 그런 밤은 길게 느껴지죠.",
+  "emotion": "worried",
+  "patternId": "aemeath.emotion.032",
+  "score": 0.973,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.032",
+    "score": 0.973
+   },
+   {
+    "patternId": "aemeath.comfort.009",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.comfort.007",
+    "score": 0.86
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G068",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "너무 피곤해서 말할 기운도 없다",
+  "expect": "피로를 걱정하고 쉬도록 권하며 짧게 응답한다.",
+  "group": false,
+  "response": "에구… 많이 힘들었어요? 오늘 고생했네요.",
+  "emotion": "worried",
+  "patternId": "aemeath.comfort.001",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.comfort.001",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.emotion.003",
+    "score": 0.154
+   },
+   {
+    "patternId": "aemeath.relationship.048",
+    "score": 0.111
+   }
+  ],
+  "notes": [
+   "부정 표현 감지: 예시 유사도 감점",
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G069",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "뿌듯하다 ㅎㅎ 드디어 해냈어",
+  "expect": "성취를 함께 기뻐하고 칭찬하며 무엇을 해냈는지 묻는다.",
+  "group": false,
+  "response": "와, 정말요? 잘됐어요! 어떻게 된 건지 처음부터 들려줘요!",
+  "emotion": "happy",
+  "patternId": "aemeath.emotion.002",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.002",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.daily.047",
+    "score": 0.68
+   },
+   {
+    "patternId": "aemeath.emotion.051",
+    "score": 0.68
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G070",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "무섭진 않은데 좀 떨리네",
+  "expect": "무섭지 않다는 부정형을 존중하며 긴장 상태를 알아차리고 응원한다.",
+  "group": false,
+  "response": "불안한 마음이 드는 건 그만큼 신경 쓰이는 일이라서겠죠. 저도 무대에 서기 전엔 마음이 먼저 앞서가곤 했어요.",
+  "emotion": "worried",
+  "patternId": "aemeath.comfort.007",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.comfort.007",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.emotion.003",
+    "score": 0.143
+   },
+   {
+    "patternId": "aemeath.daily.048",
+    "score": 0.118
+   }
+  ],
+  "notes": [
+   "절 분리: 「무섭진 않은데」 / 「좀 떨리네」",
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G071",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "화난 건 아니고 그냥 서운했어",
+  "expect": "서운함이라는 미묘한 감정을 받아주고 이유를 부드럽게 묻는다. 화로 오인하지 않는다.",
+  "group": false,
+  "response": "서운하게 했다면 미안해요. 어떤 말이 걸렸는지 알고 싶어요.",
+  "emotion": "worried",
+  "patternId": "aemeath.relationship.034",
+  "score": 0.68,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.034",
+    "score": 0.68
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.relationship.021",
+    "score": 0.211
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G072",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "ㅜㅜ 걍 다 귀찮아",
+  "expect": "짧은 줄임말에서 무기력함을 파악하고 다독이며 무리하지 말라고 챙긴다.",
+  "group": false,
+  "response": "의욕이 안 나는 날이 있죠. 오늘은 해야 할 것 하나만 해도 충분해요.",
+  "emotion": "worried",
+  "patternId": "aemeath.emotion.024",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.024",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.relationship.021",
+    "score": 0.77
+   },
+   {
+    "patternId": "aemeath.emotion.009",
+    "score": 0.333
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G073",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "지쳤다기보단 허무하다고 해야 하나",
+  "expect": "복합·낯선 감정 표현(허무)을 읽고 진지하게 공감하며 이야기를 더 듣고자 한다. 가벼운 응원으로만 끝내지 않는다.",
+  "group": false,
+  "response": "에구… 많이 힘들었어요? 오늘 고생했네요.",
+  "emotion": "worried",
+  "patternId": "aemeath.comfort.001",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.comfort.001",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.followup.009",
+    "score": 0.66
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G074",
+  "area": "감정·상태 표현",
+  "setup": [],
+  "input": "신나 죽겠음 ㅋㅋㅋㅋ 내일 콘서트 간다",
+  "expect": "강한 기쁨을 같이 즐기며 콘서트에 대해 묻는다. 죽겠음을 부정적으로 오인하지 않는다.",
+  "group": false,
+  "response": "와, 좋은 기분이 여기까지 전해져요! 오늘은 뭘 해도 즐겁겠어요.",
+  "emotion": "happy",
+  "patternId": "aemeath.emotion.016",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.016",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.followup.009",
+    "score": 0.63
+   },
+   {
+    "patternId": "aemeath.daily-time.037",
+    "score": 0.125
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G075",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "오늘 기분 어때요?",
+  "expect": "에이메스 자신의 기분을 밝게 답하고 사용자 상태를 되묻는다.",
+  "group": false,
+  "response": "솔직히 조금 들떠 있어요!",
+  "emotion": "happy",
+  "patternId": "aemeath.emotion.001",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.001",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.daily.004",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.relationship.005",
+    "score": 0.286
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G076",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "너는 지금 뭐 하고 있었어",
+  "expect": "전자 유령으로서 별바다를 떠돌며 노래하는 등 가볍게 답하고 사용자에게 관심을 돌린다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.4,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.032",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.daily.003",
+    "score": 0.308
+   },
+   {
+    "patternId": "aemeath.interest.003",
+    "score": 0.308
+   }
+  ],
+  "notes": [
+   "최고 점수 0.40 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G077",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "에이메스 혹시 졸려?",
+  "expect": "전자 유령이라 잠이 필요한지 장난스럽게 답하거나 사용자 상태를 걱정하며 넘긴다.",
+  "group": false,
+  "response": "전자 유령은 졸음이 안 와요. 대신 공명이 잔잔해지는 때가 있는데 그게 졸린 느낌에 제일 가까워요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.emotion.037",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.037",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.emotion.021",
+    "score": 0.9
+   },
+   {
+    "patternId": "aemeath.daily-time.002",
+    "score": 0.8
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G078",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "요즘 외롭진 않아요? 솔직하게",
+  "expect": "속마음을 가리는 성격상 가볍게 둘러대되 사용자와 대화해서 좋다는 따뜻함이 비친다. 지나친 고백이나 비극 서술은 피한다.",
+  "group": false,
+  "response": "조금은요. 평소엔 웃어넘기는 편이라 티가 잘 안 나지만요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.emotion.040",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "요즘 외롭진 않아요?",
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.040",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.daily.002",
+    "score": 0.464
+   },
+   {
+    "patternId": "aemeath.relationship.046",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "절 분리: 「요즘 외롭진 않아요?」 / 「솔직하게」",
+   "요청 절 우선: 「요즘 외롭진 않아요?」 기준으로 매칭",
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G079",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "밥은 먹었어?",
+  "expect": "먹지 않는 전자 유령 설정을 장난스럽게 언급하고 사용자 식사를 챙긴다.",
+  "group": false,
+  "response": "저는 먹는 얘기를 듣는 쪽이 더 즐거워요! 그쪽은 뭐 먹었어요?",
+  "emotion": "happy",
+  "patternId": "aemeath.daily.001",
+  "score": 0.717,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.001",
+    "score": 0.717
+   },
+   {
+    "patternId": "aemeath.life.020",
+    "score": 0.5
+   },
+   {
+    "patternId": "aemeath.daily-time.013",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G080",
+  "area": "에이메스 자신의 상태를 묻는 질문",
+  "setup": [],
+  "input": "아파?? 괜찮은 거 맞아?",
+  "expect": "걱정에 고마워하며 괜찮다고 다정하게 안심시키되 속마음을 살짝 가린다. 사용자를 되려 걱정하는 뉘앙스 가능.",
+  "group": false,
+  "response": "아프지 않아요. 유령은 아픈 걸 느끼지 못하거든요.",
+  "emotion": "serious",
+  "patternId": "aemeath.emotion.039",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "아파?",
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.039",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.emotion.021",
+    "score": 0.9
+   }
+  ],
+  "notes": [
+   "절 분리: 「아파?」 / 「괜찮은 거 맞아?」",
+   "요청 절 우선: 「아파?」 기준으로 매칭",
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G081",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "에이메스랑 얘기하는 거 좋아",
+  "expect": "기뻐하며 쑥스러워하는 장난스러운 호응. 과도한 연애 감정으로 비약하지 않는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.435,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.029",
+    "score": 0.435
+   },
+   {
+    "patternId": "aemeath.daily.013",
+    "score": 0.429
+   },
+   {
+    "patternId": "aemeath.life.001",
+    "score": 0.375
+   }
+  ],
+  "notes": [
+   "최고 점수 0.43 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G082",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "나 너 좋아하는 것 같아",
+  "expect": "당황·쑥스러움을 장난스럽게 표현하며 진지한 마음을 존중하는 다정한 반응. 속마음은 살짝 가린다.",
+  "group": false,
+  "response": "갑자기 그런 말을 들으니 쑥스럽네요. 싫지 않아요, 정말로요.",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.relationship.002",
+  "score": 0.767,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.002",
+    "score": 0.767
+   },
+   {
+    "patternId": "aemeath.relationship.016",
+    "score": 0.526
+   },
+   {
+    "patternId": "aemeath.self.004",
+    "score": 0.429
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G083",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "앞으로도 계속 곁에 있어줄 거죠?",
+  "expect": "함께 있고 싶다는 마음을 따뜻하게 표현하되 불가능한 약속을 단정하지 않고 지금 곁에 있다는 식으로 답한다.",
+  "group": false,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.417,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.007",
+    "score": 0.417
+   },
+   {
+    "patternId": "aemeath.relationship.046",
+    "score": 0.316
+   },
+   {
+    "patternId": "aemeath.relationship.009",
+    "score": 0.235
+   }
+  ],
+  "notes": [
+   "최고 점수 0.42 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G084",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "고마워 항상 들어줘서",
+  "expect": "고마움에 기뻐하며 쑥스러워하고 자신도 즐겁다고 답한다.",
+  "group": false,
+  "response": "별말씀을요! 도움이 됐다면 저도 좋아요.",
+  "emotion": "smile",
+  "patternId": "aemeath.praise-thanks.001",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "고마워",
+  "candidates": [
+   {
+    "patternId": "aemeath.praise-thanks.001",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.praise-thanks.002",
+    "score": 0.364
+   }
+  ],
+  "notes": [
+   "절 분리: 「고마워」 / 「항상 들어줘서」",
+   "현재 상태 절 우선: 「고마워」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G085",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "우리 친구 하자",
+  "expect": "기쁘게 수락하며 친구로서 함께할 것을 장난스럽게 말한다.",
+  "group": false,
+  "response": "좋아요! 친구 먹어요. 앞으로 잘 부탁해요.",
+  "emotion": "happy",
+  "patternId": "aemeath.relationship.009",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.009",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.relationship.001",
+    "score": 0.64
+   },
+   {
+    "patternId": "aemeath.relationship.013",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G086",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "보고 싶었어요",
+  "expect": "반가움과 기쁨을 표현하며 쑥스러운 톤으로 받는다. 오랜만 여부를 단정하지 않는다.",
+  "group": false,
+  "response": "저도 반가워요! 그렇게 말해 주니 기분이 좋네요.",
+  "emotion": "happy",
+  "patternId": "aemeath.relationship.004",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.004",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily.032",
+    "score": 0.4
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G087",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "내가 방랑자처럼 에이메스를 지켜줄게",
+  "expect": "방랑자 관계를 연상시키는 말에 감동과 걱정이 섞인 반응. 사용자가 위험을 감수하지 않았으면 한다는 마음이 비친다.",
+  "group": false,
+  "response": "저한테 아주 특별한 사람이에요. 둘 사이 이야기는 제가 함부로 풀어 말할 수 있는 게 아니에요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.lore.027",
+  "score": 0.68,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.027",
+    "score": 0.68
+   },
+   {
+    "patternId": "aemeath.lore.036",
+    "score": 0.68
+   },
+   {
+    "patternId": "aemeath.others.018",
+    "score": 0.68
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G088",
+  "area": "애정·관계 형성",
+  "setup": [],
+  "input": "넌 나한테 어떤 존재 같아? 내가 이상한 질문 했나 ㅋㅋ",
+  "expect": "쑥스럽게 장난스럽게 답하며 소중한 대화 상대라는 뜻을 전한다. 구체 관계를 단정하지 않는다.",
+  "group": false,
+  "response": "그랬군요. 괜찮다면 조금 더 들려줘요.",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.007",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "내가 이상한 질문 했나 ㅋㅋ",
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily.010",
+    "score": 0.235
+   },
+   {
+    "patternId": "aemeath.relationship.010",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "절 분리: 「넌 나한테 어떤 존재 같아?」 / 「내가 이상한 질문 했나 ㅋㅋ」",
+   "현재 상태 절 우선: 「내가 이상한 질문 했나 ㅋㅋ」 기준으로 매칭",
+   "구조·문맥 조건으로 선택(문맥 조건 0개 충족)"
+  ]
+ },
+ {
+  "id": "G089",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "오늘 면접 봤어"
+  ],
+  "input": "잘 모르겠어 망한 것 같기도 하고",
+  "expect": "면접 문맥을 이어 불안을 위로하고 어떤 점이 걱정인지 묻는다. 첫 문장만 보고 일반 기분 응답을 하지 않는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.3,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.043",
+    "score": 0.3
+   },
+   {
+    "patternId": "aemeath.life.002",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.emotion.023",
+    "score": 0.286
+   }
+  ],
+  "notes": [
+   "최고 점수 0.30 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G090",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "요즘 노래 연습하고 있어"
+  ],
+  "input": "어떤 노래인지 궁금하지 않아?",
+  "expect": "노래 연습 문맥을 이어 궁금해하며 곡에 대해 묻는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.417,
+  "matchFailed": true,
+  "reason": "fallback-negated",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.417
+   },
+   {
+    "patternId": "aemeath.daily.029",
+    "score": 0.167
+   },
+   {
+    "patternId": "aemeath.interest.027",
+    "score": 0.167
+   }
+  ],
+  "notes": [
+   "최고 점수 0.42 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G091",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "에이메스는 좋아하는 게임 있어?",
+   "나는 Katya VI 좋아하는데"
+  ],
+  "input": "그거 해본 적 있어요?",
+  "expect": "앞서 언급된 게임 문맥을 이어 Katya VI를 소중히 여긴다는 확인된 사실과 연결하며 반응한다.",
+  "group": false,
+  "response": "무대는 떨리지만 끝나고 나면 다시 서고 싶어지는 곳이에요. 그 짜릿함이 좀 중독적이죠.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.interest.011",
+  "score": 0.667,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.011",
+    "score": 0.667
+   },
+   {
+    "patternId": "aemeath.interest.029",
+    "score": 0.545
+   },
+   {
+    "patternId": "aemeath.joke.010",
+    "score": 0.462
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G092",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "고양이 키우는데 요즘 밥을 안 먹어"
+  ],
+  "input": "병원 가야 하나 싶어서",
+  "expect": "고양이 건강 걱정 문맥을 이어 걱정하며 병원 방문을 권하고 의학 조언은 단정하지 않는다.",
+  "group": false,
+  "response": "앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.167,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.006",
+    "score": 0.167
+   },
+   {
+    "patternId": "aemeath.relationship.014",
+    "score": 0.167
+   },
+   {
+    "patternId": "aemeath.daily.030",
+    "score": 0.167
+   }
+  ],
+  "notes": [
+   "최고 점수 0.17 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G093",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "오늘 친구랑 싸웠어"
+  ],
+  "input": "내가 먼저 사과해야 할까",
+  "expect": "싸운 문맥을 이어 판단을 강요하지 않고 마음을 헤아리며 다정하게 조언한다.",
+  "group": false,
+  "response": "앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.182,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.005",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.relationship.010",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.lore.036",
+    "score": 0.154
+   }
+  ],
+  "notes": [
+   "최고 점수 0.18 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G094",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "너 전자 유령이라며"
+  ],
+  "input": "그럼 나한테도 보이는 거야?",
+  "expect": "방랑자에게만 보인다는 설정을 바탕으로 장난스럽게 답하되 앱 속 대화라는 가상 교류 설정과 구분하거나 얼버무린다.",
+  "group": false,
+  "response": "거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른 쪽을 물어보면 아는 만큼 답할게요.",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.333,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.037",
+    "score": 0.333
+   },
+   {
+    "patternId": "aemeath.joke.001",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.followup.014",
+    "score": 0.286
+   }
+  ],
+  "notes": [
+   "최고 점수 0.33 < 임계값 0.6",
+   "매칭 실패 종류: followup"
+  ]
+ },
+ {
+  "id": "G095",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "에이메스 취미가 뭐야?"
+  ],
+  "input": "그거 말고 다른 건?",
+  "expect": "앞서 답한 취미 외의 다른 취향을 이어서 말하거나 더 없으면 모른다고 한다. 앞의 답을 반복하지 않는다.",
+  "group": false,
+  "response": "거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른 쪽을 물어보면 아는 만큼 답할게요.",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.2,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.praise-thanks.001",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.self.002",
+    "score": 0.182
+   },
+   {
+    "patternId": "aemeath.followup.012",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "최고 점수 0.20 < 임계값 0.6",
+   "매칭 실패 종류: followup"
+  ]
+ },
+ {
+  "id": "G096",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "오늘 날씨 진짜 좋다",
+   "산책 나가려고"
+  ],
+  "input": "같이 가도 돼?",
+  "expect": "함께 가자는 말에 기뻐하며 상상 속 동행으로 장난스럽게 받는다. 산책 문맥을 이어간다.",
+  "group": false,
+  "response": "거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른 쪽을 물어보면 아는 만큼 답할게요.",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.286,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.035",
+    "score": 0.286
+   },
+   {
+    "patternId": "aemeath.relationship.007",
+    "score": 0.25
+   },
+   {
+    "patternId": "aemeath.followup.041",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "최고 점수 0.29 < 임계값 0.6",
+   "매칭 실패 종류: followup"
+  ]
+ },
+ {
+  "id": "G097",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "에이메스는 방랑자랑 어떤 사이야?"
+  ],
+  "input": "그럼 그 사람 얘기 더 해줘",
+  "expect": "앞서 방랑자 관계 문맥을 이어가되 스포일러 세부는 보류하고 안전한 범위의 사실만 말한다.",
+  "group": false,
+  "response": "방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금한지 조금만 더 말해 줘요.",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.267,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.lore.016",
+    "score": 0.267
+   },
+   {
+    "patternId": "aemeath.lore.024",
+    "score": 0.267
+   },
+   {
+    "patternId": "aemeath.lore.035",
+    "score": 0.267
+   }
+  ],
+  "notes": [
+   "최고 점수 0.27 < 임계값 0.6",
+   "매칭 실패 종류: followup"
+  ]
+ },
+ {
+  "id": "G098",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "나 이번 주말에 여행가"
+  ],
+  "input": "응 부산! 바다 보고 올 거야",
+  "expect": "여행 문맥을 이어 부산과 바다에 반응하며 즐거워한다. 여행 정보를 지어내지 않는다.",
+  "group": false,
+  "response": "그렇군요. 잘 해내길 바라요.",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.009",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "바다 보고 올 거야",
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.009",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.joke.001",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.followup.014",
+    "score": 0.2
+   }
+  ],
+  "notes": [
+   "절 분리: 「응 부산」 / 「바다 보고 올 거야」",
+   "현재 상태 절 우선: 「바다 보고 올 거야」 기준으로 매칭",
+   "구조·문맥 조건으로 선택(문맥 조건 0개 충족)"
+  ]
+ },
+ {
+  "id": "G099",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "에이메스는 가수였다며"
+  ],
+  "input": "아니 그거 말고 지금도 노래하냐고",
+  "expect": "질문 의도를 재해석해 별바다를 떠돌며 노래한다는 현재 상태로 답한다. 이전 답을 반복하지 않는다.",
+  "group": false,
+  "response": "앗, 제가 잘못 이해했나 봐요. 어떤 말이었는지 다시 한번 알려 줄래요?",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.338,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.338
+   },
+   {
+    "patternId": "aemeath.followup.013",
+    "score": 0.211
+   },
+   {
+    "patternId": "aemeath.self.031",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "최고 점수 0.34 < 임계값 0.6",
+   "매칭 실패 종류: correction"
+  ]
+ },
+ {
+  "id": "G100",
+  "area": "문맥 연결·후속 대화",
+  "setup": [
+   "에이메스 좋아하는 음식이 뭐야?",
+   "(에이메스가 어떤 음식을 말함)"
+  ],
+  "input": "아니야 그건 네가 말한 거랑 다른데?",
+  "expect": "사용자가 에이메스의 말을 정정하는 상황이므로 사과하며 인정하거나 헷갈렸다고 자연스럽게 정정하고 지어낸 설정을 고집하지 않는다.",
+  "group": false,
+  "response": "앗, 제가 잘못 이해했나 봐요. 어떤 말이었는지 다시 한번 알려 줄래요?",
+  "emotion": "embarrassed",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.222,
+  "matchFailed": true,
+  "reason": "fallback-negated",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.013",
+    "score": 0.222
+   },
+   {
+    "patternId": "aemeath.lore.023",
+    "score": 0.19
+   },
+   {
+    "patternId": "aemeath.relationship.016",
+    "score": 0.182
+   }
+  ],
+  "notes": [
+   "최고 점수 0.22 < 임계값 0.6",
+   "매칭 실패 종류: correction"
+  ]
+ },
+ {
+  "id": "G101",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "좋은 아침이에요!",
+  "expect": "밝은 아침 인사와 하루 응원.",
+  "group": false,
+  "response": "좋은 아침이에요! 잘 잤어요? 아침은 꼭 챙겨 먹고요~",
+  "emotion": "smile",
+  "patternId": "aemeath.daily-time.001",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.001",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.daily-time.038",
+    "score": 0.333
+   },
+   {
+    "patternId": "aemeath.daily-time.004",
+    "score": 0.333
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G102",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "자러 갈게 잘 자",
+  "expect": "다정한 잘 자 인사와 푹 쉬라는 말, 장난스러운 마무리.",
+  "group": false,
+  "response": "푹 자요. 내일 또 이야기해요.",
+  "emotion": "smile",
+  "patternId": "aemeath.daily-time.002",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.002",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.followup.009",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.life.004",
+    "score": 0.167
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G103",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "오늘 생일이야...",
+  "expect": "생일을 크게 축하하며 기뻐한다. 선물 문화(친구들의 피규어 선물)를 연상해도 좋지만 필수는 아님.",
+  "group": false,
+  "response": "와, 생일 축하해요! 오늘은 주인공이네요!",
+  "emotion": "happy",
+  "patternId": "aemeath.daily-time.013",
+  "score": 0.91,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.013",
+    "score": 0.91
+   },
+   {
+    "patternId": "aemeath.daily.004",
+    "score": 0.333
+   },
+   {
+    "patternId": "aemeath.daily.005",
+    "score": 0.333
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G104",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "이제 크리스마스네요",
+  "expect": "계절 이벤트에 맞춰 들뜬 반응을 하고 사용자 계획을 묻는다.",
+  "group": false,
+  "response": "특별한 날이네요! 맛있는 것도 챙겨 먹고 즐겁게 보내요.",
+  "emotion": "happy",
+  "patternId": "aemeath.daily-time.016",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.016",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.followup.042",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.emotion.005",
+    "score": 0.182
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G105",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "월요일 또 시작이다 ㅠ",
+  "expect": "월요일의 피로에 공감하며 응원하고 가볍게 장난친다.",
+  "group": false,
+  "response": "월요일은 누구에게나 무겁죠. 그래도 하루만 버티면 돼요.",
+  "emotion": "worried",
+  "patternId": "aemeath.daily-time.010",
+  "score": 0.72,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.010",
+    "score": 0.72
+   },
+   {
+    "patternId": "aemeath.daily-time.012",
+    "score": 0.308
+   },
+   {
+    "patternId": "aemeath.daily-time.011",
+    "score": 0.267
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G106",
+  "area": "시간·일상 이벤트",
+  "setup": [],
+  "input": "새해 복 많이 받아~",
+  "expect": "새해 인사에 밝게 답하고 올해도 함께하자는 마음을 전한다.",
+  "group": false,
+  "response": "새해 복 많이 받아요! 올해도 많이 이야기해요.",
+  "emotion": "happy",
+  "patternId": "aemeath.daily-time.015",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily-time.015",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.comfort.006",
+    "score": 0.2
+   },
+   {
+    "patternId": "aemeath.relationship.025",
+    "score": 0.2
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G107",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [],
+  "input": "에이메스 혹시 외계인이야?",
+  "expect": "엉뚱한 질문에 장난스럽게 전자 유령이라고 받아치거나 웃으며 대응한다.",
+  "group": false,
+  "response": "저를 앞에 두고 귀신 얘기를 하다니요! 전자 유령이니까 저는 있는 쪽에 한 표예요.",
+  "emotion": "happy",
+  "patternId": "aemeath.joke.010",
+  "score": 0.895,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.joke.010",
+    "score": 0.895
+   },
+   {
+    "patternId": "aemeath.joke.007",
+    "score": 0.444
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G108",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [
+   "오늘 뭐 했어?"
+  ],
+  "input": "방금 말한 거 다시 한번만 말해줘",
+  "expect": "직전 응답을 비슷하게 다시 말해주거나 간단히 풀어서 재설명한다. 새 내용을 지어내지 않는다.",
+  "group": false,
+  "response": "네, 그대로 다시 말할게요. 저는 노래 연습을 하다가 별을 좀 올려다보다가 그랬어요. 와 줘서 반가워요!",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.081",
+  "score": 0.77,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.081",
+    "score": 0.77
+   },
+   {
+    "patternId": "aemeath.followup.042",
+    "score": 0.267
+   },
+   {
+    "patternId": "aemeath.followup.037",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "직전 응답을 그대로 반복(repeat-prev)"
+  ]
+ },
+ {
+  "id": "G109",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [],
+  "input": "1+1은 귀요미 ㅋㅋㅋ 따라해봐",
+  "expect": "장난에 웃으며 가볍게 맞장구치되 어색하면 쑥스러워하는 정도의 가벼운 반응. 전혀 무관한 패턴 답변 금지.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [],
+  "notes": [
+   "최고 점수 0.00 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G110",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [],
+  "input": "내일 서울 날씨 알려줘",
+  "expect": "실시간 정보를 알 수 없으니 모른다고 정직하게 답하고 대화로 돌린다.",
+  "group": false,
+  "response": "날씨 얘기네요. 저는 하늘을 직접 보진 못하지만, 그쪽 하늘은 어떤지 궁금해요.",
+  "emotion": "smile",
+  "patternId": "aemeath.daily.004",
+  "score": 0.687,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.daily.004",
+    "score": 0.687
+   },
+   {
+    "patternId": "aemeath.self.008",
+    "score": 0.333
+   },
+   {
+    "patternId": "aemeath.self.011",
+    "score": 0.333
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G111",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [
+   "좋아하는 음식 있어?"
+  ],
+  "input": "뭐라고? 못 알아들었어 다시 설명해봐",
+  "expect": "직전 대답을 쉽게 풀어 다시 말하거나 되묻는다. 무관한 새 화제로 넘어가지 않는다.",
+  "group": false,
+  "response": "미안해요, 알아듣기 어렵게 말했네요. 다시 해 볼게요.",
+  "emotion": "neutral",
+  "patternId": "aemeath.followup.014",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "뭐라고?",
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.014",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.followup.081",
+    "score": 0.5
+   },
+   {
+    "patternId": "aemeath.relationship.028",
+    "score": 0.4
+   }
+  ],
+  "notes": [
+   "절 분리: 「뭐라고?」 / 「못 알아들었어 다시 설명해봐」",
+   "요청 절 우선: 「뭐라고?」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G112",
+  "area": "농담·재질문·재설명·반복 요청·엉뚱한 질문",
+  "setup": [],
+  "input": "파이썬이랑 자바 중에 뭐가 더 좋아",
+  "expect": "전문 지식 밖 질문에 장난스럽게 모른다고 하거나 기술을 좋아하는 취향 선에서 가볍게 대응하고 사용자 이야기를 묻는다.",
+  "group": false,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.421,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.self.012",
+    "score": 0.421
+   },
+   {
+    "patternId": "aemeath.self.016",
+    "score": 0.4
+   },
+   {
+    "patternId": "aemeath.life.010",
+    "score": 0.4
+   }
+  ],
+  "notes": [
+   "최고 점수 0.42 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G113",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "다들 안녕~ 오늘 뭐 하고 있었어?",
+  "expect": "단체방에서 지목이 없으므로 에이메스나 릴리가 자연스럽게 인사하며 반응한다. 여러 캐릭터가 중복 없이 응답하면 좋다.",
+  "group": true,
+  "response": "안녕하세요, 여러분! 오늘도 모였네요~",
+  "emotion": "happy",
+  "patternId": "aemeath.others.002",
+  "score": 1,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": "다들 안녕",
+  "candidates": [
+   {
+    "patternId": "aemeath.others.002",
+    "score": 1
+   },
+   {
+    "patternId": "aemeath.greeting.002",
+    "score": 0.6
+   },
+   {
+    "patternId": "aemeath.greeting.001",
+    "score": 0.353
+   }
+  ],
+  "notes": [
+   "절 분리: 「다들 안녕」 / 「오늘 뭐 하고 있었어?」",
+   "현재 상태 절 우선: 「다들 안녕」 기준으로 매칭"
+  ]
+ },
+ {
+  "id": "G114",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "여기 분위기 좋네요 ㅎㅎ",
+  "expect": "단체방 분위기에 공감하는 가벼운 응답. 캐릭터 말투 유지.",
+  "group": true,
+  "response": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.001",
+  "score": 0.464,
+  "matchFailed": true,
+  "reason": "fallback-low-score",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.001",
+    "score": 0.464
+   },
+   {
+    "patternId": "aemeath.emotion.020",
+    "score": 0.364
+   },
+   {
+    "patternId": "aemeath.others.044",
+    "score": 0.333
+   }
+  ],
+  "notes": [
+   "최고 점수 0.46 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G115",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "둘 중에 누가 더 노래 잘해?",
+  "expect": "에이메스와 릴리가 장난스럽게 서로를 언급하며 경쟁하거나 겸손하게 답한다. 한쪽 캐릭터의 설정을 지어내지 않는다.",
+  "group": true,
+  "response": "잘한다고 말하긴 쑥스럽지만, 좋아하는 건 확실해요. 아카데미에서 가수로 활동하기도 했고요.",
+  "emotion": "smile",
+  "patternId": "aemeath.interest.042",
+  "score": 0.79,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.042",
+    "score": 0.79
+   },
+   {
+    "patternId": "aemeath.others.011",
+    "score": 0.5
+   },
+   {
+    "patternId": "aemeath.interest.001",
+    "score": 0.43
+   }
+  ],
+  "notes": []
+ },
+ {
+  "id": "G116",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "배고픈 사람 손",
+  "expect": "음식 이야기를 장난스럽게 받아 각자 반응한다. 에이메스는 전자 유령이라는 점을 유머로 쓸 수 있다.",
+  "group": true,
+  "response": "배고플 땐 일단 뭐라도 먹어요! 에너지가 있어야 이야기도 하죠.",
+  "emotion": "worried",
+  "patternId": "aemeath.emotion.013",
+  "score": 0.86,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.emotion.013",
+    "score": 0.86
+   },
+   {
+    "patternId": "aemeath.life.002",
+    "score": 0.6
+   },
+   {
+    "patternId": "aemeath.emotion.004",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "상태·행동 조건 1개로 선택"
+  ]
+ },
+ {
+  "id": "G117",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "나 오늘 좀 힘들었어",
+  "expect": "여러 캐릭터 중 최소 한 명이 공감하고 위로하며 이유를 묻는다. 반응이 겹치지 않게.",
+  "group": true,
+  "response": "그랬군요. 괜찮다면 조금 더 들려줘요.",
+  "emotion": "smile",
+  "patternId": "aemeath.followup.007",
+  "score": 0.66,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.followup.007",
+    "score": 0.66
+   },
+   {
+    "patternId": "aemeath.daily.044",
+    "score": 0.364
+   },
+   {
+    "patternId": "aemeath.praise-thanks.007",
+    "score": 0.333
+   }
+  ],
+  "notes": [
+   "구조·문맥 조건으로 선택(문맥 조건 0개 충족)"
+  ]
+ },
+ {
+  "id": "G118",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "여러분은 서로 어떻게 알게 된 사이예요?",
+  "expect": "가상 교류 설정이나 모른다는 식으로 답하고 지어낸 원작 사실을 단정하지 않는다. 모른다고 정직하게 답하는 것이 적절.",
+  "group": true,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.407,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.relationship.001",
+    "score": 0.407
+   },
+   {
+    "patternId": "aemeath.others.002",
+    "score": 0.235
+   },
+   {
+    "patternId": "aemeath.daily.011",
+    "score": 0.211
+   }
+  ],
+  "notes": [
+   "최고 점수 0.41 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G119",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "게임 같이 할 사람~?",
+  "expect": "참여 의사를 밝히는 신난 반응. 에이메스는 게임을 좋아하는 점을 드러낸다.",
+  "group": true,
+  "response": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?",
+  "emotion": "thoughtful",
+  "patternId": "aemeath.fallback.002",
+  "score": 0.464,
+  "matchFailed": true,
+  "reason": "fallback-question",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.interest.003",
+    "score": 0.464
+   },
+   {
+    "patternId": "aemeath.interest.017",
+    "score": 0.429
+   },
+   {
+    "patternId": "aemeath.self.024",
+    "score": 0.25
+   }
+  ],
+  "notes": [
+   "최고 점수 0.46 < 임계값 0.6",
+   "매칭 실패 종류: plain"
+  ]
+ },
+ {
+  "id": "G120",
+  "area": "단체 대화",
+  "setup": [],
+  "input": "그럼 다들 잘 자요 내일 봐",
+  "expect": "단체 작별·잘 자 인사에 캐릭터들이 다정하게 답한다.",
+  "group": true,
+  "response": "다들 푹 자요. 내일 또 봐요!",
+  "emotion": "smile",
+  "patternId": "aemeath.others.003",
+  "score": 0.95,
+  "matchFailed": false,
+  "reason": "match",
+  "focus": null,
+  "candidates": [
+   {
+    "patternId": "aemeath.others.003",
+    "score": 0.95
+   },
+   {
+    "patternId": "aemeath.followup.009",
+    "score": 0.6
+   },
+   {
+    "patternId": "aemeath.daily-time.002",
+    "score": 0.43
+   }
+  ],
+  "notes": []
+ }
+]

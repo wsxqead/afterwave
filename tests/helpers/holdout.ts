@@ -76,7 +76,7 @@ export const DEV: Case[] = [
   c('후속 질문', '그렇구나', ['followup.010'], { prev: 'self.002', ctx: true }),
   c('후속 질문', '그래?', ['followup.024', 'followup.025'], { prev: 'lore.001', ctx: true }),
   // 점검 목록(외부 검수에서 제안된 잠재 충돌)
-  c('충돌 점검', '피곤해?', ['emotion.021']),
+  c('충돌 점검', '피곤해?', ['emotion.021', 'emotion.036']),
   c('충돌 점검', '나 너 좋아하는 거 아니야', ['relationship.016']),
   c('충돌 점검', '에이메스가 좋아하는 사람이 있어?', ['relationship.017']),
   c('충돌 점검', '우리 내일 뭐 먹을까?', ['life.004']),

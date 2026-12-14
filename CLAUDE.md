@@ -52,6 +52,7 @@
 - 캐릭터 등록: `src/features/characters/data.ts` (`releaseCycle`, `availability`, `researchStatus`, `verification`). **활성 캐릭터만** 화면 노출·대화 생성 가능 (`ACTIVE_CHARACTERS`, `getActiveCharacter`).
 - 단체방 인원 정책: `src/features/chat/policy.ts` (최소 2, 최대 = min(10, 활성 캐릭터 수)). 화면에 숫자를 하드코딩하지 않는다.
 - 응답은 `src/engines/dialogue`의 `DialogueEngine` 인터페이스를 통한다. `appEngine` = 패턴이 있는 캐릭터(현재 에이메스 **초안** 500개, `characters/aemeath/dialogues/draft-500.json`. `draft-30/100/250.json`은 고정 기준본이며 앱이 읽지 않는다)는 오프라인 패턴 엔진, 나머지는 Mock. 엔진 상세는 docs/03.
+- UI 디자인: 색은 직접 쓰지 않고 `src/theme`의 토큰·`useTheme()`·`useCharacterTheme()`만 쓴다(라이트/다크/시스템, 캐릭터 테마는 `characterThemes.ts` 표). 이미지는 `ArtFigure`로 표시(실제 캐릭터 영역 기준, `artMeta.ts`). 상세는 docs/01.
 - 로컬 이미지: `local-assets/`(Git 제외) → `npm run assets` → `src/generated/localAssets.ts`(Git 제외, 직접 수정 금지). 규칙은 local-assets/README.md.
 - 패턴 검토용 문서는 JSON에서 `npm run export:review`로 생성(Markdown 직접 수정 금지).
 - 경로 별칭 `@/` = `src/`. 대화·설정은 아직 메모리 저장(Phase 5에서 SQLite).

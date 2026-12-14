@@ -21,7 +21,7 @@ describe.skipIf(!inFile)('최종 평가 입력 실행', () => {
       for (const s of k.setup ?? []) c.ask(s);
       const turns = c.ask(k.input);
       const t = turns.find((x) => x.speakerId === 'aemeath')!;
-      return { ...k, response: t.text, emotion: t.emotion, patternId: t.patternId ?? null, score: t.debug?.score ?? null, matchFailed: t.debug?.matchFailed ?? null, reason: t.debug?.reason ?? null };
+      return { ...k, response: t.text, emotion: t.emotion, patternId: t.patternId ?? null, score: t.debug?.score ?? null, matchFailed: t.debug?.matchFailed ?? null, reason: t.debug?.reason ?? null, focus: t.debug?.focus ?? null, candidates: t.debug?.candidates ?? [], notes: t.debug?.notes ?? [] };
     });
     fs.writeFileSync(process.env.FINAL_EVAL_OUT!, JSON.stringify(out, null, 1));
   });

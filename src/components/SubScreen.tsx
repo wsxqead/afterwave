@@ -8,7 +8,7 @@ export function SubScreen({ title, children }: { title: string; children: ReactN
   return (
     <Screen>
       <Header title={title} />
-      <ScrollView contentContainerStyle={{ padding: 16, gap: 14, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ padding: 16, gap: 20, paddingBottom: 40 }} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
     </Screen>

@@ -23,7 +23,8 @@ export type StateName =
   | 'stuffy'
   | 'excited'
   | 'lethargic'
-  | 'insomnia';
+  | 'insomnia'
+  | 'anger';
 
 const STATE_STEMS: Record<StateName, RegExp> = {
   sleepy: /졸[려리린렸릴립]|졸음|잠이 와|잠 와|잠이 쏟아|눈이 (자꾸 |계속 )?감[겨기]|눈꺼풀|하품/g,
@@ -45,7 +46,8 @@ const STATE_STEMS: Record<StateName, RegExp> = {
   excited: /설레|설렌|두근|기대돼|기대된/g,
   lethargic: /의욕이 (없|안)|무기력|아무것도 하기 싫|귀찮|재미가 없|재미없|만사|늘어져|손에 안 잡/g,
   // 불면: "잠이 안 와"처럼 부정이 어휘에 들어 있는 상태(부정 판정과 무관하게 긍정 출현으로 센다)
-  insomnia: /잠이? 안 ?[와오]|잠이 안 ?온|잠이 안 ?드|잠이 오지|잠을 (통 |도무지 )?(못|안) ?(자|잤|잘)|잠을 설|잠 설|잠 못|뒤척|불면|못 잤|못 자서|못 자겠|잠들지 못|잠들기 힘/g,
+  anger: /화가 (나|치밀|솟)|화나|화났|짜증|열받|열 받|빡치|분노|약 오르|억울/g,
+  insomnia: /새벽에 (자꾸 )?(깨|눈이 떠)|중간에 (자꾸 )?깨|자꾸 깨|잠이? 안 ?[와오]|잠이 안 ?온|잠이 안 ?드|잠이 오지|잠을 (통 |도무지 )?(못|안) ?(자|잤|잘)|잠을 설|잠 설|잠 못|뒤척|불면|못 잤|못 자서|못 자겠|잠들지 못|잠들기 힘/g,
 };
 
 export interface StateHit {
@@ -87,6 +89,9 @@ export function detectStates(norm: string): Map<StateName, StateHit> {
     const h = out.get('pain') ?? { pos: false, neg: false, past: false, last: 0 };
     out.set('pain', { pos: false, neg: true, past: h.past, last: h.last });
   }
+  // "기분이 좋진 않아"처럼 기쁨·행복의 부정은 기분이 좋지 않은 상태(lowmood)로 본다
+  const joy = out.get('joy');
+  if (joy && joy.neg && !joy.pos && !out.get('lowmood')?.pos) out.set('lowmood', { pos: true, neg: false, past: false, last: joy.last });
   return out;
 }
 

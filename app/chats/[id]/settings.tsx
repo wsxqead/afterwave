@@ -5,68 +5,58 @@ import { getCharacter } from '@/features/characters';
 import { SubScreen } from '@/components/SubScreen';
 import { Avatar } from '@/components/Avatar';
 import { Button } from '@/components/Button';
-import { GlassCard } from '@/components/GlassCard';
+import { Section } from '@/components/Section';
 import { Notice } from '@/components/Notice';
 import { useChat } from '@/stores/chat';
-import { colors, radius, touch, type as t } from '@/theme/tokens';
+import { fontSize, touch } from '@/theme/tokens';
+import { useTheme } from '@/theme/ThemeProvider';
 
 export default function GroupSettings() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
+  const { c } = useTheme();
   const conv = useChat((s) => s.conversations[id ?? '']);
   const [title, setTitle] = useState(conv?.title ?? '');
   if (!conv)
     return (
       <SubScreen title="단체방 설정">
-        <Text style={{ color: colors.textDim }}>대화방을 찾을 수 없어요.</Text>
+        <Text style={{ color: c.textDim }}>대화방을 찾을 수 없어요.</Text>
       </SubScreen>
     );
 
   return (
     <SubScreen title="단체방 설정">
-      <GlassCard style={{ gap: 10 }}>
-        <Text style={t.h2}>이름</Text>
-        <TextInput
-          value={title}
-          onChangeText={setTitle}
-          maxLength={24}
-          style={{
-            minHeight: touch,
-            borderRadius: radius.md,
-            backgroundColor: colors.surface,
-            paddingHorizontal: 14,
-            color: colors.text,
-            borderWidth: 1,
-            borderColor: colors.border,
-          }}
-          accessibilityLabel="단체방 이름"
-        />
-        <Button
-          label="이름 저장"
-          variant="ghost"
-          disabled={!title.trim() || title === conv.title}
-          onPress={() => useChat.getState().renameGroup(conv.id, title.trim())}
-        />
-      </GlassCard>
-      <GlassCard style={{ gap: 12 }}>
-        <Text style={t.h2}>참여 캐릭터 ({conv.participantIds.length})</Text>
+      <View style={{ gap: 10 }}>
+        <Section title="이름">
+          <View style={{ paddingHorizontal: 16 }}>
+            <TextInput
+              value={title}
+              onChangeText={setTitle}
+              maxLength={24}
+              placeholderTextColor={c.textFaint}
+              style={{ minHeight: touch + 4, color: c.text, fontSize: fontSize.body, ...({ outlineStyle: 'none' } as object) }}
+              accessibilityLabel="단체방 이름"
+            />
+          </View>
+        </Section>
+        <Button label="이름 저장" variant="secondary" compact disabled={!title.trim() || title === conv.title} onPress={() => useChat.getState().renameGroup(conv.id, title.trim())} />
+      </View>
+      <Section title={`참여 캐릭터 · ${conv.participantIds.length}`}>
         {conv.participantIds.map((pid) => {
-          const c = getCharacter(pid);
-          return c ? (
-            <View key={pid} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <Avatar character={c} size={40} />
-              <Text style={{ color: colors.text }}>{c.nameKo}</Text>
+          const ch = getCharacter(pid);
+          return ch ? (
+            <View key={pid} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 56, paddingHorizontal: 16, paddingVertical: 8 }}>
+              <Avatar character={ch} size={38} />
+              <Text style={{ color: c.text, fontSize: fontSize.body }}>{ch.nameKo}</Text>
             </View>
           ) : null;
         })}
-      </GlassCard>
-      <Notice>
-        참여자 추가/제거와 자동 발언자 결정은 아직 지원하지 않습니다. 단체 대화의 응답은 Mock이며, 지목하지 않으면 앞선 최대 3명이 순서대로
-        답합니다.
-      </Notice>
+      </Section>
+      <Notice>참여자 추가·제거와 자동 발언자 결정은 아직 지원하지 않아요. 지목하지 않으면 앞선 최대 3명이 순서대로 답해요.</Notice>
       <Button
         variant="danger"
         label="단체방 삭제"
+        block
         onPress={() => {
           useChat.getState().deleteConversation(conv.id);
           router.replace('/chats');

@@ -1,4 +1,5 @@
 import { compact, hasNegation, looksLikeQuestion, normalize } from './normalize';
+import { detectStates } from './states';
 
 /**
  * 발화의 구조적 특징(시제·답변 유형·질문 여부)과 절 분리. 형태소 분석이 아닌 단순 규칙이며,
@@ -144,7 +145,10 @@ export function analyzeTraits(raw: string): Traits {
     ack: laughOnly || is(ACK),
     dismiss: is(DISMISS) || RELUCTANT.test(norm),
     // 2인칭이 주어인 질문, 또는 1인칭 없이 2인칭 주어로 시작하는 서술("너 피곤해 보여")
-    aboutChar: question ? PRON.test(norm) || NAME_P.test(norm) || NAME_BARE.test(norm) : (PRON.test(norm) || NAME_P.test(norm)) && !FIRST.test(norm),
+    // 2인칭 주어가 생략된 예/아니오 상태 질문("혹시 지금 아픈 데 있어요?", "피곤해?")도 상대(에이메스)에게 묻는 말이다
+    aboutChar: question
+      ? PRON.test(norm) || NAME_P.test(norm) || NAME_BARE.test(norm) || (!WH.test(norm) && !FIRST.test(norm) && detectStates(norm).size > 0)
+      : (PRON.test(norm) || NAME_P.test(norm)) && !FIRST.test(norm),
     yesno: question && !WH.test(norm),
   };
 }

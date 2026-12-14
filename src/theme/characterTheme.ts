@@ -1,20 +1,8 @@
-import type { Character, CharacterTheme } from '@/types';
-import { colors, elementColors } from './tokens';
+import type { Character } from '@/types';
+import type { Scheme } from './colors';
+import { resolveCharacterTheme, type ResolvedCharacterTheme } from './characterThemes';
 
-export type { CharacterTheme };
+export type { ResolvedCharacterTheme };
 
-/** 캐릭터별 독립 테마 덮어쓰기 지점. 현재는 비어 있고 속성 색상 기본값을 사용한다. */
-const overrides: Record<string, Partial<CharacterTheme>> = {};
-
-export function characterTheme(ch: Character): CharacterTheme {
-  const base = elementColors[ch.element];
-  return {
-    accent: base.accent,
-    secondary: colors.lavender,
-    background: base.deep,
-    bubble: colors.surfaceStrong,
-    imageRef: null,
-    emotionImages: {},
-    ...overrides[ch.id],
-  };
-}
+/** 캐릭터 + 현재 모드(light/dark)로 계산된 테마. 화면에서는 useCharacterTheme(ch)를 쓴다. */
+export const characterTheme = (ch: Character | undefined, scheme: Scheme): ResolvedCharacterTheme => resolveCharacterTheme(ch, scheme);

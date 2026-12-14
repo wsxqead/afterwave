@@ -110,7 +110,8 @@ export interface DialoguePattern {
   excludeKeywords: string[];
   /** 적용·문맥 조건 (엔진 Phase 4에서 형식 확정 전까지 자유 문자열) */
   conditions: string[];
-  responses: { text: string; emotion: Emotion }[];
+  /** `for`: 매칭 실패(fallback) 패턴에서만 쓰는 선택 태그. 실패 종류(correction·lore·followup·char·emotion)에 맞는 후보를 우선 고른다. 태그가 없는 후보는 기본 후보. */
+  responses: { text: string; emotion: Emotion; for?: string[] }[];
   followUpTopics: string[];
   /** 기억 저장 조건·상태 변경 (Phase 5 전까지 비워 둠) */
   memoryRule: string | null;

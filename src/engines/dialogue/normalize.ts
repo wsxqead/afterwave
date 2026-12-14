@@ -85,3 +85,19 @@ export function extractUserName(raw: string): string | null {
   const r2 = /(?:저는|나는|난|전)\s*([가-힣A-Za-z0-9]{1,8}?)\s*(?:이?라고\s*(?:해요|해|합니다|불러\s*(?:줘|주세요)?|불러요))/.exec(t);
   return r2 ? r2[1]! : null;
 }
+
+/** 점수 계산에서 내용어로 세지 않는 군말·대명사(특정 캐릭터와 무관한 일반 한국어) */
+const FILLER = new Set(['혹시', '좀', '진짜', '정말', '너무', '그냥', '막', '되게', '완전', '아', '어', '음', '나', '난', '내', '저', '전', '제', '너', '넌', '네가', '니가', '우리', '그리고', '근데', '그런데', '아니', '약간']);
+const PARTICLE_TAIL = /(에서는|으로는|이랑|한테|에게|으로|에서|랑|은|는|이|가|을|를|에|와|과|도|만|의|로|야|아|요|죠|네)$/;
+/** 입력에서 조사·군말을 뺀 내용어의 글자 수와 어절 수. 키워드 커버리지의 분모로 쓴다(호칭·부사 때문에 점수가 깎이지 않게). */
+export function contentStats(normalized: string): { chars: number; tokens: number } {
+  let chars = 0;
+  let tokens = 0;
+  for (const t of normalized.split(' ')) {
+    if (!t || FILLER.has(t)) continue;
+    const stem = t.length > 2 ? t.replace(PARTICLE_TAIL, '') : t;
+    chars += stem.length;
+    tokens++;
+  }
+  return { chars, tokens };
+}

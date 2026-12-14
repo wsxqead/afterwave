@@ -6,6 +6,7 @@ import { MATCH_THRESHOLD, rank, scorePattern, timeOfDay, type MatchContext } fro
 import { extractUserName, hasNegation, looksLikeQuestion, normalize } from './normalize';
 import { analyzeTraits, endsWithPrompt, splitClauses } from './traits';
 import { reaskedSlot, withoutReask } from './reask';
+import { fallbackKind, type FallbackKind } from './fallback';
 
 export type PatternContent = Readonly<Record<string, readonly DialoguePattern[]>>;
 
@@ -39,6 +40,7 @@ function pickResponse(
   inputName: string | null,
   avoid: readonly string[],
   rng: () => number,
+  kind?: FallbackKind,
 ): { index: number; text: string } {
   const name = inputName ?? userName;
   const nameRecent = !inputName && !!userName && recentForName.some((t) => t.includes(`${userName}님`));
@@ -46,7 +48,11 @@ function pickResponse(
     const uses = r.text.includes('{userName}');
     return { index, uses, text: fillTemplate(r.text, name) };
   });
-  const allowed = opts.filter((o) => !o.uses || (!!name && !nameRecent));
+  // 매칭 실패 패턴: 실패 종류에 맞는 태그 후보가 있으면 그것만, 없으면 태그 없는 기본 후보만 쓴다
+  const tagged = kind ? pattern.responses.map((r, i) => (r.for?.includes(kind) ? i : -1)).filter((i) => i >= 0) : [];
+  const plainIdx = pattern.responses.map((r, i) => (r.for?.length ? -1 : i)).filter((i) => i >= 0);
+  const scoped = kind && pattern.category === 'fallback' ? (tagged.length ? tagged : plainIdx.length ? plainIdx : null) : null;
+  const allowed = opts.filter((o) => (!scoped || scoped.includes(o.index)) && (!o.uses || (!!name && !nameRecent)));
   const base = allowed.length ? allowed : opts.filter((o) => !o.uses || !!name);
   const usable = base.length ? base : opts;
   const notAvoided = usable.filter((o) => !avoid.includes(o.text));
@@ -123,7 +129,10 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       const pickTop = pick?.ranked[0];
       // 상태·행동 조건이 2개 이상 겹친 문장 전체 해석("이미 먹었는데 또 배고파")은 절 하나로 줄이지 않는다
       const keepWhole = wholeSemantic && (ranked[0]?.semHits ?? 0) >= 2;
-      const useClause = requests.length > 0 || (!keepWhole && (semantic.length > 0 ? !wholeSemantic || (pickTop?.semHits ?? 0) > (ranked[0]?.semHits ?? 0) : (pickTop?.score ?? 0) > wholeScore));
+      // 문장 전체가 한 패턴에 확실히 맞는데(≥0.85) 요청 절 하나만 고르면 나머지 내용을 버리게 되므로, 전체가 요청 절보다 확실히 높으면 전체를 유지한다.
+      const wholeBeatsRequest = requests.length > 0 && !wholeSemantic && wholeScore >= 0.85 && wholeScore >= (pickTop?.score ?? 0) + 0.05;
+      if (wholeBeatsRequest) notes.push('문장 전체 해석이 요청 절보다 확실해 절 분리를 쓰지 않음');
+      const useClause = (requests.length > 0 && !wholeBeatsRequest) || (!keepWhole && (semantic.length > 0 ? !wholeSemantic || (pickTop?.semHits ?? 0) > (ranked[0]?.semHits ?? 0) : (pickTop?.score ?? 0) > wholeScore));
       if (pick && useClause) {
         ranked = pick.ranked;
         focus = pick.c.text;
@@ -131,10 +140,20 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       }
     }
 
-    const best = ranked[0];
+    // 범용 맞장구(구조 조건만으로 성립하는 패턴)를 직전에도 썼다면, 임계값 이상인 다른 후보가 있을 때 그쪽을 우선한다.
+    const isGeneric = (c: (typeof ranked)[number]) => c.pattern.conditions.includes('structural') && c.pattern.keywords.length === 0 && !c.semantic;
+    let best = ranked[0];
+    if (best && isGeneric(best) && ctx.prev?.patternId === best.pattern.id) {
+      const alt = ranked.find((c) => c.pattern.id !== best!.pattern.id && c.score >= MATCH_THRESHOLD && !(isGeneric(c) && ctx.prev?.patternId === c.pattern.id));
+      if (alt) {
+        notes.push(`범용 맞장구 연속 반복 방지: ${best.pattern.id} 대신 ${alt.pattern.id}`);
+        best = alt;
+      }
+    }
     let chosen: DialoguePattern | undefined;
     const score = best?.score ?? 0;
     let reason: DialogueDebug['reason'] = 'match';
+    let fbKind: FallbackKind | undefined;
     let nameIntro: string | null = null;
     let usedContext = false;
 
@@ -159,6 +178,9 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
         reason = 'fallback-low-score';
       }
       notes.push(`최고 점수 ${score.toFixed(2)} < 임계값 ${MATCH_THRESHOLD}`);
+      fbKind = fallbackKind(normalized, analyzeTraits(stripAddress(raw, names)), !!ctx.prev, looksLikeQuestion(raw));
+      fbKind = analyzeTraits(raw).aboutChar && looksLikeQuestion(raw) && fbKind === 'plain' ? 'char' : fbKind;
+      notes.push(`매칭 실패 종류: ${fbKind}`);
     }
 
     if (!chosen) {
@@ -198,6 +220,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       inputName,
       [...(req.context?.avoidTexts ?? []), ...reaskAvoid],
       rng,
+      fbKind,
     );
     const slot = reaskedSlot(picked.text, userTexts, reaskCtx);
     if (slot) {

@@ -15,3 +15,14 @@ export interface CharacterAssets {
 
 /** 캐릭터 id → 로컬 이미지 (scripts/gen-local-assets.mjs가 생성) */
 export type LocalAssetMap = Record<string, CharacterAssets>;
+
+/** 이미지의 실제 캐릭터 영역(투명 여백 제외)과 원본 크기. 비율은 0~1. scripts/measure-art.mjs가 생성한다. */
+export interface ArtBox {
+  w: number;
+  h: number;
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+export type ArtMetaMap = Record<string, Partial<Record<'portrait' | 'bust' | 'fullBody' | 'splash', ArtBox>>>;

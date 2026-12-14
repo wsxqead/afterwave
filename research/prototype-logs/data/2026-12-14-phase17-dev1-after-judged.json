@@ -1,0 +1,842 @@
+[
+ {
+  "id": "F001",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "로야 빙원 패턴(lore.037)이 있는데 모른다고 답함"
+ },
+ {
+  "id": "F002",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "아카데미 다닌 사실 확인 없이 분위기만 말함"
+ },
+ {
+  "id": "F003",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "정의 질문에 전자 유령 자기소개부터 시작, 핵심 설명 흐려짐"
+ },
+ {
+  "id": "F004",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "전자 유령 설명 뒤에 엑소스트라이더 내용이 덧붙어 장황"
+ },
+ {
+  "id": "F005",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F006",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"지금 이렇게 말하고 있다는 것만 전할게요\"가 어색"
+ },
+ {
+  "id": "F007",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F008",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F009",
+  "selection": "fallback-ok",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"비슷한 주제로 이야기해 볼래요?\" 제안이 상담원식"
+ },
+ {
+  "id": "F010",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "Afterwave 공간 안내를 해야 하는데 모른다고 함"
+ },
+ {
+  "id": "F011",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F012",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "무장 설명으로 시작해 조종 느낌 질문에 장난스럽게 답하지 못함"
+ },
+ {
+  "id": "F013",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F014",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "구체적 음식 없이 일반적 취향만 답함"
+ },
+ {
+  "id": "F015",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F016",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F017",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "자기 노래 이력 질문에 \"잘 모르는 이야기\"는 부자연스러움"
+ },
+ {
+  "id": "F018",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F019",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F020",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F021",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "게임 취향(카트리지 등) 답 가능한데 모른다고 함"
+ },
+ {
+  "id": "F022",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "생일선물 질문에 \"기념일이라니!\" 식 반응, 질문에 답하지 않음"
+ },
+ {
+  "id": "F023",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F024",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F025",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F026",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F027",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "루크 헤르센 질문에 자기 성격 답(무관)"
+ },
+ {
+  "id": "F028",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "데니아와의 관계 질문에 아케이드 전설 답(무관)"
+ },
+ {
+  "id": "F029",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F030",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "친한 친구 질문에 모른다고만 함, 친구들 이야기 가능"
+ },
+ {
+  "id": "F031",
+  "selection": "fallback-ok",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "재질문 문구가 상담원식"
+ },
+ {
+  "id": "F032",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F033",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F034",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "\"지금이랑 같아?\" 절을 무시"
+ },
+ {
+  "id": "F035",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"식사를 마쳤군요\" 상담원식, 김치찌개 언급 없음"
+ },
+ {
+  "id": "F036",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "귀가 반김 없이 위로만 함"
+ },
+ {
+  "id": "F037",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F038",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "비에 젖은 일 무시하고 \"날씨 얘기네요\"라고 분류하듯 말함"
+ },
+ {
+  "id": "F039",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"지금 하고 있는 중이군요\" 어색, 하기 싫다는 말에 반응 약함"
+ },
+ {
+  "id": "F040",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F041",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "일반 후속 질문, \"괜찮다면\" 상담원식"
+ },
+ {
+  "id": "F042",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"이동 중이군요\"는 말하지 않은 상황 전제, 버스 놓침 공감 없음"
+ },
+ {
+  "id": "F043",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "고양이 언급 없이 동물 일반 반응"
+ },
+ {
+  "id": "F044",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "컵 깬 일·손 안 다침 무시, \"집안일 얘기네요\" 분류식"
+ },
+ {
+  "id": "F045",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "수면 고민은 공감 가능한 입력인데 재질문"
+ },
+ {
+  "id": "F046",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F047",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "음악 취향 질문에 모른다고만 함"
+ },
+ {
+  "id": "F048",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"저에 대한 질문인데 대답하기 어렵네요\" 어색한 거부"
+ },
+ {
+  "id": "F049",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "게임 취미에 호응 가능한데 모른다고 함"
+ },
+ {
+  "id": "F050",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "계란 넣는지 직접 답 없음"
+ },
+ {
+  "id": "F051",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "좋아하는 맛에 직접 답 없음"
+ },
+ {
+  "id": "F052",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "사용자의 기타에 반응 없음"
+ },
+ {
+  "id": "F053",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "블록 게임 질문에 모른다고 함"
+ },
+ {
+  "id": "F054",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "선택지 질문에 못 알아들었다고 함"
+ },
+ {
+  "id": "F055",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "러닝에만 반응, 에이메스의 운동 질문에 답 없음"
+ },
+ {
+  "id": "F056",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "장르 질문에 직접 답 없음"
+ },
+ {
+  "id": "F057",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "\"전설\" 사실 여부·쑥스러움 반응 없음"
+ },
+ {
+  "id": "F058",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "\"뭐 만들어줄까?\"에 답 없음"
+ },
+ {
+  "id": "F059",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F060",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F061",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F062",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "외로움·무기력 놓치고 \"힘들었어요?\" 과거형 위로만"
+ },
+ {
+  "id": "F063",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F064",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "분노를 받아주지 않고 수면 얘기만 함"
+ },
+ {
+  "id": "F065",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"슬프지 않다니 다행이에요\" 부정 표현을 곧이곧대로 받음, 눈물 무시"
+ },
+ {
+  "id": "F066",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F067",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "불 못 끄는 무서움 안심 없음, 무대 경험 연결 어색"
+ },
+ {
+  "id": "F068",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F069",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "무감각 호소에 공감 가능한데 재질문"
+ },
+ {
+  "id": "F070",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "애매한 감정을 \"기분 별로\"로 단정"
+ },
+ {
+  "id": "F071",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F072",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F073",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F074",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "하던 일 질문에 대답하기 어렵다고 거부"
+ },
+ {
+  "id": "F075",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F076",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "\"노래 연습을 하다가 별을 좀 올려다보다가 그랬어요\" 문장 어색"
+ },
+ {
+  "id": "F077",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F078",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F079",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "친해지고 싶다는 호감에 반응 가능한데 재질문"
+ },
+ {
+  "id": "F080",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F081",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "친구 맞냐는 질문에 모른다고 함"
+ },
+ {
+  "id": "F082",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F083",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "조건문식 설명이 상담원식"
+ },
+ {
+  "id": "F084",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 2,
+  "issue": "감사에 \"별말씀을요/도움이 됐다면\" 상담원식, 캐릭터 쑥스러움 없음"
+ },
+ {
+  "id": "F085",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "다른 사람과의 대화 질문에 모른다고 함"
+ },
+ {
+  "id": "F086",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "\"닮았어?\"에 방랑자 얘기로 답해 사용자와 동일시 위험"
+ },
+ {
+  "id": "F087",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 3,
+  "issue": "\"왜?\"를 시험 긴장 문맥으로 잇지 못함"
+ },
+ {
+  "id": "F088",
+  "selection": "wrong",
+  "context_fail": true,
+  "naturalness": 2,
+  "issue": "직전 야근 문맥·\"너도 그런 적 있어?\" 무시, 상담원식"
+ },
+ {
+  "id": "F089",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 3,
+  "issue": "\"그건\"을 노래 문맥으로 잇지 못함"
+ },
+ {
+  "id": "F090",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F091",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F092",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 3,
+  "issue": "직전 친구 다툼 문맥 이어받지 못함"
+ },
+ {
+  "id": "F093",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 3,
+  "issue": "정정(고양이)을 받아 고양이 얘기로 돌아오지 못함"
+ },
+ {
+  "id": "F094",
+  "selection": "fallback-ok",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F095",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F096",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 3,
+  "issue": "\"계속 얘기해줘\"를 직전 게임 얘기로 잇지 못함"
+ },
+ {
+  "id": "F097",
+  "selection": "fallback-bad",
+  "context_fail": true,
+  "naturalness": 4,
+  "issue": "종이비행기 문맥 이어받지 못하고 재질문"
+ },
+ {
+  "id": "F098",
+  "selection": "fallback-ok",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F099",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 2,
+  "issue": "\"그렇군요. 잘 해내길 바라요.\" 상담원식, 공감 없음"
+ },
+ {
+  "id": "F100",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F101",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "고향 안 가는 사정 무시한 일반 덕담"
+ },
+ {
+  "id": "F102",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F103",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "면접 긴장 대신 수면 일반론"
+ },
+ {
+  "id": "F104",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F105",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "단체 인사에 모른다고 답함"
+ },
+ {
+  "id": "F106",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "피곤하다는 말에 공감 없이 재질문"
+ },
+ {
+  "id": "F107",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "서로 아는지 질문에 모른다고 답함"
+ },
+ {
+  "id": "F108",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F109",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "장난스러운 비교 질문에 모른다고 답함"
+ },
+ {
+  "id": "F110",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F111",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F112",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "한 캐릭터만 소개"
+ },
+ {
+  "id": "F113",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F114",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F115",
+  "selection": "fallback-bad",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "AI냐는 농담에 \"대답하기 어렵네요\" 어색한 거부"
+ },
+ {
+  "id": "F116",
+  "selection": "correct",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F117",
+  "selection": "wrong",
+  "context_fail": true,
+  "naturalness": 2,
+  "issue": "재설명 요청에 \"말해 줘서 고마워요\" 상담원식 무관 응답"
+ },
+ {
+  "id": "F118",
+  "selection": "wrong",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "달 토끼 질문에 \"웃는 건 진짜예요\" 무관 응답"
+ },
+ {
+  "id": "F119",
+  "selection": "fallback-ok",
+  "context_fail": false,
+  "naturalness": 3,
+  "issue": "재질문 문구가 어색"
+ },
+ {
+  "id": "F120",
+  "selection": "partial",
+  "context_fail": false,
+  "naturalness": 4,
+  "issue": "무의미 입력을 고양이 얘기로만 받음"
+ }
+]

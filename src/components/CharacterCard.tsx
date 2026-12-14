@@ -1,44 +1,32 @@
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { type Character } from '@/types';
-import { CharacterArt } from './CharacterArt';
 import { displayNameEn } from '@/features/characters';
-import { Tag } from './Tag';
-import { researchLabel } from './labels';
-import { characterTheme } from '@/theme/characterTheme';
-import { colors, elementLabel, radius } from '@/theme/tokens';
+import { fontSize, fontWeight, radius } from '@/theme/tokens';
+import { useCharacterTheme, useTheme } from '@/theme/ThemeProvider';
+import { ArtFigure } from './ArtFigure';
 
+/** 캐릭터 목록 카드: 상반신 일러스트 + 이름. 모든 카드는 같은 크기이고 이미지 위에 글자를 겹치지 않는다. */
 export function CharacterCard({ character }: { character: Character }) {
   const router = useRouter();
-  const th = characterTheme(character);
+  const { c } = useTheme();
+  const th = useCharacterTheme(character);
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`${character.nameKo} 상세`}
       onPress={() => router.push(`/characters/${character.id}`)}
-      style={({ pressed }) => [styles.card, { opacity: pressed ? 0.85 : 1, borderColor: th.accent + '44' }]}
+      style={({ pressed }) => ({ flex: 1, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: th.background, opacity: pressed ? 0.9 : 1 })}
     >
-      <CharacterArt character={character} variant="card" label={false} style={{ aspectRatio: 3 / 4 }} />
-      <View style={styles.info}>
-        <Text style={styles.name} numberOfLines={1}>
+      <ArtFigure characterId={character.id} variant="card" fit="cover" anchor="top" padTop={0.02} style={{ aspectRatio: 0.82 }} />
+      <View style={{ paddingHorizontal: 14, paddingTop: 10, paddingBottom: 12, gap: 1 }}>
+        <Text style={{ color: c.text, fontSize: fontSize.lead, fontWeight: fontWeight.semibold }} numberOfLines={1}>
           {character.nameKo}
         </Text>
-        <Text style={styles.en} numberOfLines={1}>
+        <Text style={{ color: c.textDim, fontSize: fontSize.caption + 1 }} numberOfLines={1}>
           {displayNameEn(character)}
         </Text>
-        <View style={styles.tags}>
-          <Tag label={elementLabel[character.element]} color={th.accent} />
-          <Tag label={researchLabel[character.researchStatus]} color={colors.textDim} />
-        </View>
       </View>
     </Pressable>
   );
 }
-
-const styles = StyleSheet.create({
-  card: { flex: 1, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 1, backgroundColor: colors.surface },
-  info: { padding: 12, gap: 2 },
-  name: { color: colors.text, fontSize: 16, fontWeight: '700' },
-  en: { color: colors.textFaint, fontSize: 12 },
-  tags: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 8 },
-});

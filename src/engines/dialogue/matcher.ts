@@ -1,8 +1,31 @@
 import type { ConversationKind } from '@/types';
 import type { DialoguePattern } from '@/types/characterData';
-import { compact, extractUserName, hasNegation, isNegatedAt, normalize, similarity } from './normalize';
+import { compact, contentStats, extractUserName, hasNegation, isNegatedAt, normalize, similarity } from './normalize';
 import { analyzeTraits, type Traits } from './traits';
 import { detectAct, detectStates, type ActName, type Aspect, type StateName } from './states';
+
+/** 상태 극성: 입력의 상태와 패턴이 다루는 상태의 극성이 반대이면(예: 피곤하다는 말에 기쁜 소식 응답) 그 패턴은 후보에서 뺀다. */
+const NEG_STATES: ReadonlySet<StateName> = new Set(['anger', 'tired', 'pain', 'sad', 'anxious', 'lonely', 'bored', 'ashamed', 'lowmood', 'disappointed', 'stuffy', 'lethargic', 'insomnia']);
+const POS_STATES: ReadonlySet<StateName> = new Set(['joy', 'comfy', 'relieved', 'excited']);
+interface PatternStates { pos: boolean; neg: boolean; names: Set<StateName> }
+const polarityCache = new WeakMap<DialoguePattern, PatternStates>();
+/** 패턴이 다루는 상태의 극성: 입력 예시와 키워드에서 감지된 상태로 판단(패턴 데이터에서 계산하므로 캐릭터와 무관). */
+function patternPolarity(pattern: DialoguePattern): PatternStates {
+  let v = polarityCache.get(pattern);
+  if (!v) {
+    v = { pos: false, neg: false, names: new Set() };
+    for (const text of [...pattern.inputExamples, ...pattern.keywords]) {
+      for (const [name, hit] of detectStates(normalize(text))) {
+        if (!hit.pos) continue;
+        v.names.add(name);
+        if (POS_STATES.has(name)) v.pos = true;
+        if (NEG_STATES.has(name)) v.neg = true;
+      }
+    }
+    polarityCache.set(pattern, v);
+  }
+  return v;
+}
 
 /** 이 점수 미만이면 매칭 실패로 보고 억지로 관련 없는 응답을 내지 않는다. */
 export const MATCH_THRESHOLD = 0.6;
@@ -48,6 +71,8 @@ export interface ScoredPattern {
   exact: boolean;
   /** 충족한 상태 조건 중 가장 나중에 말한 위치(여러 상태가 섞인 문장에서 나중에 말한 상태를 우선) */
   statePos: number;
+  /** 입력에서 감지된 상태 중 이 패턴이 다루는 상태의 수(한 문장에 상태가 여럿일 때 더 많이 설명하는 패턴 우선) */
+  stateCover: number;
 }
 
 /** 구조 조건(structural)만으로 성립하는 패턴의 기본 점수. 예시·키워드로 잘 맞는 패턴(≥0.7)은 이보다 우선한다. */
@@ -77,7 +102,7 @@ export function timeOfDay(ms: number): TimeOfDay {
 export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchContext, traitsIn?: Traits): ScoredPattern {
   const norm = normalize(raw);
   const traits = traitsIn ?? analyzeTraits(raw);
-  const out: ScoredPattern = { pattern, score: 0, negated: false, nameIntro: null, notes: [], usedContext: false, ctxHits: 0, semantic: false, condHits: 0, semHits: 0, exact: false, statePos: -1 };
+  const out: ScoredPattern = { pattern, score: 0, negated: false, nameIntro: null, notes: [], usedContext: false, ctxHits: 0, semantic: false, condHits: 0, semHits: 0, exact: false, statePos: -1, stateCover: 0 };
   const ban = (why: string): ScoredPattern => ({ ...out, score: 0, excluded: why });
 
   if (ctx.kind === 'direct' && !pattern.scope.direct) return ban('scope:direct 아님');
@@ -246,7 +271,18 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
   for (const k of pattern.keywords) {
     const nk = normalize(k);
     if (!nk || seen.has(nk)) continue;
-    const idx = norm.indexOf(nk);
+    let idx = norm.indexOf(nk);
+    // 짧은 키워드(3자 이하)가 다른 단어의 중간에 걸린 부분 문자열("만들어줄까"의 "들어줄")은 키워드 적중으로 세지 않는다.
+    // 단어 시작에서 나타나는 출현이 없을 때만 무시한다.
+    if (idx > 0 && !nk.includes(' ') && compact(nk).length <= 3) {
+      let j = idx;
+      while (j > 0 && norm[j - 1] !== ' ') j = norm.indexOf(nk, j + 1);
+      if (j < 0) {
+        out.notes.push(`단어 중간 부분 문자열 키워드 무시: ${k}`);
+        continue;
+      }
+      idx = j;
+    }
     if (idx >= 0) {
       if (isNegatedAt(norm, idx, nk.length)) {
         out.negated = true;
@@ -259,7 +295,10 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
     validChars += compact(nk).length;
     longest = Math.max(longest, compact(nk).length);
   }
-  const coverage = compactNorm.length ? Math.min(1, validChars / compactNorm.length) : 0;
+  // 분모는 조사·군말·호칭을 뺀 내용어 길이다("에이메스랑 더 친해지고 싶어"에서 호칭·부사 때문에 점수가 깎이지 않게).
+  const cs = contentStats(norm);
+  const denom = Math.max(2, Math.min(compactNorm.length, cs.chars));
+  const coverage = compactNorm.length ? Math.min(1, validChars / denom) : 0;
   // 길고 구체적인 키워드(3자 이상)는 문장이 길어도 의도를 잘 드러내므로 소폭 가산한다. 임계값은 그대로.
   const specificity = Math.min(0.2, 0.05 * Math.max(0, longest - 2));
   let kw = valid ? Math.min(0.95, 0.35 + 0.4 * coverage + 0.1 * (valid - 1) + specificity) : 0;
@@ -280,7 +319,9 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
     out.semHits = semHits;
   }
   if (structural) {
-    const base = STRUCTURAL_BASE + STRUCTURAL_CONTEXT_BONUS * Math.min(2, contextHits);
+    // 범용 맞장구 같은 구조 패턴은 내용어가 많은 입력(구체적인 이야기)을 가로채지 않도록 점수를 낮춘다.
+    const rich = Math.max(0, cs.tokens - 4);
+    const base = STRUCTURAL_BASE + STRUCTURAL_CONTEXT_BONUS * Math.min(2, contextHits) - Math.min(0.12, 0.03 * rich);
     if (base > score) {
       score = base;
       out.usedContext = true;
@@ -290,10 +331,58 @@ export function scorePattern(pattern: DialoguePattern, raw: string, ctx: MatchCo
   // 직전 응답이 있어야 성립하는 구조 패턴(짧은 대답·되묻기 등)은 점수와 무관하게 문맥을 쓴 것으로 표시한다.
   if (score > 0 && (contextHits > 0 || pattern.conditions.includes('prev_turn_exists'))) out.usedContext = true;
   if (conds.includes('repeat-prev') && !ctx.prev) out.notes.push('repeat-prev: 다시 말할 직전 응답 없음');
+  // 예시 형태 호환: 예시가 거의 전부 질문형인 패턴이 서술 입력을, 거의 전부 완료형인 패턴이 진행·예정 입력을 받으면 감점한다.
+  if (!out.semantic && !structural && !out.exact && score > 0 && !conds.some((c) => c.startsWith('utter:'))) {
+    const f = patternForm(pattern);
+    if (f.q >= 0.8 && traits.statement && !traits.request) {
+      score *= 0.8;
+      out.notes.push('예시는 질문형인데 입력은 서술: 감점');
+    } else if (f.past >= 0.8 && (traits.progressive || traits.future) && !traits.past) {
+      score *= 0.85;
+      out.notes.push('예시는 완료형인데 입력은 진행·예정: 감점');
+    }
+  }
+  // 상태 극성 충돌: 상태 조건으로 선택된 패턴이 아니라면, 입력의 상태와 반대 극성만 다루는 패턴은 제외한다.
+  if (!out.semantic && score > 0) {
+    let inPos = false;
+    let inNeg = false;
+    for (const [name, hit] of states) {
+      if (!hit.pos) continue;
+      if (POS_STATES.has(name)) inPos = true;
+      if (NEG_STATES.has(name)) inNeg = true;
+    }
+    const pp = patternPolarity(pattern);
+    if ((inNeg && !inPos && pp.pos && !pp.neg) || (inPos && !inNeg && pp.neg && !pp.pos)) return ban('상태 극성 충돌(입력과 반대되는 감정을 다루는 패턴)');
+  }
+  {
+    const names = new Set<StateName>();
+    for (const c of conds) {
+      const m = /^state\??:([a-z]+)(-neg)?$/.exec(c);
+      if (m) names.add(m[1] as StateName);
+    }
+    for (const n of patternPolarity(pattern).names) names.add(n);
+    let cover = 0;
+    for (const [n, h] of states) if ((h.pos || (h.neg && conds.some((c) => c === `state:${n}-neg`))) && names.has(n)) cover++;
+    out.stateCover = cover;
+  }
   out.ctxHits = contextHits;
   out.condHits = pattern.conditions.filter((c) => !['structural', 'kw:strong', 'prev_turn_exists'].includes(c) && !c.startsWith('time:')).length;
   out.score = Math.min(1, score + (score > 0 ? bonus : 0));
   return out;
+}
+
+const formCache = new WeakMap<DialoguePattern, { q: number; past: number }>();
+/** 패턴 예시의 형태(질문형·완료형 비율). 패턴 데이터에서 계산하므로 캐릭터와 무관하다. */
+function patternForm(pattern: DialoguePattern): { q: number; past: number } {
+  let f = formCache.get(pattern);
+  if (!f) {
+    const ex = pattern.inputExamples.filter((e) => !e.startsWith('(') && !e.includes('{userName}'));
+    const ts = ex.map((e) => analyzeTraits(e));
+    const n = ts.length || 1;
+    f = { q: ts.filter((t) => t.question).length / n, past: ts.filter((t) => t.past && t.statement).length / n };
+    formCache.set(pattern, f);
+  }
+  return f;
 }
 
 const eff = (s: ScoredPattern) => s.score + (s.semantic && s.score < 0.95 ? 0.08 * Math.max(1, s.semHits) : 0) + (s.exact ? 0.05 : 0);
@@ -303,6 +392,6 @@ export function rank(scored: ScoredPattern[]): ScoredPattern[] {
     .map((s, i) => ({ s, i }))
     .filter(({ s }) => !s.excluded && s.score > 0)
     // 감정·행동 상태 조건으로 성립한 패턴은 같은 문장의 일정·행동 키워드 패턴보다 우선한다(단, 예시와 정확히 일치하는 1.0 패턴은 제외)
-    .sort((a, b) => eff(b.s) - eff(a.s) || b.s.ctxHits - a.s.ctxHits || b.s.condHits - a.s.condHits || b.s.statePos - a.s.statePos || a.i - b.i)
+    .sort((a, b) => eff(b.s) - eff(a.s) || b.s.ctxHits - a.s.ctxHits || b.s.stateCover - a.s.stateCover || b.s.condHits - a.s.condHits || b.s.statePos - a.s.statePos || a.i - b.i)
     .map(({ s }) => s);
 }
