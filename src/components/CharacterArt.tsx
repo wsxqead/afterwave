@@ -3,33 +3,37 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { type Character, type Emotion } from '@/types';
 import { characterTheme } from '@/theme/characterTheme';
-import { getArt, getBackground } from '@/features/assets';
+import { getArt, getBackground, type ArtVariant } from '@/features/assets';
 
 interface Props {
   character: Character;
   style?: ViewStyle;
   label?: boolean;
+  /** 용도별 이미지 선택·배치. 기본 visual(비주얼 대화). */
+  variant?: ArtVariant;
+  /** true면 splash 일러스트를 뒤에 흐리게 깔고 대표 이미지를 앞에 둔다(홈 배너). */
+  backdrop?: boolean;
   /** 비주얼 모드 등에서 감정별 이미지를 쓸 때 지정. 없는 감정은 기본 이미지로 대체된다. */
   emotion?: Emotion;
 }
 
 /** 대표 이미지 영역(배너/상세/비주얼 모드). local-assets → character.image.uri → placeholder 순. */
-export function CharacterArt({ character, style, label = true, emotion }: Props) {
+export function CharacterArt({ character, style, label = true, emotion, variant = 'visual', backdrop }: Props) {
   const th = characterTheme(character);
-  const art = getArt(character.id, emotion);
+  const art = getArt(character.id, variant, emotion);
+  const back = backdrop ? getArt(character.id, 'splash') : null;
   const bg = getBackground(character.id);
-  // 전신(투명 PNG 가정) 이미지는 잘리지 않게 contain, 그 외는 cover
-  const fit = art?.kind === 'fullBody' ? 'contain' : 'cover';
+  // 원본 비율 유지: 목록 카드(3:4, bust·portrait)만 cover, 나머지는 contain으로 얼굴·머리 장식이 잘리지 않게 한다.
+  const fit = variant === 'card' && (art?.kind === 'bust' || art?.kind === 'portrait') ? 'cover' : 'contain';
+  const pos = fit === 'cover' ? 'top' : art?.kind === 'fullBody' ? 'bottom' : variant === 'hero' ? 'right' : 'center';
   return (
     <View style={[{ overflow: 'hidden', backgroundColor: th.background }, style]}>
       {bg ? <Image source={bg} style={StyleSheet.absoluteFill} contentFit="cover" /> : null}
+      {back && art ? (
+        <Image source={back.source} style={[StyleSheet.absoluteFill, { opacity: 0.55 }]} contentFit="contain" contentPosition="center" />
+      ) : null}
       {art ? (
-        <Image
-          source={art.source}
-          style={StyleSheet.absoluteFill}
-          contentFit={fit}
-          contentPosition={fit === 'contain' ? 'bottom' : 'top'}
-        />
+        <Image source={art.source} style={StyleSheet.absoluteFill} contentFit={fit} contentPosition={pos} />
       ) : character.image.uri ? (
         <Image source={{ uri: character.image.uri }} style={StyleSheet.absoluteFill} contentFit="cover" />
       ) : (

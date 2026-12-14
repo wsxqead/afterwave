@@ -150,7 +150,7 @@ function MessengerList({
       ListEmptyComponent={
         <Text style={styles.hint}>
           첫 메시지를 보내 보세요.{'\n'}
-          {hasContent ? '에이메스는 초안 대화 패턴 30개로 응답합니다 (검수 전 시험 적용).' : '현재는 Mock 응답만 돌아옵니다.'}
+          {hasContent ? '이 대화의 캐릭터는 검수 전 초안 대화 패턴으로 응답합니다 (시험 적용).' : '현재는 Mock 응답만 돌아옵니다.'}
         </Text>
       }
       renderItem={({ item }) => <Bubble message={item} isGroup={isGroup} />}
@@ -191,7 +191,7 @@ function Bubble({ message, isGroup }: { message: ChatMessage; isGroup: boolean }
         </View>
         <Text style={styles.meta}>
           {formatClock(message.createdAt)}
-          {message.mock ? ' · Mock 응답' : message.patternId ? ' · 초안 패턴' : ''}
+          <DevTag mock={message.mock} patternId={message.patternId} prefix=" · " />
         </Text>
         <DiagLine debug={message.debug} />
       </View>
@@ -199,11 +199,23 @@ function Bubble({ message, isGroup }: { message: ChatMessage; isGroup: boolean }
   );
 }
 
+/** 초안 패턴·Mock 응답 표시는 개발자 진단 모드에서만 보인다. 일반 화면의 안내는 빈 대화방 문구가 맡는다. */
+function DevTag({ mock, patternId, prefix }: { mock: boolean; patternId?: string; prefix: string }) {
+  const on = useSettings((s) => s.devDiagnostics);
+  if (!on) return null;
+  return <>{mock ? `${prefix}Mock 응답` : patternId ? `${prefix}초안 패턴` : ''}</>;
+}
+function DevTagLine({ mock, patternId }: { mock: boolean; patternId?: string }) {
+  const on = useSettings((s) => s.devDiagnostics);
+  if (!on) return null;
+  return <Text style={styles.meta}>{mock ? 'Mock 응답 · 원작 재현 아님' : patternId ? '초안 패턴 · 검수 전' : ''}</Text>;
+}
+
 /** 개발 진단: 설정 > 대화 환경 > 개발자 진단 표시를 켠 경우에만 보인다 (기본 꺼짐) */
 function DiagLine({ debug }: { debug?: DialogueDebug }) {
   const on = useSettings((s) => s.devDiagnostics);
   if (!on || !debug) return null;
-  const text = `${debug.matchFailed ? 'MISS' : 'HIT'} ${debug.patternId ?? '-'} · ${debug.intent ?? '-'} · ${debug.score.toFixed(2)}/${debug.threshold} · ${debug.responseId ?? '-'} · ${debug.emotion} · ${debug.reason}`;
+  const text = `${debug.matchFailed ? 'MISS' : 'HIT'} ${debug.patternId ?? '-'} · ${debug.intent ?? '-'} · ${debug.score.toFixed(2)}/${debug.threshold} · ${debug.responseId ?? '-'} · ${debug.emotion} · ${debug.reason} · 문맥 ${debug.usedContext ? '사용' : '없음'}${debug.focus ? ` · 기준 절「${debug.focus}」` : ''}`;
   return (
     <Text accessibilityLabel="진단 정보" style={{ color: colors.textFaint, fontSize: 10, marginTop: 2 }}>
       {text}
@@ -318,11 +330,7 @@ function VisualStage({ messages, typing, participants, isGroup, onTarget, canReg
         ) : showLine && lastChar ? (
           <>
             <Text style={styles.dialogueText}>{lastChar.text}</Text>
-            {lastChar.mock ? (
-              <Text style={styles.meta}>Mock 응답 · 원작 재현 아님</Text>
-            ) : lastChar.patternId ? (
-              <Text style={styles.meta}>초안 패턴 · 검수 전</Text>
-            ) : null}
+            <DevTagLine mock={lastChar.mock} patternId={lastChar.patternId} />
             <DiagLine debug={lastChar.debug} />
           </>
         ) : (

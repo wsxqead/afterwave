@@ -27,6 +27,7 @@ export const EXT_PRIORITY = ['png', 'webp', 'jpg', 'jpeg'];
 /** 파일명(확장자 제외) → 자산 종류. 대소문자 무시. */
 export const KIND_ALIASES = {
   portrait: 'portrait',
+  bust: 'bust',
   splash: 'splash',
   'full-body': 'fullBody',
   fullbody: 'fullBody',
@@ -105,7 +106,7 @@ export function render(found, outFile = OUT) {
   for (const id of Object.keys(found).sort()) {
     const e = found[id];
     lines.push(`  ${JSON.stringify(id)}: {`);
-    for (const k of ['portrait', 'splash', 'fullBody', 'background']) if (e[k]) lines.push(`    ${k}: ${q(e[k])},`);
+    for (const k of ['portrait', 'bust', 'splash', 'fullBody', 'background']) if (e[k]) lines.push(`    ${k}: ${q(e[k])},`);
     if (e.expressions) {
       lines.push('    expressions: {');
       for (const em of EMOTIONS) if (e.expressions[em]) lines.push(`      ${em}: ${q(e.expressions[em])},`);

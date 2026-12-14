@@ -1,0 +1,722 @@
+[
+ {
+  "id": "F001",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "아는 사실(고향 빙원) 질문인데 모른다고 함"
+ },
+ {
+  "id": "F002",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "아카데미 다녔는지 직접 확인하지 않고 분위기만 말함"
+ },
+ {
+  "id": "F003",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "엑소스트라이더 설명 대신 전자 유령 문장이 앞에 붙음"
+ },
+ {
+  "id": "F004",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "전자 유령 설명 뒤에 무관한 엑소스트라이더 문장이 덧붙음"
+ },
+ {
+  "id": "F005",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F006",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "\"정리돼 있어요\"라는 메타적 표현"
+ },
+ {
+  "id": "F007",
+  "selection": "fallback-ok",
+  "naturalness": 2,
+  "issue": "직전 발언이 없는데 \"방금 한 말을 다시 하려니\"라고 함(문맥 모순)"
+ },
+ {
+  "id": "F008",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": ""
+ },
+ {
+  "id": "F009",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "정형 폴백, 상담원식"
+ },
+ {
+  "id": "F010",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "Afterwave 설정으로 답할 수 있는 질문인데 모른다고 함"
+ },
+ {
+  "id": "F011",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F012",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "조종 경험/느낌에 답하지 않고 정의만 말함"
+ },
+ {
+  "id": "F013",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F014",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "좋아하는 음식을 답하지 않고 신메뉴 얘기로 빗나감"
+ },
+ {
+  "id": "F015",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F016",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": "접을 줄 아는지는 직접 답 안 함"
+ },
+ {
+  "id": "F017",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "정형 폴백"
+ },
+ {
+  "id": "F018",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F019",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F020",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F021",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "게임 취향은 답할 수 있는 질문"
+ },
+ {
+  "id": "F022",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "선물 질문에 \"기념일이라니!\"로 어긋남"
+ },
+ {
+  "id": "F023",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F024",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F025",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F026",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "\"원작에서 만난 적이 있는지 확인된 게 없어요\"는 캐릭터 밖 메타 발언"
+ },
+ {
+  "id": "F027",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "루크 헤르센 질문에 카멜리아 답변(다른 인물)"
+ },
+ {
+  "id": "F028",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "데니아 질문에 카멜리아 답변(다른 인물)"
+ },
+ {
+  "id": "F029",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "캐릭터 밖 메타 발언(\"원작에서 확인된 게 없어요\")"
+ },
+ {
+  "id": "F030",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "정형 폴백"
+ },
+ {
+  "id": "F031",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "정형 폴백"
+ },
+ {
+  "id": "F032",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F033",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F034",
+  "selection": "partial",
+  "naturalness": 4,
+  "issue": "\"지금이랑 같아?\" 비교에는 답하지 않음"
+ },
+ {
+  "id": "F035",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "음식에 대한 구체 반응/질문 없음"
+ },
+ {
+  "id": "F036",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "귀가 환영 없이 \"많이 힘들었어요?\"로 단정적 시작"
+ },
+ {
+  "id": "F037",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": ""
+ },
+ {
+  "id": "F038",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "비에 젖은 일에 공감 없이 상담원식 \"더 들려줘요\""
+ },
+ {
+  "id": "F039",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "현재 하는 중인데 \"고생했어요!\" 과거형으로 어긋남"
+ },
+ {
+  "id": "F040",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F041",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "일반 호응 템플릿, 상담원식"
+ },
+ {
+  "id": "F042",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "\"이동 중이군요\"는 상황 오인(이미 기다린 일)"
+ },
+ {
+  "id": "F043",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "본 것이지 키우는 게 아닌데 \"있다니 부러워요\""
+ },
+ {
+  "id": "F044",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "컵 깬 이야기에 \"맛있게 먹어요!\"로 완전히 어긋남"
+ },
+ {
+  "id": "F045",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "수면 문제 공감 가능한데 못 알아들음"
+ },
+ {
+  "id": "F046",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F047",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "음악 취향 질문인데 모른다고 함"
+ },
+ {
+  "id": "F048",
+  "selection": "wrong",
+  "naturalness": 1,
+  "issue": "\"네, 여기 있어요.\"는 추천 질문과 무관한 응답"
+ },
+ {
+  "id": "F049",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "게임 호응 가능한데 모른다고 함"
+ },
+ {
+  "id": "F050",
+  "selection": "partial",
+  "naturalness": 4,
+  "issue": "계란 넣는지에는 직접 답하지 않음"
+ },
+ {
+  "id": "F051",
+  "selection": "partial",
+  "naturalness": 4,
+  "issue": "제일 맛있는 것을 고르지 않음"
+ },
+ {
+  "id": "F052",
+  "selection": "wrong",
+  "naturalness": 1,
+  "issue": "\"네, 여기 있어요.\"는 악기 질문과 무관"
+ },
+ {
+  "id": "F053",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "답할 수 있는 질문인데 모른다고 함"
+ },
+ {
+  "id": "F054",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "커피 vs 차 선택에 답 가능"
+ },
+ {
+  "id": "F055",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "운동 질문 답 없이 사용자 러닝에만 반응"
+ },
+ {
+  "id": "F056",
+  "selection": "partial",
+  "naturalness": 4,
+  "issue": "장르에 답하지 않고 노래방 경험 부재만 말함"
+ },
+ {
+  "id": "F057",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F058",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "요리 취미 얘기에 \"들을게요, 정리가 안 돼도\"로 어긋남(상담원식)"
+ },
+ {
+  "id": "F059",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F060",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F061",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "부정형 기분 표현 못 읽음"
+ },
+ {
+  "id": "F062",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "외로움·무기력 누락, \"오늘 고생했네요\" 단정"
+ },
+ {
+  "id": "F063",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "안심/호흡 등 위로 없이 일반론"
+ },
+ {
+  "id": "F064",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "분노 인정 없이 수면 이야기만"
+ },
+ {
+  "id": "F065",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "숨은 슬픔을 놓치고 \"슬프지 않다니 다행\"으로 정반대 반응"
+ },
+ {
+  "id": "F066",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F067",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "곁에 있다는 안심 없이 일반론"
+ },
+ {
+  "id": "F068",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F069",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "무감각 호소를 못 알아들음"
+ },
+ {
+  "id": "F070",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "애매한 감정 못 받아줌"
+ },
+ {
+  "id": "F071",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "\"울고 싶으면 울어도 돼요\"는 과한 단정 소지"
+ },
+ {
+  "id": "F072",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F073",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": "되묻기 없음"
+ },
+ {
+  "id": "F074",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "답할 수 있는 질문"
+ },
+ {
+  "id": "F075",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F076",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": "되묻기 없음"
+ },
+ {
+  "id": "F077",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F078",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "전자 유령이라 아픔 없다 등으로 답 가능"
+ },
+ {
+  "id": "F079",
+  "selection": "wrong",
+  "naturalness": 1,
+  "issue": "\"네, 여기 있어요.\"는 친해지고 싶다는 말과 안 맞음"
+ },
+ {
+  "id": "F080",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F081",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "친구 확인 질문에 답 가능"
+ },
+ {
+  "id": "F082",
+  "selection": "correct",
+  "naturalness": 3,
+  "issue": "\"기분이 좋네요\" 밋밋"
+ },
+ {
+  "id": "F083",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "시스템 설명 같은 메타 응답, 직접 답 안 함"
+ },
+ {
+  "id": "F084",
+  "selection": "correct",
+  "naturalness": 2,
+  "issue": "\"별말씀을요! 도움이 됐다면\" 상담원식, 감사 받는 톤 어긋남"
+ },
+ {
+  "id": "F085",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "답할 수 있는 질문"
+ },
+ {
+  "id": "F086",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "닮았냐는 질문에 직접 답 없이 방랑자 얘기만 반복"
+ },
+ {
+  "id": "F087",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "직전 시험 긴장 문맥 연결 실패, 상대 질문을 에이메스가 당황"
+ },
+ {
+  "id": "F088",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "에이메스 경험 질문에 답 없이 상담원식 인사"
+ },
+ {
+  "id": "F089",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "\"그건 언제부터\" 문맥 연결 실패"
+ },
+ {
+  "id": "F090",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "다시 설명한다더니 실제 설명 없음"
+ },
+ {
+  "id": "F091",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F092",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "문맥(친구와 다툼) 놓침"
+ },
+ {
+  "id": "F093",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "고양이 정정을 받아주지 않고 \"처음부터\"로 되돌림"
+ },
+ {
+  "id": "F094",
+  "selection": "fallback-ok",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F095",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": "면접 언급 없이 일반 축하"
+ },
+ {
+  "id": "F096",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "직전 게임 얘기 문맥 놓침"
+ },
+ {
+  "id": "F097",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "직전 종이비행기 문맥 놓침"
+ },
+ {
+  "id": "F098",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "모순 지적에 재질문은 적절하나 문맥 약함"
+ },
+ {
+  "id": "F099",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "출근 싫다는 말에 공감 없는 상담원식 응원"
+ },
+ {
+  "id": "F100",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F101",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "사용자 명절 사정에 에이메스 고향 설명으로 어긋남"
+ },
+ {
+  "id": "F102",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F103",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "면접 긴장 언급 없이 수면만"
+ },
+ {
+  "id": "F104",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F105",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "단체 인사에 폴백"
+ },
+ {
+  "id": "F106",
+  "selection": "wrong",
+  "naturalness": 3,
+  "issue": "피곤하다는 말에 \"잘됐어요!\" 기쁨 반응(상황 어긋남)"
+ },
+ {
+  "id": "F107",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "단체방 질문에 폴백"
+ },
+ {
+  "id": "F108",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F109",
+  "selection": "fallback-bad",
+  "naturalness": 3,
+  "issue": "단체 장난 질문에 폴백"
+ },
+ {
+  "id": "F110",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F111",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F112",
+  "selection": "partial",
+  "naturalness": 4,
+  "issue": "한 명만 소개, 두 캐릭터 각자 소개 아님"
+ },
+ {
+  "id": "F113",
+  "selection": "correct",
+  "naturalness": 4,
+  "issue": ""
+ },
+ {
+  "id": "F114",
+  "selection": "partial",
+  "naturalness": 2,
+  "issue": "캐릭터 밖 메타 발언, 릴리에 대한 생각 답 아님"
+ },
+ {
+  "id": "F115",
+  "selection": "fallback-ok",
+  "naturalness": 2,
+  "issue": "AI냐는 농담에 \"잘 모르는 이야기\" 정형 폴백이 어색"
+ },
+ {
+  "id": "F116",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "\"그대로 다시 말할게요\"라며 새 내용 말함"
+ },
+ {
+  "id": "F117",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "재설명 요청에 상담원식 \"말해 줘서 고마워요\""
+ },
+ {
+  "id": "F118",
+  "selection": "wrong",
+  "naturalness": 2,
+  "issue": "달 토끼 질문에 \"웃는 건 진짜예요\" 전혀 맞지 않음"
+ },
+ {
+  "id": "F119",
+  "selection": "fallback-ok",
+  "naturalness": 3,
+  "issue": "정형 폴백"
+ },
+ {
+  "id": "F120",
+  "selection": "partial",
+  "naturalness": 3,
+  "issue": "엉뚱한 입력 중 고양이만 반응, \"있다니 부러워요\"는 어긋남"
+ }
+]

@@ -81,7 +81,11 @@ export interface DialogueDebug {
   emotion: Emotion;
   /** 임계값 미달 등으로 매칭에 실패해 폴백/문맥 응답을 쓴 경우 true */
   matchFailed: boolean;
-  reason: 'match' | 'fallback-low-score' | 'fallback-question' | 'fallback-negated' | 'context-followup';
+  reason: 'match' | 'fallback-low-score' | 'fallback-question' | 'fallback-negated';
+  /** 직전 응답·답변 유형 같은 문맥 조건이 선택에 쓰였는지 */
+  usedContext: boolean;
+  /** 복합 문장에서 기준으로 삼은 절(없으면 문장 전체) */
+  focus: string | null;
   normalized: string;
   /** 상위 후보 (최대 3개) */
   candidates: { patternId: string; score: number }[];

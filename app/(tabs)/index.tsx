@@ -38,7 +38,7 @@ export default function Home() {
 
         {/* 버튼 안에 버튼을 중첩하면 웹에서 잘못된 HTML이 되므로, 배너 이동 영역과 대화 버튼을 형제로 둔다 */}
         <View style={[styles.banner, { borderColor: th.accent + '66' }]}>
-          <CharacterArt character={FEATURED} style={StyleSheet.absoluteFill} label={false} />
+          <CharacterArt character={FEATURED} variant="hero" backdrop style={StyleSheet.absoluteFill} label={false} />
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={`${FEATURED.nameKo} 상세`}

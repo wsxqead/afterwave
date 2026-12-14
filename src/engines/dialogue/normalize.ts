@@ -54,7 +54,7 @@ export function similarity(a: string, b: string): number {
 /** 부정 표현 포함 여부: 독립된 "안/못" 또는 "~지 않/못", "않아", "아니", "없어" 등 */
 export function hasNegation(normalized: string): boolean {
   if (/(^|\s)(안|못)(\s|$)/.test(normalized)) return true;
-  return /(지\s?(않|못)|않(아|았|는|을|겠|네|다)|아니(야|에요|다|거든|라)|없(어|네|다|는))/.test(normalized);
+  return /(지\s?(않|못|마(?!음))|않(아|았|는|을|겠|네|다)|아니(야|에요|다|거든|라)|없(어|네|다|는))/.test(normalized);
 }
 
 /** 키워드가 부정되었는지: 바로 앞 토큰이 안/못이거나, 뒤쪽에 "~지 않/못"이 따라오는 경우 */
@@ -62,6 +62,8 @@ export function isNegatedAt(normalized: string, index: number, length: number): 
   const before = normalized.slice(0, index).trimEnd();
   if (/(^|\s)(안|못)$/.test(before)) return true;
   const after = normalized.slice(index + length);
+  // "가기 싫은 건 아니야" 같은 '~건 아니다' 부정, "추천하지 마" 같은 금지도 부정으로 본다
+  if (/^[가-힣]{0,2}\s*(건|게|거|것)\s*(은\s*)?아니/.test(after) || /^[가-힣]{0,3}\s*지\s*마(?!음)/.test(after)) return true;
   return /^[가-힣]{0,3}\s*(지\s*)?(않|못\s)/.test(after) || /^[가-힣]{0,3}\s*지\s*못/.test(after);
 }
 

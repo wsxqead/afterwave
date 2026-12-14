@@ -18,7 +18,8 @@
 ```text
 local-assets/characters/{id}/
 ├── portrait.png        프로필(아바타, 정사각 권장)
-├── splash.png          대표 일러스트(홈·목록·상세·비주얼 모드)
+├── bust.png            상반신(홈 대표·캐릭터 목록 카드·비주얼 대화, 약 0.72:1)
+├── splash.png          대표 일러스트(홈 배너 뒤·캐릭터 상세의 소개 일러스트, 투명 배경 가능)
 ├── full-body.png       전신(투명 배경 권장). 별칭: fullbody, full_body, sprite
 ├── background.jpg      캐릭터 배경(비주얼 모드 뒷배경). 별칭: bg
 └── expressions/
@@ -26,7 +27,13 @@ local-assets/characters/{id}/
 ```
 - **확장자 우선순위**: `png` > `webp` > `jpg` > `jpeg` (같은 이름이 여러 개면 앞쪽만 사용, 나머지는 경고). 대소문자 무시.
 - 폴더명은 소문자/숫자/하이픈. 규칙에 맞지 않는 파일은 경고 후 무시, 빈 파일(0바이트)도 무시.
-- **폴백**
-  - 아바타: portrait → splash → full-body → (placeholder)
-  - 대표 이미지(감정 없음): splash → full-body → expressions/neutral → portrait → placeholder
-  - 대표 이미지(감정 있음): expressions/{감정} → expressions/neutral → splash → full-body → portrait → placeholder
+- **기본 4장**(portrait·bust·full-body·splash)만 있으면 모든 화면이 채워진다. 감정별 이미지(expressions/)·배경(background)·SD 이모티콘은 **선택 사항**이며 없어도 된다(있으면 비주얼 대화에서만 쓴다).
+- **적용 위치와 폴백** (위에서부터 먼저 있는 것 사용, 모두 없으면 placeholder)
+  | 용도 | 폴백 순서 |
+  | --- | --- |
+  | 아바타(목록·채팅 프로필) | portrait → bust → full-body → splash |
+  | 비주얼 대화 | 감정 이미지 → expressions/neutral → bust → full-body → portrait → splash |
+  | 홈 대표 캐릭터 | bust → full-body → portrait → splash (뒤에 splash를 흐리게 깔아 배너로 사용) |
+  | 캐릭터 목록 카드(3:4) | bust → portrait → full-body → splash |
+  | 캐릭터 상세 | full-body → bust → portrait → splash (아래에 splash를 소개 일러스트로 표시) |
+- **표시 방식**: 원본을 변환·재가공하지 않는다. 카드(3:4)만 `cover`(위쪽 기준)이고 나머지는 `contain`이라 늘어나거나 머리 장식이 잘리지 않는다.

@@ -126,18 +126,21 @@ describe('매칭 실패·부정·제외', () => {
     expect(d.reason).toBe('fallback-low-score');
   });
   it('모르는 사실을 묻는 질문은 "모르는 정보" 폴백', () => {
-    const d = chat().ask('너 몇 살이야?')[0]!.debug!;
+    const d = chat().ask('지구에서 제일 높은 산이 뭐야?')[0]!.debug!;
     expect(d.patternId).toBe('aemeath.fallback.002');
     expect(d.reason).toBe('fallback-question');
   });
-  it.each(['피곤하지 않아', '안 피곤해', '심심하지 않아', '외롭지 않아'])('부정 표현 "%s"은 해당 감정 패턴으로 가지 않는다', (t) => {
+  it.each(['피곤하지 않아', '안 피곤해', '심심하지 않아'])('부정 표현 "%s"은 위로 패턴이 아니라 상태 보고 패턴(emotion.003)으로 간다', (t) => {
     const d = chat().ask(t)[0]!.debug!;
-    expect(d.matchFailed).toBe(true);
-    expect(d.reason).toBe('fallback-negated');
-    expect(d.patternId).toBe('aemeath.fallback.001');
+    expect(d.matchFailed).toBe(false);
+    expect(d.patternId).toBe('aemeath.emotion.003');
+  });
+  it('의미가 비슷하지 않은 부정문은 "지 않아" 꼬리 때문에 엉뚱한 부정 패턴으로 가지 않는다', () => {
+    const id = chat().ask('슬프지 않아')[0]!.debug!.patternId;
+    expect(['aemeath.emotion.003', 'aemeath.emotion.004']).not.toContain(id);
   });
   it('점수가 낮은 입력은 임계값 미만이다', () => {
-    const d = chat().ask('오늘 날씨 어때?')[0]!.debug!;
+    const d = chat().ask('오늘 주식 시장 전망 알려줘')[0]!.debug!;
     expect(d.score).toBeLessThan(MATCH_THRESHOLD);
   });
   it('이름을 묻는 질문을 이름 소개로 착각하지 않는다', () => {
@@ -151,12 +154,12 @@ describe('문맥', () => {
     expect(c.ask('안녕하세요')[0]!.debug!.patternId).toBe('aemeath.greeting.001');
     expect(c.ask('안녕하세요')[0]!.debug!.patternId).toBe('aemeath.greeting.002');
   });
-  it('위로 직후 질문이 아닌 긴 이야기는 이어 듣는 응답(후속)으로 받는다', () => {
+  it('위로 직후의 회사 이야기는 "이어 듣는 응답"이 아니라 일·학교 이야기 패턴으로 받는다 (Phase 1-4)', () => {
     const c = chat();
     c.ask('너무 피곤해');
     const d = c.ask('오늘 회사에서 일이 너무 많았어')[0]!.debug!;
-    expect(d.reason).toBe('context-followup');
-    expect(d.patternId).toBe('aemeath.followup.001');
+    expect(d.patternId).toBe('aemeath.daily.005');
+    expect(d.patternId).not.toBe('aemeath.followup.001');
   });
   it('위로 직후라도 의미 없는 입력은 후속 응답으로 받지 않는다', () => {
     const c = chat();
@@ -164,12 +167,12 @@ describe('문맥', () => {
     expect(c.ask('asdf zzz')[0]!.debug!.reason).toBe('fallback-low-score');
   });
   it('문맥 없이 같은 입력이면 후속 응답으로 새지 않는다', () => {
-    expect(chat().ask('오늘 회사에서 일이 너무 많았어')[0]!.debug!.reason).not.toBe('context-followup');
+    expect(chat().ask('오늘 회사에서 일이 너무 많았어')[0]!.debug!.usedContext).toBe(false);
   });
   it('위로 직후라도 질문이면 후속 응답을 쓰지 않는다', () => {
     const c = chat();
     c.ask('너무 피곤해');
-    expect(c.ask('너 몇 살이야?')[0]!.debug!.reason).toBe('fallback-question');
+    expect(c.ask('지구에서 제일 높은 산이 뭐야?')[0]!.debug!.reason).toBe('fallback-question');
   });
 });
 

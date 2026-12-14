@@ -5,6 +5,7 @@ import { displayNameEn, getActiveCharacter } from '@/features/characters';
 import { Screen } from '@/components/Screen';
 import { Header } from '@/components/Header';
 import { CharacterArt } from '@/components/CharacterArt';
+import { getArt } from '@/features/assets';
 import { Button } from '@/components/Button';
 import { GlassCard } from '@/components/GlassCard';
 import { Notice } from '@/components/Notice';
@@ -39,7 +40,7 @@ export default function CharacterDetail() {
     <Screen tint={th.background}>
       <Header title={ch.nameKo} subtitle={displayNameEn(ch)} />
       <ScrollView contentContainerStyle={{ padding: 16, gap: 16, paddingBottom: 40 }}>
-        <CharacterArt character={ch} style={{ height: 320, borderRadius: 22, borderWidth: 1, borderColor: th.accent + '55' }} />
+        <CharacterArt character={ch} variant="detail" style={{ height: 420, borderRadius: 22, borderWidth: 1, borderColor: th.accent + '55' }} />
         <View style={{ gap: 8 }}>
           <Text style={t.title}>{ch.nameKo}</Text>
           <View style={styles.tags}>
@@ -59,8 +60,14 @@ export default function CharacterDetail() {
           <Row k="한국어 이름" v={ch.nameKo} />
           <Row k="영문명" v={displayNameEn(ch)} />
           <Row k="속성" v={elementLabel[ch.element]} />
-          <Row k="이미지" v={ch.image.status === 'licensed' ? '사용 조건 확인됨' : '미확보 (placeholder)'} />
+          <Row k="이미지" v={ch.image.status === 'licensed' ? '사용 조건 확인됨' : getArt(ch.id, 'detail') ? '사용자 제공(권리 미확인·비공개)' : '미확보 (placeholder)'} />
         </GlassCard>
+        {getArt(ch.id, 'splash')?.kind === 'splash' ? (
+          <View style={{ gap: 8 }}>
+            <Text style={t.h2}>소개 일러스트</Text>
+            <CharacterArt character={ch} variant="splash" label={false} style={{ aspectRatio: 1, borderRadius: 22, borderWidth: 1, borderColor: th.accent + '55' }} />
+          </View>
+        ) : null}
         <Notice title="성격·스토리는 아직 비어 있어요">
           원작 자료 분석 전이라 성격, 말투, 관계 정보를 임의로 작성하지 않았습니다. 대화 응답도 Mock이며 원작 재현 결과가 아닙니다.
         </Notice>

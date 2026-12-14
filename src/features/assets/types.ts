@@ -6,6 +6,7 @@ export type AssetSource = number | ImageSource;
 
 export interface CharacterAssets {
   portrait?: AssetSource;
+  bust?: AssetSource;
   splash?: AssetSource;
   fullBody?: AssetSource;
   background?: AssetSource;

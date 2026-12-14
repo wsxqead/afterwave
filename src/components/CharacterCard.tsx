@@ -18,7 +18,7 @@ export function CharacterCard({ character }: { character: Character }) {
       onPress={() => router.push(`/characters/${character.id}`)}
       style={({ pressed }) => [styles.card, { opacity: pressed ? 0.85 : 1, borderColor: th.accent + '44' }]}
     >
-      <CharacterArt character={character} label={false} style={{ aspectRatio: 3 / 4 }} />
+      <CharacterArt character={character} variant="card" label={false} style={{ aspectRatio: 3 / 4 }} />
       <View style={styles.info}>
         <Text style={styles.name} numberOfLines={1}>
           {character.nameKo}

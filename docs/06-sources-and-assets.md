@@ -77,7 +77,8 @@
 ### 구현 결과 (Phase 1-3)
 - `scripts/gen-local-assets.mjs`(`npm run assets`)가 `local-assets/characters/{id}/`를 스캔해 `src/generated/localAssets.ts`(Git 제외)를 만든다. 이미지가 없어도 빈 맵을 항상 생성한다. 규칙·사용법: [local-assets/README.md](../local-assets/README.md).
 - `dev/start/web/android/build:web/typecheck/test` 실행 전에 자동 실행(`pre*` 훅). 깨끗한 환경(생성 모듈·이미지 없음)에서 typecheck/lint/test/웹·Android 번들 export 성공 확인.
-- 적용: 홈 대표, 캐릭터 목록·상세, 개인/단체 프로필(아바타), 비주얼 모드(감정별 이미지·배경). 폴백: 감정 이미지 → neutral → splash → full-body → portrait → placeholder.
+- 적용: 홈 대표, 캐릭터 목록·상세, 개인/단체 프로필(아바타), 비주얼 모드(감정별 이미지·배경). 폴백은 Phase 1-6에서 **용도별로 구분**: 아바타 portrait → bust → full-body → splash / 비주얼 대화 감정 → neutral → bust → full-body → portrait → splash / 홈 대표 bust → full-body → portrait → splash(뒤에 splash) / 목록 카드 bust → portrait → full-body → splash / 상세 full-body → bust → portrait → splash(아래에 splash 소개). 모두 없으면 placeholder.
+- **Phase 1-6: Cycle 1 이미지 20장(5명 × portrait·bust·full-body·splash, WebP·투명 채널)을 사용자가 직접 제공해 `local-assets/`에 적용.** 출처·이용 조건 **미확인**(공식 권한 확인으로 간주하지 않음, `license: unchecked`·`private-only`). 기본 4장이 표준이며 감정 이미지·배경·SD 이모티콘은 선택 사항(에이메스의 AI 생성 감정 이미지 10종은 적용하지 않음). 검사 기록: [research/assets/cycle1-local-images-check.md](../research/assets/cycle1-local-images-check.md). 이미지가 든 웹 `dist`·APK는 공유하지 않는다.
 - **Metro 동작(실측, 웹 개발 서버)**: ① 이미지 추가 후 `npm run assets` → 서버 재시작·캐시 삭제 없이 자동 반영(리로드 없이도 갱신됨). ② 일부/전체 삭제 후 `npm run assets` → 정상, 전부 삭제 시 placeholder. ③ **파일만 지우고 `npm run assets`를 안 하면** 생성 모듈이 없는 파일을 `require`해 번들 오류(`Unable to resolve module`) → `npm run assets` 후 복구됨. Android 개발 서버에서는 실측하지 않았다(번들 export만 확인).
 - 이미지가 들어간 번들(웹 `dist`, APK)에는 이미지가 포함되므로 권리 미확인 이미지가 있는 빌드는 공유하지 않는다.
 - 테스트용 이미지는 직접 만든 단색 PNG였으며 확인 후 삭제했다. 원작 이미지는 받지 않았다.

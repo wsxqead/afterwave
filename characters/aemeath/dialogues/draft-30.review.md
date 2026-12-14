@@ -1,4 +1,4 @@
-# aemeath 대표 대화 패턴 — 검토용 (자동 생성)
+# aemeath 대화 패턴 30개 — 검토용 (자동 생성)
 
 > **이 파일은 JSON에서 자동 생성됩니다. 직접 수정하지 마세요.** 수정은 JSON에서 하고 `npm run export:review`로 다시 생성합니다.
 > 원본: `characters/aemeath/dialogues/draft-30.json` · 상태: **draft** (검수 완료 아님, 앱에는 개발 검증용으로 시험 연결됨)
