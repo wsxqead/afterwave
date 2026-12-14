@@ -8,6 +8,8 @@ import { Button } from '@/components/Button';
 import { Section } from '@/components/Section';
 import { Notice } from '@/components/Notice';
 import { useChat } from '@/stores/chat';
+import { deleteConversationNow } from '@/storage';
+import { confirmDestructive } from '@/utils/confirm';
 import { fontSize, touch } from '@/theme/tokens';
 import { useTheme } from '@/theme/ThemeProvider';
 
@@ -17,6 +19,7 @@ export default function GroupSettings() {
   const { c } = useTheme();
   const conv = useChat((s) => s.conversations[id ?? '']);
   const [title, setTitle] = useState(conv?.title ?? '');
+  const [error, setError] = useState<string | null>(null);
   if (!conv)
     return (
       <SubScreen title="단체방 설정">
@@ -53,14 +56,19 @@ export default function GroupSettings() {
         })}
       </Section>
       <Notice>참여자 추가·제거와 자동 발언자 결정은 아직 지원하지 않아요. 지목하지 않으면 앞선 최대 3명이 순서대로 답해요.</Notice>
+      {error ? <Notice title="삭제하지 못했어요">{error}</Notice> : null}
       <Button
         variant="danger"
         label="단체방 삭제"
         block
-        onPress={() => {
-          useChat.getState().deleteConversation(conv.id);
-          router.replace('/chats');
-        }}
+        onPress={() =>
+          confirmDestructive('단체방을 삭제할까요?', '대화방과 모든 메시지가 삭제되며 되돌릴 수 없어요.', '삭제', () => {
+            deleteConversationNow(conv.id).then(
+              () => router.replace('/chats'),
+              (e) => setError(e instanceof Error ? e.message : String(e)),
+            );
+          })
+        }
       />
     </SubScreen>
   );

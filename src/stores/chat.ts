@@ -1,5 +1,6 @@
 import { create } from 'zustand';
-import type { ChatMessage, Conversation } from '@/types';
+import type { ChatMessage, Conversation, ViewMode } from '@/types';
+import { persist } from '@/storage/writer';
 import { getActiveCharacter } from '@/features/characters';
 import { isValidGroupSize } from '@/features/chat/policy';
 import { appEngine, typingDelay, type DialogueEngine } from '@/engines/dialogue';
@@ -17,7 +18,11 @@ interface ChatState {
   createGroup: (title: string, participantIds: string[]) => string | null;
   renameGroup: (id: string, title: string) => void;
   deleteConversation: (id: string) => void;
+  /** 모든 대화방·메시지를 지운다(프로필·설정은 유지) */
   clearAll: () => void;
+  /** 저장소에서 읽은 값·복원한 값을 반영한다(진행 중인 응답 취소, 저장 작업 없음) */
+  loadData: (conversations: Conversation[], messages: Record<string, ChatMessage[]>) => void;
+  setConversationViewMode: (id: string, mode: ViewMode) => void;
   send: (conversationId: string, text: string, targetId?: string | null) => void;
   stop: (conversationId: string) => void;
   regenerate: (conversationId: string) => void;
@@ -79,13 +84,16 @@ export const useChat = create<ChatState>((set, get) => {
             patternId: turn.patternId,
             debug: turn.debug,
           };
+          // 대화방이 그 사이 삭제됐다면 확정하지 않는다
+          if (!get().conversations[id]) return;
+          const seq = (get().messages[id] ?? []).length;
           set((s) => ({
             messages: { ...s.messages, [id]: [...(s.messages[id] ?? []), msg] },
             typing: { ...s.typing, [id]: (s.typing[id] ?? []).filter((x) => x !== turn.speakerId) },
-            conversations: s.conversations[id]
-              ? { ...s.conversations, [id]: { ...s.conversations[id]!, updatedAt: now } }
-              : s.conversations,
+            conversations: { ...s.conversations, [id]: { ...s.conversations[id]!, updatedAt: now } },
           }));
+          // 실제로 확정(화면에 표시)된 메시지만 저장한다. 응답 중단 시 아직 확정되지 않은 응답은 저장되지 않는다.
+          persist({ t: 'putMessage', message: msg, seq }, { t: 'putConversation', conversation: get().conversations[id]! });
         }, elapsed),
       );
     }
@@ -103,13 +111,9 @@ export const useChat = create<ChatState>((set, get) => {
       const id = `direct-${characterId}`;
       if (!get().conversations[id]) {
         const now = Date.now();
-        set((s) => ({
-          conversations: {
-            ...s.conversations,
-            [id]: { id, kind: 'direct', title: ch.nameKo, participantIds: [characterId], createdAt: now, updatedAt: now },
-          },
-          messages: { ...s.messages, [id]: [] },
-        }));
+        const conversation: Conversation = { id, kind: 'direct', title: ch.nameKo, participantIds: [characterId], createdAt: now, updatedAt: now };
+        set((s) => ({ conversations: { ...s.conversations, [id]: conversation }, messages: { ...s.messages, [id]: [] } }));
+        persist({ t: 'putConversation', conversation });
       }
       return id;
     },
@@ -118,14 +122,22 @@ export const useChat = create<ChatState>((set, get) => {
       if (!ids.every((cid) => getActiveCharacter(cid)) || !isValidGroupSize(ids.length)) return null;
       const id = uid('group');
       const now = Date.now();
-      set((s) => ({
-        conversations: { ...s.conversations, [id]: { id, kind: 'group', title, participantIds: ids, createdAt: now, updatedAt: now } },
-        messages: { ...s.messages, [id]: [] },
-      }));
+      const conversation: Conversation = { id, kind: 'group', title, participantIds: ids, createdAt: now, updatedAt: now };
+      set((s) => ({ conversations: { ...s.conversations, [id]: conversation }, messages: { ...s.messages, [id]: [] } }));
+      persist({ t: 'putConversation', conversation });
       return id;
     },
-    renameGroup: (id, title) =>
-      set((s) => (s.conversations[id] ? { conversations: { ...s.conversations, [id]: { ...s.conversations[id]!, title } } } : s)),
+    renameGroup: (id, title) => {
+      if (!get().conversations[id]) return;
+      set((s) => ({ conversations: { ...s.conversations, [id]: { ...s.conversations[id]!, title } } }));
+      persist({ t: 'putConversation', conversation: get().conversations[id]! });
+    },
+    setConversationViewMode: (id, viewMode) => {
+      const conv = get().conversations[id];
+      if (!conv || conv.settings?.viewMode === viewMode) return;
+      set((s) => ({ conversations: { ...s.conversations, [id]: { ...conv, settings: { ...conv.settings, viewMode } } } }));
+      persist({ t: 'putConversation', conversation: get().conversations[id]! });
+    },
     deleteConversation: (id) => {
       clearTimers(id);
       lastRequest.delete(id);
@@ -134,11 +146,18 @@ export const useChat = create<ChatState>((set, get) => {
         const { [id]: _m, ...messages } = s.messages;
         return { conversations, messages };
       });
+      persist({ t: 'deleteConversation', id });
     },
     clearAll: () => {
       for (const id of Array.from(timers.keys())) clearTimers(id);
       lastRequest.clear();
       set({ conversations: {}, messages: {}, typing: {} });
+      persist({ t: 'clearConversations' });
+    },
+    loadData: (conversations, messages) => {
+      for (const id of Array.from(timers.keys())) clearTimers(id);
+      lastRequest.clear();
+      set({ conversations: Object.fromEntries(conversations.map((c) => [c.id, c])), messages: { ...messages }, typing: {} });
     },
     send: (id, text, targetId = null) => {
       const body = text.trim();
@@ -153,33 +172,36 @@ export const useChat = create<ChatState>((set, get) => {
         createdAt: now,
         mock: false,
       };
+      const seq = (get().messages[id] ?? []).length;
       set((s) => ({
         messages: { ...s.messages, [id]: [...(s.messages[id] ?? []), msg] },
         conversations: { ...s.conversations, [id]: { ...s.conversations[id]!, updatedAt: now } },
       }));
+      persist({ t: 'putMessage', message: msg, seq }, { t: 'putConversation', conversation: get().conversations[id]! });
       startReplies(id, body, targetId);
     },
     stop: (id) => clearTimers(id),
     regenerate: (id) => {
-      const req = lastRequest.get(id);
+      // 앱을 다시 열어 메모리의 마지막 요청이 없으면 저장된 마지막 사용자 메시지로 대신한다
+      const lastUserMsg = [...(get().messages[id] ?? [])].reverse().find((m) => m.role === 'user');
+      const req = lastRequest.get(id) ?? (lastUserMsg ? { text: lastUserMsg.text, targetId: lastUserMsg.characterId ?? null } : undefined);
       if (!req) return;
       clearTimers(id);
       // 마지막 사용자 메시지 이후의 캐릭터 응답 제거 (같은 문장이 다시 나오지 않도록 기억해 둔다)
       const avoid: string[] = [];
+      const removedIds: string[] = [];
       set((s) => {
         const list = s.messages[id] ?? [];
         let lastUser = -1;
         list.forEach((m, i) => {
           if (m.role === 'user') lastUser = i;
         });
-        avoid.push(
-          ...list
-            .slice(lastUser + 1)
-            .filter((m) => m.role === 'character')
-            .map((m) => m.text),
-        );
+        const removed = list.slice(lastUser + 1).filter((m) => m.role === 'character');
+        avoid.push(...removed.map((m) => m.text));
+        removedIds.push(...removed.map((m) => m.id));
         return { messages: { ...s.messages, [id]: list.slice(0, lastUser + 1) } };
       });
+      persist({ t: 'deleteMessages', ids: removedIds });
       startReplies(id, req.text, req.targetId, avoid);
     },
   };

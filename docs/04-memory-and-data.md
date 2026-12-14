@@ -32,8 +32,72 @@
 ## 데이터 관리 기능
 재실행·업데이트 후 유지, 대화방 삭제, 캐릭터별 기억 초기화, 전체 초기화, 내보내기/가져오기(형식·버전·유효성 검사), 백업·복원. 앱 삭제 시 데이터가 사라질 수 있으므로 백업을 제공한다.
 
-## 현재 상태 (Phase 0)
-SQLite 미설치. 대화방·메시지·설정은 Zustand 스토어(메모리)에만 있으며 **앱을 종료하면 사라진다**. 영구 저장·기억·마이그레이션·백업/복원은 Phase 5에서 구현한다.
+## 영구 저장 구현 (Phase 3, 2026-12-14)
+**상위 코드(스토어·화면)는 저장 구현을 모른다.** `src/storage`의 `StorageDriver` 인터페이스 뒤에 플랫폼별 구현을 둔다.
 
-## 웹 영구 저장 (Phase 5에서 검토)
-Android와 웹은 영구 저장 방식이 다를 수 있다(Expo SQLite의 웹 지원 여부, IndexedDB/localStorage 등 브라우저 저장소). Phase 5에서 호환성을 조사한 뒤 결정한다. 그때까지는 별도 웹 DB·서버를 추가하지 않으며, 화면·대화 엔진은 저장소와 직접 결합하지 않고 저장소 인터페이스(리포지토리)를 통해서만 접근하도록 설계한다.
+| 플랫폼 | 구현 | 이유 |
+| --- | --- | --- |
+| Android(네이티브) | `expo-sqlite` (`sqlDriver.ts` + `driver.ts`) | 서버·인터넷 불필요, 트랜잭션, Expo SDK 58 호환 버전(~58.0.19) |
+| 웹(PC 브라우저) | IndexedDB (`idbDriver.ts` + `driver.web.ts`) | expo-sqlite의 웹 지원은 알파이고 WASM과 SharedArrayBuffer(COOP/COEP 헤더)가 필요해 정적 배포·개발 서버에서 불안정. 브라우저 내장 저장소라 추가 의존성·서버가 없다 |
+
+플랫폼 분기는 Metro의 `.web.ts` 확장자 해석으로만 한다(`driver.ts` / `driver.web.ts`, `backupFile.ts` / `backupFile.web.ts`).
+
+### 구조
+```
+src/storage/
+  types.ts        Snapshot, WriteOp, StorageDriver, SCHEMA_VERSION
+  serialize.ts    저장용 정리(debug 제외), 기본값
+  sqlDriver.ts    SQLite 구현(SqlDb 인터페이스에 의존 → expo-sqlite / 테스트용 node:sqlite)
+  idbDriver.ts    IndexedDB 구현
+  memoryDriver.ts 테스트·오류 주입용 대역
+  writer.ts       스토어 → 저장소 쓰기 통로(스토어가 persistence를 직접 import하지 않도록)
+  persistence.ts  초기화·복원(hydrate)·쓰기 큐·삭제/초기화/복원 서비스
+  backup.ts       백업 JSON 생성·검증(parseBackup)
+  backupFile*.ts  파일 저장/선택(웹: 다운로드·input, Android: 공유 시트·파일 선택기)
+```
+
+### 데이터 구조 (스키마 버전 1)
+| 대상 | SQLite | IndexedDB |
+| --- | --- | --- |
+| 스키마 버전 | `kv('schemaVersion')` | `kv` 스토어 |
+| 사용자 프로필 `{nickname}` | `kv('profile')` JSON | `kv` |
+| 앱 설정 `{defaultMode, themeMode, featuredId, devDiagnostics}` | `kv('settings')` JSON | `kv` |
+| 대화방 `{id, kind, title, createdAt, updatedAt}` | `conversations` | `conversations` |
+| 대화방별 설정 `{viewMode?}` | `conversations.settings` JSON | 대화방 레코드 안 |
+| 대화방 참여자 | `conversation_participants(conversation_id, position, character_id)` | 대화방 레코드의 `participantIds` |
+| 메시지 `{id, role, characterId, text, emotion, createdAt, mock, patternId}` + `seq` | `messages` + 인덱스 `(conversation_id, seq)` | `messages` + 인덱스 `byConv [conversationId, seq]` |
+
+- 메시지 순서는 `seq`(대화방 안의 배열 위치)로 보장한다(같은 밀리초 메시지 대비).
+- **저장하지 않는 것**: 캐릭터 프로필·이미지·500개 대화 패턴(정적 콘텐츠), 응답 생성 중 상태(`typing`)·로딩·임시 UI 상태, 개발 진단 `debug`(용량이 크고 다시 만들 수 있음 — 그래서 복원된 메시지에는 매칭 진단이 표시되지 않는다).
+- 캐릭터 참조는 id 문자열만 저장하고 표시 때 `src/features/characters`에서 찾는다.
+
+### 마이그레이션·확장 (기억·로어북)
+- `SCHEMA_VERSION`(현재 1)을 저장소와 백업 파일에 기록한다. SQLite는 `MIGRATIONS[n]`(버전 n으로 올리는 단계)을 하나의 트랜잭션으로 순서대로 실행하고, 도중에 실패하면 이전 상태를 유지한다. IndexedDB는 `open()`의 버전 비교 지점에서 같은 방식으로 변환한다.
+- 저장된 버전이 앱보다 **새로우면** 데이터를 건드리지 않고 열기를 거부한다(오류 화면에 안내).
+- 기억·로어북은 **Phase 4**에서 `memories` / `lorebook` 테이블(IndexedDB는 같은 이름의 스토어)을 새 마이그레이션으로 추가한다. 이번 단계에서는 빈 테이블을 미리 만들지 않았고, 확장 지점(마이그레이션 배열, 스키마 버전, `WriteOp` 유니온, 백업 `schemaVersion`)만 마련했다. 정적 콘텐츠를 사용자 저장소에 복제하지 않는다는 원칙은 기억·로어북에도 유지한다.
+
+### 실행·저장 처리
+1. 앱 시작 시 `StorageGate`가 `initPersistence`를 호출하고 **읽기가 끝나기 전에는 앱 화면을 그리지 않는다**(저장된 테마가 늦게 적용되는 깜빡임, 빈 상태가 저장 데이터를 덮어쓰는 일을 방지). 쓰기 통로(`writer.ts`)는 읽기·반영이 끝난 뒤에야 열린다.
+2. **"데이터 없음"과 "초기화 실패"를 구분한다.** 빈 저장소는 기본값으로 시작(저장소에는 아무 것도 쓰지 않음). 열기·읽기 실패는 오류 화면(`다시 시도` / `저장 없이 계속하기`)이며 어떤 데이터도 삭제하거나 덮어쓰지 않는다. 저장 없이 계속하면(memory-only) 이번 실행의 변경은 저장소에 쓰지 않고 상단에 안내가 표시된다.
+3. 모든 쓰기는 **하나의 직렬 큐**로 실행되고 `apply(ops)` 한 번이 한 트랜잭션이다(대화방 갱신 + 메시지 추가가 함께 성공/취소).
+4. 쓰기 실패 시 화면의 데이터는 그대로 두고 상단에 "저장하지 못했어요" + `다시 저장`(현재 메모리 전체를 `replaceAll`)을 표시한다. 기존 저장 데이터를 임의로 지우지 않는다.
+5. 설정(프로필·테마·대표 캐릭터 등)은 스토어 구독으로 변경을 감지해 저장하며, 연속 입력(호칭 타이핑)은 큐에서 한 번의 쓰기로 합쳐진다.
+6. 메시지는 **화면에 확정된 시점**에 저장한다. 응답 중단 시 아직 확정되지 않은 응답은 저장되지 않는다. 재생성은 이전 응답 삭제 + 새 응답 저장이다. 재시작 뒤에도 마지막 사용자 메시지로 재생성할 수 있다.
+7. 삭제·초기화·복원은 **저장소에서 먼저 성공한 뒤에 화면 상태를 바꾼다**(실패하면 화면·저장소 모두 그대로).
+
+### 데이터 관리 범위
+| 기능 | 대화방·메시지 | 프로필·설정 |
+| --- | --- | --- |
+| 개별 대화방 삭제 | 해당 대화방만 삭제 | 유지 |
+| 모든 대화 기록 삭제 | 전체 삭제 | **유지** |
+| 전체 데이터 초기화(확인 2회) | 전체 삭제 | 삭제(기본값으로) |
+
+### 백업 파일 (`afterwave-backup` v1, JSON)
+`{ format, schemaVersion, exportedAt, profile, settings, conversations[], messages[] }` — 캐릭터 이미지·패턴·debug 제외. PC 웹과 Android가 **같은 형식**이라 파일을 수동으로 옮겨 복원할 수 있다(자동 동기화·클라우드 없음).
+복원은 **현재 데이터를 교체**하며, 적용 전에 전체 검증을 통과해야 한다: JSON 형식 · `format` · 스키마 버전(새 버전 거부) · 필드 타입·범위 · id 중복 · 메시지→대화방 참조 · 참여 캐릭터가 현재 활성 캐릭터인지 · 개인방 id 규칙 · 단체방 인원 정책 · 감정 값 · 발화자가 참여자인지. 검증 실패·저장 실패 시 기존 데이터는 그대로다. 복원 확인창에 파일의 요약(대화방·메시지 수)을 보여준다. 병합(merge) 복원은 구현하지 않았다.
+
+### 알려진 제한
+- 같은 브라우저에서 탭을 여러 개 열면 각 탭이 자신의 메모리 상태를 저장하므로 다른 탭의 변경이 실시간으로 반영되지 않는다(마지막으로 쓴 레코드가 남는다). 한 탭만 쓰는 것을 전제로 한다.
+- 브라우저 저장소는 사용자가 사이트 데이터를 지우거나 브라우저가 공간 부족 시 정리할 수 있다(`navigator.storage.persist()`를 요청하지만 보장되지 않는다). 중요한 대화는 백업 파일로 보관한다.
+- 앱을 삭제하면 Android 데이터도 사라진다 → 백업 제공.
+- Android 실기기(expo-sqlite·파일 공유/선택)는 **미검증**이다. SQL 로직은 Node의 SQLite(`node:sqlite`)로 같은 스키마·쿼리를 검증했다.

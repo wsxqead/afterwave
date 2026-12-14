@@ -72,7 +72,7 @@ UI는 대화 패턴을 직접 검색·처리하지 않는다. **모든 응답은
 - 캐릭터 색은 버튼·내 말풍선·선택 표시·이름표·캐릭터 영역 배경에만 제한적으로 쓴다(앱 배경 전체를 덮지 않는다).
 
 ### 라이트·다크·시스템 모드
-`useSettings.themeMode`('system' 기본 / 'light' / 'dark'). `system`은 `useColorScheme`을 따르며 실행 중 기기 설정이 바뀌어도 즉시 반영된다. 모드를 바꿔도 현재 화면은 그대로 유지된 채 색만 바뀐다. 상태 표시줄(`StatusBar` style)·탭 바·헤더·입력창·모달·네이티브 루트 뷰 배경(`expo-system-ui`)에 같이 적용되고, `app.json`의 `userInterfaceStyle`은 `automatic`이다. **현재 저장 수단이 없어 테마 설정은 세션(메모리) 상태이며 Phase 5에서 영구 저장한다.**
+`useSettings.themeMode`('system' 기본 / 'light' / 'dark'). `system`은 `useColorScheme`을 따르며 실행 중 기기 설정이 바뀌어도 즉시 반영된다. 모드를 바꿔도 현재 화면은 그대로 유지된 채 색만 바뀐다. 상태 표시줄(`StatusBar` style)·탭 바·헤더·입력창·모달·네이티브 루트 뷰 배경(`expo-system-ui`)에 같이 적용되고, `app.json`의 `userInterfaceStyle`은 `automatic`이다. 테마 설정은 Phase 3에서 영구 저장된다([docs/04](04-memory-and-data.md)).
 
 ### 이미지 표시 (`ArtFigure`)
 원본 이미지는 변환·덮어쓰지 않는다. `scripts/measure-art.mjs`(headless Chrome/Edge, 외부 패키지 없음)가 각 이미지의 **투명하지 않은 캐릭터 영역**을 측정해 `src/features/assets/artMeta.ts`(숫자만)를 만들고, `ArtFigure`가 그 영역을 기준으로 크기·위치를 계산한다(`contain` 전신·확대, `cover` 상반신·카드·비주얼 장면, 머리 위 여유 보존). 릴리 전신처럼 투명 여백이 큰 이미지도 다른 캐릭터와 같은 크기 규칙으로 보인다. 이미지가 없으면 캐릭터 색 바탕의 이니셜로 대체된다.

@@ -35,7 +35,9 @@ export function ChatView({ conversationId }: { conversationId: string }) {
   const typing = useChat((s) => s.typing[conversationId]) ?? NO_TYPING;
   const { send, stop, regenerate } = useChat.getState();
   const defaultMode = useSettings((s) => s.defaultMode);
-  const [mode, setMode] = useState<ViewMode>(defaultMode);
+  // 대화방별로 저장된 모드가 있으면 그것을, 없으면 앱 기본 모드를 쓴다. 바꾸면 이 대화방에 저장된다.
+  const mode: ViewMode = conv?.settings?.viewMode ?? defaultMode;
+  const setMode = (m: ViewMode) => useChat.getState().setConversationViewMode(conversationId, m);
   const [target, setTarget] = useState<string | null>(null);
   const [history, setHistory] = useState(false);
   const [box, onLayout] = useBoxSize();
@@ -51,7 +53,7 @@ export function ChatView({ conversationId }: { conversationId: string }) {
     return (
       <Screen>
         <Header title="대화방" />
-        <Text style={{ color: c.textDim, padding: 24, lineHeight: 22 }}>대화방을 찾을 수 없어요. 앱을 다시 시작하면 대화는 초기화됩니다.</Text>
+        <Text style={{ color: c.textDim, padding: 24, lineHeight: 22 }}>대화방을 찾을 수 없어요. 삭제됐거나 아직 만들어지지 않은 대화방이에요.</Text>
       </Screen>
     );
   }

@@ -23,7 +23,7 @@ export default function Profile() {
           />
         </View>
       </Section>
-      <Notice>호칭은 앱을 종료하면 초기화돼요. 프로필 이미지 등 추가 항목은 이후 단계에서 구현됩니다.</Notice>
+      <Notice>호칭은 이 기기에 저장돼요. 프로필 이미지 등 추가 항목은 이후 단계에서 구현됩니다.</Notice>
     </SubScreen>
   );
 }

@@ -8,7 +8,16 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#0B0D22",
-    "plugins": ["expo-router", "expo-image", ["expo-status-bar", {}]],
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      [
+        "expo-status-bar",
+        {}
+      ],
+      "expo-sqlite",
+      "expo-sharing"
+    ],
     "android": {
       "package": "com.afterwave.app",
       "adaptiveIcon": {

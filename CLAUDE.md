@@ -2,6 +2,13 @@
 
 개인 취미용 비공식 팬 프로젝트(사용자 1명, 비상업). 회사·다른 프로젝트와 무관. 한국어 기본.
 
+## 언어 정책
+- 사용자와의 모든 대화 및 최종 작업 보고는 **한국어**로 작성한다.
+- 작업 계획, 분석 결과, 테스트 결과, 오류 설명도 한국어로 작성한다.
+- 프로젝트 문서는 기본적으로 한국어로 작성한다.
+- 코드, 변수명, 함수명, 파일명, 명령어 및 기술 고유 명칭은 기존 영문 표기를 유지한다.
+- 영어 기술 문서나 외부 자료를 참고하더라도 최종 보고는 한국어로 작성한다.
+
 ## 기준 문서 (모든 작업 전에 해당 문서 확인)
 - 방향·범위·비용: [docs/00-project-overview.md](docs/00-project-overview.md)
 - 화면·디자인: [docs/01-app-design.md](docs/01-app-design.md)
@@ -47,7 +54,7 @@
 - 핵심 사용 시나리오 중심으로 검증, 변경 후 typecheck/lint/test를 실행한다.
 - 보고에는 실제 결과, 미구현·미확인 항목, 발생 비용(원칙적으로 0원)을 포함한다.
 
-## 현재 코드 구조 (Phase 0 재정비 후)
+## 현재 코드 구조 (Phase 3 이후)
 단일 Expo 앱(npm workspaces·서버 없음): `app/`(라우트) · `src/{components,features,engines,stores,theme,types,utils}` · `tests/` · `characters/`·`research/`·`scripts/`(추후 사용).
 - 캐릭터 등록: `src/features/characters/data.ts` (`releaseCycle`, `availability`, `researchStatus`, `verification`). **활성 캐릭터만** 화면 노출·대화 생성 가능 (`ACTIVE_CHARACTERS`, `getActiveCharacter`).
 - 단체방 인원 정책: `src/features/chat/policy.ts` (최소 2, 최대 = min(10, 활성 캐릭터 수)). 화면에 숫자를 하드코딩하지 않는다.
@@ -55,5 +62,5 @@
 - UI 디자인: 색은 직접 쓰지 않고 `src/theme`의 토큰·`useTheme()`·`useCharacterTheme()`만 쓴다(라이트/다크/시스템, 캐릭터 테마는 `characterThemes.ts` 표). 이미지는 `ArtFigure`로 표시(실제 캐릭터 영역 기준, `artMeta.ts`). 상세는 docs/01.
 - 로컬 이미지: `local-assets/`(Git 제외) → `npm run assets` → `src/generated/localAssets.ts`(Git 제외, 직접 수정 금지). 규칙은 local-assets/README.md.
 - 패턴 검토용 문서는 JSON에서 `npm run export:review`로 생성(Markdown 직접 수정 금지).
-- 경로 별칭 `@/` = `src/`. 대화·설정은 아직 메모리 저장(Phase 5에서 SQLite).
+- 경로 별칭 `@/` = `src/`. 영구 저장: `src/storage`(StorageDriver 인터페이스 — Android `expo-sqlite`, 웹 IndexedDB, 플랫폼 분기는 `.web.ts`). 스토어는 `src/storage/writer.ts`의 `persist()`로만 쓰고, 삭제·초기화·복원은 `persistence.ts`의 `*Now` 함수(저장 성공 후 화면 반영)를 쓴다. 스키마 변경은 `SCHEMA_VERSION`+마이그레이션 추가. 상세는 docs/04.
 - Windows에서 쉘의 cwd 드라이브 문자가 소문자(`i:`)이면 Vitest가 실패할 수 있다 (`I:`로 이동해 실행).

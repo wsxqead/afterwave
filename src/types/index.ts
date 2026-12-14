@@ -59,6 +59,14 @@ export interface CharacterTheme {
 
 export type ConversationKind = 'direct' | 'group';
 
+/** 대화 화면 모드: 메신저(말풍선) / 비주얼(캐릭터 이미지와 대사창) */
+export type ViewMode = 'messenger' | 'visual';
+
+/** 대화방별 설정. 값이 없으면 앱 기본 설정을 따른다. */
+export interface ConversationSettings {
+  viewMode?: ViewMode;
+}
+
 export interface Conversation {
   id: string;
   kind: ConversationKind;
@@ -66,6 +74,7 @@ export interface Conversation {
   participantIds: string[];
   createdAt: number;
   updatedAt: number;
+  settings?: ConversationSettings;
 }
 
 /** 오프라인 패턴 엔진이 응답을 고른 이유 (개발 진단용, 일반 화면에는 표시하지 않는다) */

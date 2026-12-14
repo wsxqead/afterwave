@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef } from 'react';
-import { FlatList, Text, View } from 'react-native';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { FlatList, Pressable, Text, View } from 'react-native';
 import type { ChatMessage, Character } from '@/types';
 import { getCharacter } from '@/features/characters';
 import { formatClock } from '@/utils/time';
@@ -9,6 +9,8 @@ import { Avatar } from '../Avatar';
 import { Dots, DiagLine, DevTag, RegenLink } from './shared';
 
 const AVATAR = 34;
+/** 한 번에 그리는 최근 메시지 수. 오래 쓴 대화방(수천 개)에서도 열자마자 최신 메시지가 보이도록 나머지는 "이전 대화 더 보기"로 불러온다. */
+export const MESSAGE_WINDOW = 200;
 
 interface Row {
   message: ChatMessage;
@@ -48,9 +50,20 @@ interface Props {
 export function Messenger({ messages, typing, isGroup, participants, hasContent, canRegenerate, onRegenerate, readOnly }: Props) {
   const ref = useRef<FlatList<Row>>(null);
   const s = useStyles(styles);
-  const rows = useMemo(() => toRows(messages), [messages]);
+  const [limit, setLimit] = useState(MESSAGE_WINDOW);
+  const hidden = Math.max(0, messages.length - limit);
+  const rows = useMemo(() => toRows(hidden > 0 ? messages.slice(hidden) : messages), [messages, hidden]);
+  // 새 메시지·입력 중 표시가 생기면 맨 아래로 간다. 가상화 목록은 아래쪽을 나중에 그리므로 내용 높이가 변할 때마다
+  // (사용자가 위로 올려 읽는 중이 아니면) 다시 맨 아래로 맞춘다.
+  const stick = useRef(true);
+  const lockUntil = useRef(0);
+  const toEnd = (animated: boolean) => {
+    lockUntil.current = Date.now() + 400; // 이 스크롤이 만드는 onScroll 이벤트는 사용자의 스크롤로 취급하지 않는다
+    ref.current?.scrollToEnd({ animated });
+  };
   useEffect(() => {
-    const t = setTimeout(() => ref.current?.scrollToEnd({ animated: true }), 50);
+    stick.current = true;
+    const t = setTimeout(() => toEnd(true), 50);
     return () => clearTimeout(t);
   }, [messages.length, typing.length]);
   const lastCharId = [...messages].reverse().find((m) => m.role === 'character')?.id;
@@ -60,8 +73,29 @@ export function Messenger({ messages, typing, isGroup, participants, hasContent,
       ref={ref}
       data={rows}
       keyExtractor={(r) => r.message.id}
+      // 처음부터 최근 메시지 창 전체를 그려야 scrollToEnd가 실제 끝에 닿는다(기본 10개만 그리면 저장된 대화를 열었을 때 맨 아래로 가지 못한다)
+      initialNumToRender={Math.min(rows.length, MESSAGE_WINDOW)}
+      onContentSizeChange={() => {
+        if (stick.current) toEnd(false);
+      }}
+      onScroll={(e) => {
+        if (Date.now() < lockUntil.current) return;
+        const { contentOffset, contentSize, layoutMeasurement } = e.nativeEvent;
+        stick.current = contentSize.height - (contentOffset.y + layoutMeasurement.height) < 120;
+      }}
+      scrollEventThrottle={64}
       contentContainerStyle={{ paddingHorizontal: 14, paddingVertical: 12, flexGrow: 1 }}
       keyboardShouldPersistTaps="handled"
+      ListHeaderComponent={
+        hidden > 0 ? (
+          <Pressable accessibilityRole="button" onPress={() => {
+              stick.current = false;
+              setLimit((l) => l + MESSAGE_WINDOW);
+            }} style={s.more}>
+            <Text style={s.moreText}>이전 대화 {hidden.toLocaleString('ko-KR')}개 더 보기</Text>
+          </Pressable>
+        ) : undefined
+      }
       ListEmptyComponent={
         <View style={s.empty}>
           {solo ? <Avatar character={solo} size={64} /> : null}
@@ -157,4 +191,6 @@ const styles = (t: Theme) => ({
   time: { color: t.c.textFaint, fontSize: fontSize.caption, flexShrink: 0, ...({ whiteSpace: 'nowrap' } as object) },
   name: { color: t.c.textDim, fontSize: fontSize.small - 1, fontWeight: fontWeight.medium },
   target: { color: t.c.textFaint, fontSize: fontSize.caption, marginBottom: 2 },
+  more: { alignSelf: 'center' as const, paddingHorizontal: 14, paddingVertical: 8, borderRadius: 999, backgroundColor: t.c.surfaceMuted, marginBottom: 6 },
+  moreText: { color: t.c.textDim, fontSize: fontSize.small },
 });
