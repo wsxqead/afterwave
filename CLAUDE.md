@@ -1,0 +1,55 @@
+# Afterwave — Claude 작업 지침
+
+개인 취미용 비공식 팬 프로젝트(사용자 1명, 비상업). 회사·다른 프로젝트와 무관. 한국어 기본.
+
+## 기준 문서 (모든 작업 전에 해당 문서 확인)
+- 방향·범위·비용: [docs/00-project-overview.md](docs/00-project-overview.md)
+- 화면·디자인: [docs/01-app-design.md](docs/01-app-design.md)
+- 캐릭터 연구·패턴: [docs/02-character-content.md](docs/02-character-content.md)
+- 대화 엔진: [docs/03-dialogue-engine.md](docs/03-dialogue-engine.md)
+- 기억·데이터: [docs/04-memory-and-data.md](docs/04-memory-and-data.md)
+- 로드맵·현재 상태·Phase 0 목록: [docs/05-development-roadmap.md](docs/05-development-roadmap.md)
+- 출처·에셋·검증 상태: [docs/06-sources-and-assets.md](docs/06-sources-and-assets.md)
+- 캐릭터 연구 양식·출처 태그·AI 자료 공유: [docs/07-research-workflow.md](docs/07-research-workflow.md)
+
+결정이 바뀌면 관련 문서를 함께 갱신한다.
+
+## 현재 방향
+**v1.0까지 AI 없는 완전 오프라인 앱.** Cycle 1(에이메스, 카르티시아, 여우의 별자리, 릴리, 파수인) → v0.5, Cycle 2(유노, 아우구스타, 데니아, 치사, 청초) → v1.0. 앱 스택: Expo/React Native/TypeScript/Zustand/Expo SQLite + 자체 TypeScript 대화 엔진.
+
+## 플랫폼 정책
+- **Android 우선 사용**, PC 웹은 개발·디자인 확인용으로 지원. **단일 Expo 프로젝트**(React Native Web)로 공통 코드를 최대한 재사용한다. 별도 웹 프로젝트(Next.js/Vite)·PC 전용 대규모 UI·웹 외부 배포·클라우드 호스팅 금지.
+- 플랫폼 분기는 꼭 필요할 때만 `Platform`/플랫폼별 파일로 (예: `src/utils/confirm.ts`, `src/components/WebFrame.tsx`). 엔진·캐릭터 데이터·문맥·기억 로직은 플랫폼 무관하게 유지하고 저장소와 UI/엔진을 직접 결합하지 않는다.
+- **웹 검증 ≠ Android 검증.** 웹에서 확인한 것을 Android 실기기 성공으로 보고하지 않는다.
+- 웹 함정: `Alert.alert`는 웹에서 동작하지 않음(→ `confirmDestructive`), `<button>` 안에 Pressable/Button 중첩 금지(웹 HTML 오류), `useWindowDimensions` 대신 컨테이너 `onLayout`로 레이아웃 판단(웹은 프레임 폭이 창보다 좁음).
+- 개발 서버는 `CI=1` 없이 실행한다(`CI=1`은 파일 변경을 감지하지 않는다).
+
+## 금지 (사용자 명시 승인 없이)
+- 외부 AI API·LLM·온디바이스 AI, 백엔드 서버, Hono/Cloudflare, 클라우드 DB/동기화
+- 유료 서비스·유료 EAS Build·결제·회원가입, 비용이 드는 모든 행위
+- 범위 확장 (docs/00 「범위 제외」 목록)
+- commit / push / 원격 저장소 생성 / 배포 (사용자가 요청할 때만)
+- 패키지 설치·삭제 및 기존 파일·데이터·설정 삭제 (요청된 작업에 필요한 경우만, 미리 보고)
+- 회사 PC·인프라에 설치·운영, 다른 프로젝트 수정
+- 조사하지 않은 캐릭터 설정을 지어내거나 완료로 기록, 원작 대사·스토리 무단 복제
+- 이용 조건 미확인 이미지 수집·배포
+- 사용자 대화·기억·개인정보를 Git에 포함
+
+## 작업 원칙
+- 원작에서 확인된 사실 / 추론 / 가상 교류 설정을 구분하고 출처를 기록한다.
+- 콘텐츠는 캐릭터별 소규모 샘플 → 검수 → 확장 순서로 만든다.
+- UI는 패턴을 직접 검색하지 않고 대화 엔진을 통한다. 개인·단체, 메신저·비주얼은 공통 컴포넌트·상태를 공유한다.
+- 필요한 기능 우선, 미래 기능을 위한 선구현 금지, 복잡한 인프라 금지.
+
+## 테스트·보고
+- 실행·검증하지 않은 것은 완료로 보고하지 않는다(특히 Android 실기기·APK).
+- 핵심 사용 시나리오 중심으로 검증, 변경 후 typecheck/lint/test를 실행한다.
+- 보고에는 실제 결과, 미구현·미확인 항목, 발생 비용(원칙적으로 0원)을 포함한다.
+
+## 현재 코드 구조 (Phase 0 재정비 후)
+단일 Expo 앱(npm workspaces·서버 없음): `app/`(라우트) · `src/{components,features,engines,stores,theme,types,utils}` · `tests/` · `characters/`·`research/`·`scripts/`(추후 사용).
+- 캐릭터 등록: `src/features/characters/data.ts` (`releaseCycle`, `availability`, `researchStatus`, `verification`). **활성 캐릭터만** 화면 노출·대화 생성 가능 (`ACTIVE_CHARACTERS`, `getActiveCharacter`).
+- 단체방 인원 정책: `src/features/chat/policy.ts` (최소 2, 최대 = min(10, 활성 캐릭터 수)). 화면에 숫자를 하드코딩하지 않는다.
+- 응답은 `src/engines/dialogue`의 `DialogueEngine` 인터페이스를 통한다. 현재 구현체는 Mock이며 Phase 4에서 교체.
+- 경로 별칭 `@/` = `src/`. 대화·설정은 아직 메모리 저장(Phase 5에서 SQLite).
+- Windows에서 쉘의 cwd 드라이브 문자가 소문자(`i:`)이면 Vitest가 실패할 수 있다 (`I:`로 이동해 실행).

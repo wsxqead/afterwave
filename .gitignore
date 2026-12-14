@@ -1,0 +1,21 @@
+node_modules/
+.expo/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+android/
+ios/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.log
+.DS_Store
+# 개인 대화 데이터 / 내보내기
+exports/
+*.sqlite
+*.db
+.claude/settings.local.json

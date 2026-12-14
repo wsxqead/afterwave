@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "{character-id}",
+  "idStatus": "provisional",
+  "names": {
+    "ko": { "value": null, "provenance": "unknown", "sourceIds": [] },
+    "en": { "value": null, "provenance": "unknown", "sourceIds": [] },
+    "zh": { "value": null, "provenance": "unknown", "sourceIds": [] },
+    "aliases": { "value": null, "provenance": "unknown", "sourceIds": [] }
+  },
+  "storyCutoff": { "value": null, "provenance": "unknown", "sourceIds": [] },
+  "identity": { "value": null, "provenance": "unknown", "sourceIds": [] },
+  "personality": { "value": null, "provenance": "unknown", "sourceIds": [] },
+  "values": { "value": null, "provenance": "unknown", "sourceIds": [] },
+  "emotions": {},
+  "interests": {
+    "likes": { "value": null, "provenance": "unknown", "sourceIds": [] },
+    "dislikes": { "value": null, "provenance": "unknown", "sourceIds": [] }
+  },
+  "knowledge": {
+    "knows": { "value": null, "provenance": "unknown", "sourceIds": [] },
+    "doesNotKnow": { "value": null, "provenance": "unknown", "sourceIds": [] }
+  },
+  "boundaries": { "value": null, "provenance": "unknown", "sourceIds": [] },
+  "researchStatus": "pending"
+}

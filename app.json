@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Afterwave",
+    "slug": "afterwave",
+    "version": "0.0.1",
+    "scheme": "afterwave",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0D22",
+    "plugins": ["expo-router", "expo-image", ["expo-status-bar", {}]],
+    "android": {
+      "package": "com.afterwave.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D22",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

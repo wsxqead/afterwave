@@ -1,0 +1,17 @@
+{
+  "_comment": "형식 예시일 뿐이다. 캐릭터의 실제 말투가 아니며 앱에 로드하지 않는다. 실제 샘플은 연구 후 사용자 검수를 거쳐 작성한다.",
+  "id": "{character-id}.greeting.000",
+  "characterId": "{character-id}",
+  "category": "greeting",
+  "intent": "가벼운 첫 인사",
+  "inputExamples": ["안녕", "안녕하세요", "하이"],
+  "keywords": ["안녕"],
+  "excludeKeywords": [],
+  "conditions": [],
+  "responses": [{ "text": "<형식 예시 — 연구 후 작성>", "emotion": "neutral" }],
+  "followUpTopics": [],
+  "memoryRule": null,
+  "scope": { "direct": true, "group": true },
+  "basis": [],
+  "review": "draft"
+}
