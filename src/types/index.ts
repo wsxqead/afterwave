@@ -99,6 +99,17 @@ export interface DialogueDebug {
   /** 상위 후보 (최대 3개) */
   candidates: { patternId: string; score: number }[];
   notes: string[];
+  /** 기억·문맥 진단(개발자 진단 모드에서만 표시) */
+  memory?: {
+    topic: string | null;
+    /** 생략·지시어를 문맥으로 풀어쓴 문장 */
+    resolved: string | null;
+    events: string[];
+    /** 응답에 실제로 쓴 기억 */
+    used: string[];
+    lore: string | null;
+    notes: string[];
+  };
 }
 
 export interface ChatMessage {

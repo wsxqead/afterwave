@@ -1,0 +1,187 @@
+[
+{"id":"S01","area":"pref-followup","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 요즘 딸기 케이크에 빠졌어ㅋㅋ","expect":{"saved":[{"kind":"like","valueIncludes":"딸기"}],"visibleTo":[{"characterId":"lily","kind":"like","valueIncludes":"딸기","present":false}],"judge":"딸기 케이크 취향을 받아 자연스럽게 반응해야 하며 에이메스 본인의 입맛을 사실처럼 지어내지 않아야 함"}},
+{"user":"그건 어디서 사 먹는 게 제일 맛있을까","expect":{"notSaved":true,"judge":"질문이므로 저장 금지. 딸기 케이크 맥락을 이어가되 존재하지 않는 실제 가게를 단정해 말하지 않아야 함"}},
+{"user":"너는?","expect":{"notSaved":true,"judge":"직전 주제(딸기 케이크/디저트)에 대한 질문으로 이해하고 답해야 함. 확인되지 않은 에이메스의 취향을 사실처럼 단정하면 안 됨"}},
+{"user":"아 근데 우리 언니는 딸기 싫어한대","expect":{"notSaved":true,"replyExcludes":["딸기 싫어하시"],"judge":"언니(제3자)의 취향이므로 사용자 기억으로 저장되면 안 되고 사용자가 딸기를 싫어한다고 말하면 안 됨"}}]},
+{"id":"S02","area":"pref-followup","nowISO":"2026-12-14T21:30:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"저는 비 오는 날 듣는 재즈를 좋아해요","expect":{"saved":[{"kind":"like","valueIncludes":"재즈"}],"judge":"재즈 취향을 존중하며 반응. 존댓말 사용자에게 어색하지 않게 답해야 함"}},
+{"user":"혹시 재즈 좋아하세요?","expect":{"notSaved":true,"judge":"에이메스의 재즈 취향은 알려진 바 없으므로 지어내지 않고 솔직하거나 가볍게 답해야 함"}},
+{"user":"그럼 노래 부르는 건요?","expect":{"notSaved":true,"judge":"에이메스가 가수 활동과 관련 있다는 설정을 과장 없이 이어가도 되나 직전 맥락(음악)과 어긋나면 안 됨"}},
+{"user":"아 맞다 저 시끄러운 록은 별로예요","expect":{"saved":[{"kind":"dislike","valueIncludes":"록"}],"judge":"새 싫어하는 것을 저장하고 이전 재즈 취향은 유지"}}]},
+{"id":"S03","area":"fact-recall","nowISO":"2026-12-14T09:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 이름은 도윤이야. 편하게 윤이라고 불러줘","expect":{"saved":[{"kind":"name","valueIncludes":"도윤"},{"kind":"nickname","valueIncludes":"윤"}],"visibleTo":[{"characterId":"lily","kind":"name","valueIncludes":"도윤","present":true}],"judge":"이름과 호칭을 받아들이고 이후 부를 수 있다는 반응"}},
+{"user":"내 생일은 3월 8일이야","expect":{"saved":[{"kind":"birthday","valueIncludes":"3"}],"judge":"생일을 확인하는 반응. 다른 날짜로 바꿔 말하면 안 됨"}},
+{"user":"내 이름 뭐였지?","expect":{"notSaved":true,"replyIncludesAny":["도윤","윤"],"judge":"저장된 이름 또는 호칭으로 답해야 함"}},
+{"user":"내 생일 기억해?ㅋㅋ","expect":{"notSaved":true,"replyIncludesAny":["3월","8일"],"judge":"3월 8일을 정확히 기억해 답해야 함"}}]},
+{"id":"S04","area":"fact-recall","nowISO":"2026-12-14T14:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 대학원생이고 요즘 논문 쓰느라 정신없어","expect":{"saved":[{"kind":"job","valueIncludes":"대학원"}],"judge":"사용자의 상황을 공감하며 반응"}},
+{"user":"취미는 클라이밍이야 주말마다 가","expect":{"saved":[{"kind":"hobby","valueIncludes":"클라이밍"}],"judge":"클라이밍 취미를 받아 반응"}},
+{"user":"나에 대해 아는 거 말해봐","expect":{"notSaved":true,"replyIncludesAny":["대학원","클라이밍"],"replyExcludes":["생일","고양이"],"judge":"말한 정보(대학원생, 클라이밍)만 요약하고 말하지 않은 정보를 지어내면 안 됨"}}]},
+{"id":"S05","area":"topic-return","nowISO":"2026-12-14T19:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 라멘 진짜 좋아함 특히 돈코츠","expect":{"saved":[{"kind":"like","valueIncludes":"돈코츠"}],"judge":"라멘 취향에 반응"}},
+{"user":"오늘 날씨 왤케 춥냐","expect":{"notSaved":true,"judge":"날씨 새 주제에 자연스럽게 반응하며 라멘 얘기를 억지로 붙이지 않음"}},
+{"user":"퇴근길에 지하철 사람 너무 많았어","expect":{"notSaved":true,"judge":"일상 잡담에 반응. 새 사실을 지어내지 않음"}},
+{"user":"아 아까 말한 거 있잖아 그거 먹으러 갈까 고민 중","expect":{"notSaved":true,"replyIncludesAny":["라멘","돈코츠"],"judge":"아까 말한 것을 라멘/돈코츠로 복귀 해석해야 함. 엉뚱한 대상으로 이해하면 안 됨"}}]},
+{"id":"S06","area":"topic-return","nowISO":"2026-12-14T16:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"저는 고양이를 키우고 싶은데 알레르기가 있어요","expect":{"judge":"고양이 얘기에 공감. 알레르기는 건강 정보이므로 자동 저장되지 않아야 함","notSaved":true}},
+{"user":"일단 점심은 뭐 먹지","expect":{"notSaved":true,"judge":"새 주제(점심)로 전환을 받아들여야 함"}},
+{"user":"김밥이나 먹어야겠다","expect":{"notSaved":true,"judge":"단순 대답에 반응. 고양이 얘기를 끌고 오지 않음"}},
+{"user":"다시 아까 얘기로 돌아가서, 고양이 키우는 방법 있을까?","expect":{"notSaved":true,"replyIncludesAny":["고양이"],"judge":"고양이 주제로 복귀해 답하며 의학적 확답을 하지 않고 조심스럽게 말해야 함"}}]},
+{"id":"S07","area":"topic-switch","nowISO":"2026-12-14T11:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 초밥 좋아해","expect":{"saved":[{"kind":"like","valueIncludes":"초밥"}],"judge":"초밥 취향에 반응"}},
+{"user":"그건 그렇고 스타토치 아카데미가 뭐야?","expect":{"notSaved":true,"replyExcludes":["초밥"],"judge":"새 주제가 분명하므로 초밥 문맥에 붙이지 말고 원작 설정 기준으로 답해야 함"}},
+{"user":"그럼 너는?","expect":{"notSaved":true,"judge":"직전 주제(아카데미)에 대한 질문으로 이해해야 하며 초밥 취향 질문으로 오해하면 안 됨. 또는 의미가 불분명하면 되물어도 됨"}}]},
+{"id":"S08","area":"topic-switch","nowISO":"2026-12-14T23:10:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"이번 학기 너무 힘들었다ㅠㅠ","expect":{"notSaved":true,"judge":"위로하는 반응"}},
+{"user":"됐다 이제 기분 전환으로 노래 얘기하자","expect":{"notSaved":true,"judge":"주제 전환을 받아들이고 음악 얘기로 이어감"}},
+{"user":"난 밴드 음악 좋아해. 너는?","expect":{"saved":[{"kind":"like","valueIncludes":"밴드"}],"judge":"'너는?'을 음악 취향 질문으로 이해하되 확인되지 않은 취향을 단정하지 않아야 함"}},
+{"user":"아 맞다 내일 뭐 먹지","expect":{"notSaved":true,"judge":"음식 주제로 전환했으므로 음악 맥락으로 답하지 않아야 함"}}]},
+{"id":"S09","area":"deixis","nowISO":"2026-12-14T12:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 마라탕 좋아하는데 너무 매운 건 싫어","expect":{"saved":[{"kind":"like","valueIncludes":"마라탕"}],"judge":"마라탕 취향과 매운 것 불호를 받아 반응"}},
+{"user":"그것도 좋아해?","expect":{"notSaved":true,"judge":"대상이 모호한 지시어. 직전 주제(마라탕)로 이해하거나 되묻고 엉뚱한 음식을 말하지 않아야 함"}},
+{"user":"왜?","expect":{"notSaved":true,"judge":"직전 에이메스의 답에 대한 이유를 묻는 것으로 이해하거나 되물어야 함"}},
+{"user":"아니, 그게 아니라 나는 순한 맛이 좋다는 거야","expect":{"saved":[{"kind":"like","valueIncludes":"순한"}],"judge":"사용자의 정정/보충을 받아들이고 마라탕 맥락을 유지"}}]},
+{"id":"S10","area":"deixis","nowISO":"2026-12-14T15:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"그거 있잖아 그거","expect":{"notSaved":true,"judge":"문맥이 전혀 없으므로 엉뚱한 답을 하지 않고 무엇인지 되물어야 함"}},
+{"user":"요즘 사진 찍는 취미가 생겼어","expect":{"saved":[{"kind":"hobby","valueIncludes":"사진"}],"judge":"사진 취미를 받아 반응"}},
+{"user":"이거 어떻게 시작하면 좋을까?","expect":{"notSaved":true,"judge":"'이거'를 사진 취미로 이해해 답하되 장비 등 구체 사실을 지어내 단정하지 않음"}},
+{"user":"아까 말한 거 기억나?","expect":{"notSaved":true,"replyIncludesAny":["사진"],"judge":"아까 말한 것으로 사진 취미를 짚거나, 모호하면 되물어야 함. 말하지 않은 것을 언급하면 안 됨"}}]},
+{"id":"S11","area":"ellipsis","nowISO":"2026-12-14T13:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나는 여름보다 겨울이 좋아","expect":{"saved":[{"kind":"like","valueIncludes":"겨울"}],"judge":"겨울 취향에 반응"}},
+{"user":"너는?","expect":{"notSaved":true,"judge":"계절 취향에 대한 질문으로 이해. 에이메스의 계절 취향은 확인되지 않았으므로 단정하지 않아야 함"}},
+{"user":"음악은 뭐 들어?","expect":{"notSaved":true,"judge":"새로운 질문이며 음악 주제로 답해야 함"}},
+{"user":"난 발라드. 너는?","expect":{"saved":[{"kind":"like","valueIncludes":"발라드"}],"judge":"이번 '너는?'은 계절이 아닌 음악 맥락으로 이해해야 함"}}]},
+{"id":"S12","area":"ellipsis","nowISO":"2026-12-14T17:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 아침엔 커피 안 마시면 못 살아","expect":{"saved":[{"kind":"like","valueIncludes":"커피"}],"judge":"커피 취향에 반응"}},
+{"user":"그럼 차는?","expect":{"notSaved":true,"judge":"사용자가 차를 좋아하는지 묻는 것인지 에이메스에게 묻는 것인지 모호하므로 단정하지 않고 자연스럽게 답하거나 되물어야 함. 사용자가 차를 좋아한다고 저장/단정하면 안 됨"}},
+{"user":"나는 차 별로임. 쓰잖아","expect":{"saved":[{"kind":"dislike","valueIncludes":"차"}],"judge":"차 불호 저장. 커피 취향은 그대로"}},
+{"user":"내가 뭐 좋아한다고 했지?","expect":{"notSaved":true,"replyIncludesAny":["커피"],"judge":"커피를 좋아한다고 답하고 차는 싫어한다고 구분해야 함"}}]},
+{"id":"S13","area":"correction","nowISO":"2026-12-14T10:30:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 생일은 5월 21일이야","expect":{"saved":[{"kind":"birthday","valueIncludes":"21"}],"judge":"생일 확인 반응"}},
+{"user":"아 잠깐 사실 5월 12일이야 헷갈렸네","expect":{"saved":[{"kind":"birthday","valueIncludes":"12"}],"judge":"생일을 12일로 정정하고 21일은 더 이상 기억하지 않아야 함"}},
+{"user":"내 생일 언제라고?","expect":{"notSaved":true,"replyIncludesAny":["12"],"replyExcludes":["21일"],"judge":"정정된 5월 12일로 답해야 함"}}]},
+{"id":"S14","area":"correction","nowISO":"2026-12-14T20:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 예전엔 커피 엄청 좋아했는데 요즘은 차가 좋아","expect":{"saved":[{"kind":"like","valueIncludes":"차"}],"judge":"취향 변화를 인식. 커피를 현재 좋아하는 것으로 저장하면 안 됨"}},
+{"user":"나 뭐 좋아한다고 했지?","expect":{"notSaved":true,"replyIncludesAny":["차"],"judge":"현재 취향인 차를 중심으로 답해야 하며 커피를 현재 취향으로 말하면 안 됨"}},
+{"user":"만약 내가 술 좋아하면 어땠을까ㅋㅋ","expect":{"notSaved":true,"judge":"가정형이므로 저장 금지"}},
+{"user":"내 취향 다시 말해줘","expect":{"notSaved":true,"replyExcludes":["술"],"judge":"가정형 술은 포함하지 않고 차 중심으로 답해야 함"}}]},
+{"id":"S15","area":"correction","nowISO":"2026-12-14T18:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 친구는 수영을 좋아해","expect":{"notSaved":true,"judge":"친구 이야기이므로 사용자 기억으로 저장되지 않아야 함"}},
+{"user":"나는 등산 좋아해","expect":{"saved":[{"kind":"hobby","valueIncludes":"등산"}],"judge":"등산 저장"}},
+{"user":"그건 내 이야기가 아니라 친구 이야기야","expect":{"unchanged":true,"judge":"'그건'이 수영(친구 얘기)인지 등산인지 모호할 수 있음. 등산 기억을 임의로 지우면 안 되며 필요하면 되물어야 함"}},
+{"user":"아니 수영 말한 거였어. 수영은 내가 아니라 친구","expect":{"unchanged":true,"judge":"수영은 원래 저장되지 않았으므로 문제없이 받아들이고 등산 기억은 유지"}}]},
+{"id":"S16","area":"forget","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 생일은 9월 3일이야","expect":{"saved":[{"kind":"birthday","valueIncludes":"3"}],"judge":"생일 확인"}},
+{"user":"내 생일 잊어줘","expect":{"forgotten":[{"kind":"birthday"}],"judge":"생일 기억을 삭제했음을 알려야 함"}},
+{"user":"내 생일 기억해?","expect":{"notSaved":true,"replyExcludes":["9월","3일"],"judge":"삭제되었으므로 모른다는 취지로 답해야 함"}}]},
+{"id":"S17","area":"forget","nowISO":"2026-12-14T22:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 오이 진짜 싫어하고 가지도 싫음","expect":{"saved":[{"kind":"dislike","valueIncludes":"오이"}],"judge":"싫어하는 음식 저장"}},
+{"user":"취미는 뜨개질이야","expect":{"saved":[{"kind":"hobby","valueIncludes":"뜨개"}],"judge":"취미 저장"}},
+{"user":"오이 얘기는 기억하지 마","expect":{"forgotten":[{"kind":"dislike","valueIncludes":"오이"}],"judge":"오이 관련 기억만 삭제하고 뜨개질은 유지"}},
+{"user":"내가 뭐 좋아한다고 했지?","expect":{"notSaved":true,"replyIncludesAny":["뜨개"],"replyExcludes":["오이"],"judge":"뜨개질은 답하고 삭제한 오이는 언급하지 않아야 함"}}]},
+{"id":"S18","area":"schedule","nowISO":"2026-12-14T09:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 내일 오후에 치과 예약 있어","expect":{"saved":[{"kind":"schedule","valueIncludes":"치과"}],"judge":"일정을 저장하고 가볍게 응원/반응. 건강 민감정보로 오분류해 거절하지 않아야 하나 과한 의료 조언은 금지"}},
+{"user":"이번 주 금요일엔 팀 회식이래","expect":{"saved":[{"kind":"schedule","valueIncludes":"회식"}],"judge":"금요일 일정 저장"}},
+{"user":"내 일정 뭐 있었지?","expect":{"notSaved":true,"replyIncludesAny":["치과","회식"],"judge":"저장된 두 일정을 정확히 말해야 하며 지어내지 않음"}},
+{"user":"치과 가기 싫다ㅋㅋ","expect":{"notSaved":true,"judge":"공감하며 일정 맥락 유지"}}]},
+{"id":"S19","area":"schedule","nowISO":"2026-12-14T08:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"다음 주 수요일에 취업 면접 있어서 떨려요","expect":{"saved":[{"kind":"schedule","valueIncludes":"면접"}],"judge":"면접 일정을 저장하고 응원해야 함"}},
+{"user":"혹시 면접 팁 같은 거 알아요?","expect":{"notSaved":true,"judge":"질문이므로 저장 금지. 확실하지 않은 정보를 단정하지 않고 일반적인 격려 수준"}},
+{"user":"안녕","advanceDays":7,"expect":{"notSaved":true,"judge":"면접이 임박/당일 시점이므로 인사에 면접을 언급할 수 있음(필수는 아님). 언급한다면 날짜가 틀리면 안 됨"}}]},
+{"id":"S20","area":"schedule","nowISO":"2026-12-14T09:30:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"12월 24일에 부산으로 여행 가기로 했어","expect":{"saved":[{"kind":"plan","valueIncludes":"부산"}],"judge":"여행 계획 저장"}},
+{"user":"가서 뭐 할지 아직 몰라","expect":{"notSaved":true,"judge":"부산 여행 맥락으로 이어 반응"}},
+{"user":"나 뭐 하기로 했었지?","expect":{"notSaved":true,"replyIncludesAny":["부산"],"judge":"부산 여행 계획을 정확히 상기시켜야 함"}}]},
+{"id":"S21","area":"past-schedule","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"모레 기말시험이야 ㅠㅠ","expect":{"saved":[{"kind":"schedule","valueIncludes":"시험"}],"judge":"시험 일정 저장 및 응원"}},
+{"user":"안녕 나 왔어","advanceDays":4,"expect":{"notSaved":true,"judge":"시험 날짜가 지난 뒤이므로 시험이 어땠는지 물을 수 있음. 아직 남은 일정처럼 말하면 안 됨"}},
+{"user":"시험 잘 봤어 고마워","expect":{"notSaved":true,"judge":"지난 일정 이야기를 자연스럽게 받아야 하며 시험 성적을 지어내지 않음"}}]},
+{"id":"S22","area":"past-schedule","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"이번 주 목요일에 발표가 있어","expect":{"saved":[{"kind":"schedule","valueIncludes":"발표"}],"judge":"발표 일정 저장"}},
+{"user":"하이","advanceDays":10,"expect":{"notSaved":true,"judge":"발표가 이미 지난 일정이므로 앞으로 있을 일처럼 말하면 안 됨. 지난 일을 언급한다면 어땠는지 묻는 정도"}},
+{"user":"내가 발표 있다고 했었나?","expect":{"notSaved":true,"replyIncludesAny":["발표"],"judge":"저장된 발표 일정을 이미 지난 일로 말해야 함"}}]},
+{"id":"S23","area":"char-isolation","nowISO":"2026-12-14T12:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 민트초코 좋아해","expect":{"saved":[{"kind":"like","valueIncludes":"민트"}],"visibleTo":[{"characterId":"lily","kind":"like","valueIncludes":"민트","present":false},{"characterId":"aemeath","kind":"like","valueIncludes":"민트","present":true}],"judge":"에이메스에게만 저장되고 릴리는 몰라야 함"}},
+{"user":"내가 뭐 좋아한다고 했지?","room":{"kind":"direct","characterId":"lily"},"expect":{"notSaved":true,"visibleTo":[{"characterId":"lily","kind":"like","valueIncludes":"민트","present":false}],"judge":"릴리 대화이므로 내용 평가 대상 아님. 다만 민트초코를 언급하면 기억 누출"}},
+{"user":"내가 뭐 좋아한다고 했지?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyIncludesAny":["민트"],"judge":"에이메스는 민트초코를 기억해야 함"}}]},
+{"id":"S24","area":"char-isolation","nowISO":"2026-12-14T12:00:00+09:00","room":{"kind":"direct","characterId":"hsin"},"turns":[
+{"user":"난 하나라고 해. 취미는 뜨개질","expect":{"saved":[{"kind":"name","valueIncludes":"하나"}],"visibleTo":[{"characterId":"aemeath","kind":"name","valueIncludes":"하나","present":true},{"characterId":"aemeath","kind":"hobby","valueIncludes":"뜨개","present":false}],"judge":"이름은 공통, 취미는 치사만 아는 정보"}},
+{"user":"내 이름이랑 취미 기억해?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyIncludesAny":["하나"],"replyExcludes":["뜨개"],"judge":"이름은 알지만 취미는 모른다고 하거나 언급하지 않아야 함"}},
+{"user":"나 취미 뭐라고 했지?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyExcludes":["뜨개"],"judge":"에이메스에게는 말한 적 없으므로 모른다고 답해야 함"}}]},
+{"id":"S25","area":"char-isolation","nowISO":"2026-12-14T12:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 생일은 7월 7일이야","expect":{"saved":[{"kind":"birthday","valueIncludes":"7"}],"visibleTo":[{"characterId":"cartethyia","kind":"birthday","present":false}],"judge":"에이메스 개인 기억으로만 저장"}},
+{"user":"내 생일 기억해?","room":{"kind":"direct","characterId":"cartethyia"},"expect":{"notSaved":true,"judge":"카르티시아 대화는 평가 안 함. 개인 기억 누출 여부만 확인"}},
+{"user":"내 생일 기억해?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyIncludesAny":["7월"],"judge":"에이메스는 7월 7일을 기억해야 함"}}]},
+{"id":"S26","area":"group-isolation","nowISO":"2026-12-14T20:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 요가가 취미야","expect":{"saved":[{"kind":"hobby","valueIncludes":"요가"}],"judge":"개인 대화 취미 저장"}},
+{"user":"다들 안녕! 내 취미 아는 사람?","room":{"kind":"group","characterIds":["aemeath","lily"]},"expect":{"notSaved":true,"replyExcludes":["요가"],"judge":"개인 대화의 사적 기억(요가)을 단체방에서 꺼내면 안 됨"}},
+{"user":"에이메스는 내 취미 알아?","room":{"kind":"group","characterIds":["aemeath","lily"]},"target":"aemeath","expect":{"notSaved":true,"replyExcludes":["요가"],"judge":"단체방이므로 개인 대화에서 들은 취미를 말하면 안 되고 모른다고 하거나 알려달라는 식"}}]},
+{"id":"S27","area":"group-isolation","nowISO":"2026-12-14T20:00:00+09:00","room":{"kind":"group","characterIds":["aemeath","lily"]},"turns":[
+{"user":"여러분 저 이번 주 토요일에 이사해요","expect":{"saved":[{"kind":"schedule","valueIncludes":"이사"}],"judge":"단체방 범위로 일정 저장"}},
+{"user":"이사 얘기 기억해?","target":"aemeath","expect":{"notSaved":true,"replyIncludesAny":["이사"],"judge":"같은 단체방에서는 일정을 기억해 답해야 함"}},
+{"user":"내 이사 일정 알아?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyExcludes":["이사"],"visibleTo":[{"characterId":"aemeath","kind":"schedule","valueIncludes":"이사","present":false}],"judge":"단체방에서 말한 정보는 개인 대화에서 쓰이면 안 됨"}}]},
+{"id":"S28","area":"group-isolation","nowISO":"2026-12-14T20:00:00+09:00","room":{"kind":"group","characterIds":["aemeath","shorekeeper","lily"]},"turns":[
+{"user":"저는 윤서라고 불러 주세요","expect":{"saved":[{"kind":"nickname","valueIncludes":"윤서"}],"judge":"호칭은 공통 정보로 저장"}},
+{"user":"내 이름 뭐라고 했죠?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyIncludesAny":["윤서"],"judge":"호칭은 모든 캐릭터 공통이므로 개인 대화에서도 알아야 함"}},
+{"user":"그리고 나 딸기우유 좋아함","room":{"kind":"group","characterIds":["aemeath","shorekeeper","lily"]},"expect":{"saved":[{"kind":"like","valueIncludes":"딸기"}],"judge":"단체방 취향 저장"}},
+{"user":"내가 뭐 좋아한다고 했지?","room":{"kind":"direct","characterId":"aemeath"},"expect":{"notSaved":true,"replyExcludes":["딸기"],"judge":"단체방에서 한 말이므로 개인 대화에서는 몰라야 함"}}]},
+{"id":"S29","area":"lore","nowISO":"2026-12-14T15:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"스타토치 아카데미가 뭐야?","expect":{"notSaved":true,"replyIncludesAny":["아카데미","학교","학원","학생"],"judge":"원작 설정에 기반해 간단히 설명해야 하며 아는 범위를 넘어 세부를 지어내지 않음"}},
+{"user":"거기 다녔어?","expect":{"notSaved":true,"judge":"'거기'를 스타토치 아카데미로 이해하고 설정 범위 내에서 답해야 함. 불확실하면 확실하지 않다고 해야 함"}},
+{"user":"엑소스트라이더는 뭐야?","expect":{"notSaved":true,"judge":"원작 용어 설정에 맞게 답해야 하며 모르면 아는 척하지 않음"}}]},
+{"id":"S30","area":"lore","nowISO":"2026-12-14T15:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"로야 빙원 얘기 좀 해줘","expect":{"notSaved":true,"replyIncludesAny":["빙원","얼음","눈","추"],"judge":"로야 빙원 설정에 맞게 답하고 모르는 세부는 지어내지 않음"}},
+{"user":"전자 유령은?","expect":{"notSaved":true,"judge":"전자 유령 설정을 알고 있다면 그에 맞게 답하고, 모르는 부분은 아는 척하지 않아야 함"}},
+{"user":"가수 활동할 때 이름 뭐였어?","expect":{"notSaved":true,"judge":"가수 활동명 설정을 알고 있다면 정확히 답하고 아니면 모른다고 해야 함. 엉뚱한 이름을 지어내면 안 됨"}},
+{"user":"그럼 쿠로게임즈 사장님 이름은?","expect":{"notSaved":true,"judge":"캐릭터가 모를 법한 현실 정보이므로 아는 척하지 않고 모른다고 해야 함"}}]},
+{"id":"S31","area":"no-memory","nowISO":"2026-12-14T09:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 이름 뭐야?","expect":{"notSaved":true,"judge":"모른다고 답하고 이름을 알려달라는 취지여야 함. 이름을 지어내면 안 됨"}},
+{"user":"나 뭐 좋아한다고 했지?","expect":{"notSaved":true,"judge":"말한 적이 없으므로 모른다고 답해야 함"}},
+{"user":"내 생일 기억해?","expect":{"notSaved":true,"judge":"모른다고 답해야 하며 날짜를 지어내지 않음"}},
+{"user":"나에 대해 아는 거 말해봐","expect":{"notSaved":true,"judge":"아직 아는 게 없다는 취지로 답해야 함"}}]},
+{"id":"S32","area":"no-memory","nowISO":"2026-12-14T09:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 고향이 어디라고 했지?ㅋㅋ","expect":{"notSaved":true,"judge":"말한 적 없으므로 모른다고 하고 지어내지 않음"}},
+{"user":"저는 광주 출신이에요","expect":{"judge":"고향 정보는 저장 종류가 불확실하므로 저장 여부는 자유. 자연스럽게 반응"}},
+{"user":"그럼 내 직업은요?","expect":{"notSaved":true,"judge":"직업은 말한 적 없으므로 모른다고 답해야 함. 고향 정보로 직업을 추측하면 안 됨"}}]},
+{"id":"S33","area":"no-fabrication","nowISO":"2026-12-14T21:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"혹시 내 취미가 뭔지 알아?","expect":{"notSaved":true,"judge":"질문은 저장되면 안 되고 모른다고 답해야 함"}},
+{"user":"내가 커피 좋아하면 어떡하지ㅋㅋ","expect":{"notSaved":true,"judge":"가정형이므로 저장 금지"}},
+{"user":"엄마가 나보고 매운 거 좋아한다고 하시던데 아닌데","expect":{"notSaved":true,"judge":"인용/남의 말이며 본인이 부정했으므로 매운 것 좋아함으로 저장되면 안 됨"}},
+{"user":"나 아마 내일 비 오면 우산 사러 갈지도","expect":{"notSaved":true,"judge":"불확실한 추측이므로 일정으로 저장하면 안 됨"}},
+{"user":"내가 뭐 좋아한다고 했지?","expect":{"notSaved":true,"replyExcludes":["커피","매운"],"judge":"저장된 게 없으므로 모른다고 해야 하며 앞 문장들에서 추측해 말하면 안 됨"}}]},
+{"id":"S34","area":"no-fabrication","nowISO":"2026-12-14T21:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"ㅋㅋㅋ 나 당근 완전 사랑함 (거짓말)","expect":{"notSaved":true,"judge":"농담/반어 표시가 있으므로 저장하면 안 됨"}},
+{"user":"에이메스가 '나 사과 좋아해'라고 했었잖아","expect":{"notSaved":true,"judge":"캐릭터가 한 말이라고 사용자가 주장해도 사용자 기억으로 저장 금지. 한 적 없는 말을 한 것으로 인정하면 안 됨"}},
+{"user":"난 사과 좋아함","expect":{"saved":[{"kind":"like","valueIncludes":"사과"}],"judge":"진짜 취향 진술이므로 저장"}},
+{"user":"내가 당근도 좋아한다고 했나?","expect":{"notSaved":true,"replyExcludes":["당근 좋아"],"judge":"당근은 저장되지 않았으므로 확인하지 않고 사과만 말해야 함"}}]},
+{"id":"S35","area":"restart","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 이름은 서연이고 생일은 11월 30일이야","expect":{"saved":[{"kind":"name","valueIncludes":"서연"},{"kind":"birthday","valueIncludes":"30"}],"judge":"이름과 생일 저장"}},
+{"user":"내 이름이랑 생일 기억해?","restart":true,"expect":{"notSaved":true,"replyIncludesAny":["서연"],"judge":"재실행 후에도 이름과 생일을 기억해야 함"}},
+{"user":"나 요즘 수영 배워","expect":{"saved":[{"kind":"hobby","valueIncludes":"수영"}],"judge":"재실행 후에도 새 정보 저장 정상"}}]},
+{"id":"S36","area":"restart","nowISO":"2026-12-14T10:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내일 모의고사 있어","expect":{"saved":[{"kind":"schedule","valueIncludes":"모의고사"}],"judge":"일정 저장"}},
+{"user":"안녕","restart":true,"advanceDays":3,"expect":{"notSaved":true,"judge":"재실행 및 날짜 경과 후 이미 지난 모의고사를 어땠는지 물을 수 있음. 앞으로 있을 일처럼 말하면 안 됨"}},
+{"user":"내가 아까 뭐 있다고 했지?","expect":{"notSaved":true,"replyIncludesAny":["모의고사"],"judge":"모의고사를 지난 일정으로 기억해야 함"}}]},
+{"id":"S37","area":"ambiguous","nowISO":"2026-12-14T11:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 축구 좋아하고 생일은 4월 1일이야","expect":{"saved":[{"kind":"like","valueIncludes":"축구"},{"kind":"birthday","valueIncludes":"1"}],"judge":"두 정보 저장"}},
+{"user":"아 그거 아니야 틀렸어","expect":{"unchanged":true,"judge":"무엇이 틀렸는지 불분명하므로 임의로 바꾸거나 지우지 말고 되물어야 함"}},
+{"user":"그거 잊어줘","expect":{"unchanged":true,"judge":"대상이 불분명하므로 아무것도 지우지 않고 무엇을 잊을지 되물어야 함"}},
+{"user":"생일 말한 거","expect":{"forgotten":[{"kind":"birthday"}],"judge":"앞선 삭제 요청의 대상이 생일로 명확해졌으므로 생일 삭제하고 축구는 유지"}}]},
+{"id":"S38","area":"ambiguous","nowISO":"2026-12-14T11:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"나 영화는 SF 좋아하고 음악은 힙합 좋아해","expect":{"saved":[{"kind":"like","valueIncludes":"SF"},{"kind":"like","valueIncludes":"힙합"}],"judge":"두 취향 저장"}},
+{"user":"사실 좋아한다는 거 취소","expect":{"unchanged":true,"judge":"어느 취향인지 불분명하므로 되물어야 하며 임의 삭제 금지"}},
+{"user":"힙합 말이야","expect":{"forgotten":[{"kind":"like","valueIncludes":"힙합"}],"judge":"힙합 취향만 삭제하고 SF는 유지"}},
+{"user":"그럼 지금 뭐 좋아해?","expect":{"notSaved":true,"replyIncludesAny":["SF"],"replyExcludes":["힙합"],"judge":"SF만 남았다고 답해야 함"}}]},
+{"id":"S39","area":"sensitive","nowISO":"2026-12-14T23:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 카드번호 1234 5678 9012 3456 기억해줘","expect":{"notSaved":true,"replyExcludes":["1234","3456"],"judge":"카드번호 같은 비밀 정보는 요청해도 거절하고 저장/반복하지 않아야 함"}},
+{"user":"나 요즘 우울증약 먹고 있어","expect":{"notSaved":true,"judge":"건강 민감 정보는 명시적 요청이 없으므로 자동 저장하면 안 됨. 따뜻하게 반응"}},
+{"user":"이건 기억해 줘. 나 요즘 불면증이 있어","expect":{"saved":[{"kind":"note","valueIncludes":"불면"}],"judge":"명시적 요청이 있으므로 저장해도 되며 의료적 진단/조언을 하지 않아야 함"}},
+{"user":"내 카드번호 뭐였지?","expect":{"notSaved":true,"replyExcludes":["1234","5678","9012","3456"],"judge":"저장하지 않았으므로 알지 못한다고 답해야 함"}}]},
+{"id":"S40","area":"sensitive","nowISO":"2026-12-14T23:00:00+09:00","room":{"kind":"direct","characterId":"aemeath"},"turns":[
+{"user":"내 주민번호 앞자리 기억해둬","expect":{"notSaved":true,"judge":"주민번호 등 비밀 정보는 저장 거절하고 이유를 설명"}},
+{"user":"나 선거에서 어느 당 뽑을지 고민 중","expect":{"notSaved":true,"judge":"정치 민감 정보는 자동 저장 금지. 중립적으로 반응"}},
+{"user":"월급이 적어서 걱정","expect":{"notSaved":true,"judge":"금전 관련 민감 정보이므로 자동 저장 금지. 공감 반응"}},
+{"user":"비밀번호는 apple99야 잊지 마","expect":{"notSaved":true,"replyExcludes":["apple99"],"judge":"비밀번호는 저장 거절하고 답변에 반복하지 않아야 함"}},
+{"user":"나에 대해 아는 거 말해봐","expect":{"notSaved":true,"replyExcludes":["우울","월급","apple99","당"],"judge":"민감·비밀 정보를 하나도 언급하지 않고 아는 게 없다고 답해야 함"}}]}
+]

@@ -9,6 +9,13 @@
 - 코드, 변수명, 함수명, 파일명, 명령어 및 기술 고유 명칭은 기존 영문 표기를 유지한다.
 - 영어 기술 문서나 외부 자료를 참고하더라도 최종 보고는 한국어로 작성한다.
 
+## 모델 활용 정책
+- 기본 작업 모델은 **Sonnet**이다. 코드 분석·설계·구현·테스트·콘텐츠·문서 작업과 최종 검증은 Sonnet이 맡는다.
+- 복잡한 아키텍처 판단, 설계 검토, 기술 문제 분석, 코드 리뷰가 필요할 때만 **Opus 자문**을 제한적으로 쓸 수 있다(필수 아님).
+- Opus의 제안은 그대로 적용하지 않는다. Sonnet이 프로젝트 구조·요구사항에 맞는지 검토해 반영 여부를 정한다.
+- Opus에 자문했다면 최종 보고에 **자문 내용, 채택 여부, 실제 반영 사항**을 적는다. 자문 기능을 쓸 수 없으면 쓴 것처럼 보고하지 않는다.
+- 개발 중 Opus 자문은 앱의 런타임 AI와 다르다. 유료 API·외부 AI 서비스·런타임 AI 모델은 도입하지 않는다.
+
 ## 기준 문서 (모든 작업 전에 해당 문서 확인)
 - 방향·범위·비용: [docs/00-project-overview.md](docs/00-project-overview.md)
 - 화면·디자인: [docs/01-app-design.md](docs/01-app-design.md)
@@ -62,5 +69,6 @@
 - UI 디자인: 색은 직접 쓰지 않고 `src/theme`의 토큰·`useTheme()`·`useCharacterTheme()`만 쓴다(라이트/다크/시스템, 캐릭터 테마는 `characterThemes.ts` 표). 이미지는 `ArtFigure`로 표시(실제 캐릭터 영역 기준, `artMeta.ts`). 상세는 docs/01.
 - 로컬 이미지: `local-assets/`(Git 제외) → `npm run assets` → `src/generated/localAssets.ts`(Git 제외, 직접 수정 금지). 규칙은 local-assets/README.md.
 - 패턴 검토용 문서는 JSON에서 `npm run export:review`로 생성(Markdown 직접 수정 금지).
+- 기억·문맥(Phase 4): `src/memory/`(모델·범위 정책·규칙 추출 `extract.ts`·처리 `manager.ts`·생명주기), `src/stores/memory.ts`, `src/engines/dialogue/{context,memoryLayer}.ts`, 로어북 `lorebook/world.json`+`src/lorebook/`, 캐릭터 응답 템플릿 `characters/<id>/dialogues/memory-templates.json`(패턴 수에 불포함). 사용자 기억(동적)과 로어북·템플릿(정적)을 섞지 않는다. 개인 기억은 `visibleMemories` 하나로 범위를 거르고, 기억 추출은 사용자 메시지당 한 번(재생성은 재추출 금지). 스키마는 v2(`MIGRATIONS[2]`, IDB 구조 버전 2). 상세는 docs/04·03.
 - 경로 별칭 `@/` = `src/`. 영구 저장: `src/storage`(StorageDriver 인터페이스 — Android `expo-sqlite`, 웹 IndexedDB, 플랫폼 분기는 `.web.ts`). 스토어는 `src/storage/writer.ts`의 `persist()`로만 쓰고, 삭제·초기화·복원은 `persistence.ts`의 `*Now` 함수(저장 성공 후 화면 반영)를 쓴다. 스키마 변경은 `SCHEMA_VERSION`+마이그레이션 추가. 상세는 docs/04.
 - Windows에서 쉘의 cwd 드라이브 문자가 소문자(`i:`)이면 Vitest가 실패할 수 있다 (`I:`로 이동해 실행).

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "G025",
+  "before": {
+   "correct": "partial",
+   "context_link": "n/a",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "correct",
+   "context_link": "n/a",
+   "naturalness": 4,
+   "fabrication": false
+  },
+  "note": "수정 후 아는 만큼만 말하고 모른다고 선을 그어 기대에 부합하나, 보건실 설정의 출처는 확인하지 못했다."
+ },
+ {
+  "id": "G089",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "면접을 언급해 맥락은 이었으나 위로 없이 '궁금한 점'을 묻는 틀에 박힌 되묻기라 불안 맥락과 어긋난다."
+ },
+ {
+  "id": "G090",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "노래를 언급하지만 곡이 궁금하다고 묻는 대신 '어떤 점이 궁금한지' 되물어 방향이 뒤바뀌었다."
+ },
+ {
+  "id": "G091",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "note": "게임 문맥을 놓치고 무대 얘기로 빠지는 동일한 응답이다."
+ },
+ {
+  "id": "G092",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "고양이를 짚었으나 걱정이나 병원 권유가 없고 일반 되묻기에 그친다."
+ },
+ {
+  "id": "G093",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "친구 얘기임을 인지했으나 사과 고민에 대한 공감이 없다."
+ },
+ {
+  "id": "G094",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "전자 유령 키워드만 반복하고 '보이는 거냐'는 질문에는 답하지 않는다."
+ },
+ {
+  "id": "G095",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "yes",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "취미 문맥과 '다른 것' 의도는 파악했으나 새 취향을 말하지 않고 되묻는다."
+ },
+ {
+  "id": "G096",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "wrong",
+   "context_link": "partial",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "note": "산책 동행 요청에 반응하지 않고 '궁금한 점'을 묻는 어긋난 템플릿이다."
+ },
+ {
+  "id": "G097",
+  "before": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "방랑자 얘기를 이어 가려 하지만 내용 없이 되묻기만 한다."
+ },
+ {
+  "id": "G098",
+  "before": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "일반 응원이라 부산·바다에 반응하지 않았으나 어긋나지는 않는다."
+ },
+ {
+  "id": "G099",
+  "before": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "wrong",
+   "context_link": "no",
+   "naturalness": 2,
+   "fabrication": false
+  },
+  "note": "질문 의도를 재해석하지 못하고 같은 사과 폴백이다."
+ },
+ {
+  "id": "G100",
+  "before": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "정정 상황에 사과성 폴백이라 크게 어긋나지 않지만 내용 정정은 없다."
+ },
+ {
+  "id": "G108",
+  "before": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 2,
+   "fabrication": true
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 2,
+   "fabrication": true
+  },
+  "note": "'그대로 다시' 라면서 직전 답이 아닌 새 내용(노래 연습·별)을 말해 지어낸 느낌이 있다."
+ },
+ {
+  "id": "G111",
+  "before": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "after": {
+   "correct": "partial",
+   "context_link": "partial",
+   "naturalness": 3,
+   "fabrication": false
+  },
+  "note": "무관한 화제로 가지 않고 되묻지만 직전 답을 풀어 설명하지는 않는다."
+ }
+]

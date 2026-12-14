@@ -1,7 +1,9 @@
 import type { ChatMessage, Conversation, ViewMode } from '@/types';
 import { getActiveCharacter } from '@/features/characters';
+import { parseMemory } from '@/memory/validate';
+import type { Memory } from '@/memory/types';
 import { isValidGroupSize } from '@/features/chat/policy';
-import { EMOTIONS, toStoredConversation, toStoredMessage } from './serialize';
+import { EMOTIONS, toStoredConversation, toStoredMemory, toStoredMessage } from './serialize';
 import { SCHEMA_VERSION, type AppSettingsData, type ProfileData, type Snapshot, type ThemeMode } from './types';
 
 export const BACKUP_FORMAT = 'afterwave-backup';
@@ -17,6 +19,8 @@ export interface BackupFile {
   conversations: Conversation[];
   /** 모든 대화방의 메시지. 대화방 안에서는 배열 순서가 곧 시간순 */
   messages: ChatMessage[];
+  /** v2부터. 사용자 기억만 담고 로어북·캐릭터 설정은 담지 않는다 */
+  memories: Memory[];
 }
 
 /** 캐릭터 이미지·대화 패턴 같은 정적 콘텐츠와 개발 진단(debug)은 포함하지 않는다. */
@@ -29,6 +33,7 @@ export function buildBackup(s: Snapshot, now = new Date()): BackupFile {
     settings: { ...s.settings },
     conversations: s.conversations.map(toStoredConversation),
     messages: s.conversations.flatMap((c) => (s.messages[c.id] ?? []).map(toStoredMessage)),
+    memories: s.memories.map(toStoredMemory),
   };
 }
 
@@ -37,8 +42,11 @@ export const backupFileName = (now = new Date()) => {
   return `afterwave-backup-${now.getFullYear()}${p(now.getMonth() + 1)}${p(now.getDate())}-${p(now.getHours())}${p(now.getMinutes())}.json`;
 };
 
+/** 백업에서 읽은 데이터. memories가 null이면 v1 백업(기억 정보 없음)이라 현재 기억을 유지한다 */
+export type ParsedSnapshot = Omit<Snapshot, 'memories'> & { memories: Memory[] | null };
+
 export type ParseResult =
-  | { ok: true; snapshot: Snapshot; summary: { direct: number; group: number; messages: number; exportedAt: string | null } }
+  | { ok: true; snapshot: ParsedSnapshot; summary: { direct: number; group: number; messages: number; memories: number | null; exportedAt: string | null } }
   | { ok: false; error: string };
 
 const fail = (error: string): ParseResult => ({ ok: false, error });
@@ -62,7 +70,7 @@ export function parseBackup(text: string): ParseResult {
   const ver = raw.schemaVersion;
   if (typeof ver !== 'number' || !Number.isInteger(ver) || ver < 1) return fail('백업 파일의 버전 정보를 읽을 수 없어요.');
   if (ver > SCHEMA_VERSION) return fail(`더 새로운 버전의 앱에서 만든 백업이에요(파일 v${ver}, 이 앱 v${SCHEMA_VERSION}). 앱을 업데이트한 뒤 다시 시도해 주세요.`);
-  // ver < SCHEMA_VERSION 이면 여기서 단계별로 변환한다(현재 v1뿐).
+  // ver < SCHEMA_VERSION 이면 여기서 단계별로 변환한다. v1(Phase 3) 백업은 기억·기억 자동 저장 설정이 없다.
 
   // 프로필
   const p = raw.profile;
@@ -76,11 +84,13 @@ export function parseBackup(text: string): ParseResult {
   if (!(['system', 'light', 'dark'] as const).includes(st.themeMode as ThemeMode)) return fail('설정의 화면 모드 값이 올바르지 않아요.');
   if (st.featuredId !== null && !(typeof st.featuredId === 'string' && getActiveCharacter(st.featuredId))) return fail('설정의 대표 캐릭터가 이 앱에 없는 캐릭터예요.');
   if (typeof st.devDiagnostics !== 'boolean') return fail('설정의 개발자 진단 값이 올바르지 않아요.');
+  if (ver >= 2 ? typeof st.memoryAutoSave !== 'boolean' : st.memoryAutoSave !== undefined && typeof st.memoryAutoSave !== 'boolean') return fail('설정의 기억 자동 저장 값이 올바르지 않아요.');
   const settings: AppSettingsData = {
     defaultMode: st.defaultMode,
     themeMode: st.themeMode as ThemeMode,
     featuredId: st.featuredId,
     devDiagnostics: st.devDiagnostics,
+    memoryAutoSave: st.memoryAutoSave === undefined ? true : (st.memoryAutoSave as boolean),
   };
 
   // 대화방
@@ -149,13 +159,30 @@ export function parseBackup(text: string): ParseResult {
     );
   }
 
+  // 기억(v2). 참조(대화방·원본 메시지·캐릭터)가 끊긴 기억이 하나라도 있으면 백업 전체를 거부한다.
+  let memories: Memory[] | null = null;
+  if (ver >= 2) {
+    if (!Array.isArray(raw.memories)) return fail('기억 목록이 올바르지 않아요.');
+    const refs = { conversationIds: new Set(convById.keys()), messageIds: seen };
+    const ids = new Set<string>();
+    memories = [];
+    for (const [i, rm] of raw.memories.entries()) {
+      const r = parseMemory(rm, refs);
+      if (typeof r === 'string') return fail(`기억 ${i + 1}: ${r}`);
+      if (ids.has(r.id)) return fail(`기억 ${i + 1}: id가 중복돼요.`);
+      ids.add(r.id);
+      memories.push(r);
+    }
+  }
+
   return {
     ok: true,
-    snapshot: { profile, settings, conversations, messages },
+    snapshot: { profile, settings, conversations, messages, memories },
     summary: {
       direct: conversations.filter((c) => c.kind === 'direct').length,
       group: conversations.filter((c) => c.kind === 'group').length,
       messages: raw.messages.length,
+      memories: memories ? memories.length : null,
       exportedAt: typeof raw.exportedAt === 'string' ? raw.exportedAt : null,
     },
   };

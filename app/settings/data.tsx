@@ -82,16 +82,16 @@ export default function Data() {
       setResult({ ok: false, text: `복원하지 않았어요. ${parsed.error} 기존 데이터는 그대로예요.` });
       return;
     }
-    const { direct, group, messages: n } = parsed.summary;
+    const { direct, group, messages: n, memories: mc } = parsed.summary;
     confirmDestructive(
       '백업에서 복원할까요?',
-      `파일: ${picked.name}\n개인 ${direct}개 · 단체 ${group}개 · 메시지 ${n}개\n\n현재 대화와 설정이 이 백업의 내용으로 교체돼요.`,
+      `파일: ${picked.name}\n개인 ${direct}개 · 단체 ${group}개 · 메시지 ${n}개 · ${mc === null ? '기억 정보 없음(현재 기억 유지)' : `기억 ${mc}개`}\n\n현재 대화와 설정이 이 백업의 내용으로 교체돼요.${mc === null ? '' : ' 현재 기억도 백업의 기억으로 바뀌어요.'}`,
       '복원',
       () =>
         void run('', async () => {
           const r = await restoreBackupNow(picked.text);
           if (!r.ok) throw new Error(r.error);
-          return `복원했어요. 개인 ${r.summary.direct}개 · 단체 ${r.summary.group}개 · 메시지 ${r.summary.messages}개`;
+          return `복원했어요. 개인 ${r.summary.direct}개 · 단체 ${r.summary.group}개 · 메시지 ${r.summary.messages}개 · 기억 ${r.summary.memories}개`;
         }),
     );
   };
@@ -112,10 +112,11 @@ export default function Data() {
         <ListRow title="개인 대화방" value={`${stats?.direct ?? '-'}개`} />
         <ListRow title="단체 대화방" value={`${stats?.group ?? '-'}개`} />
         <ListRow title="전체 메시지" value={`${stats?.messages ?? '-'}개`} />
+        <ListRow title="저장된 기억" value={`${stats?.memories ?? '-'}개`} />
         <ListRow title="사용 용량" value={stats?.usedBytes != null ? `${formatBytes(stats.usedBytes)}${stats.quotaBytes ? ` / ${formatBytes(stats.quotaBytes)}` : ''}` : '확인할 수 없어요'} />
       </Section>
 
-      <Section title="백업과 복원" footer="JSON 파일 하나에 프로필·설정·대화방·메시지가 담겨요. 캐릭터 이미지와 대화 패턴은 포함되지 않아요. PC 웹과 Android 사이에서 이 파일을 직접 옮겨 복원할 수 있어요.">
+      <Section title="백업과 복원" footer="JSON 파일 하나에 프로필·설정·대화방·메시지·기억이 담겨요. 캐릭터 이미지, 대화 패턴, 로어북은 포함되지 않아요. 이전 버전(기억이 없는) 백업도 복원할 수 있고, 그 경우 현재 기억은 유지돼요. PC 웹과 Android 사이에서 이 파일을 직접 옮겨 복원할 수 있어요.">
         <ListRow title="백업 파일 만들기" onPress={busy ? undefined : exportBackup} />
         <ListRow title="백업에서 복원" subtitle="현재 데이터를 백업 내용으로 교체해요" onPress={busy ? undefined : () => void importBackup()} />
       </Section>
@@ -124,7 +125,7 @@ export default function Data() {
         <Notice title={result.ok ? '완료' : '오류'}>{result.text}</Notice>
       ) : null}
 
-      <Section title="대화방 삭제" footer="선택한 대화방과 그 메시지만 지워요. 프로필과 설정은 유지돼요.">
+      <Section title="대화방 삭제" footer="선택한 대화방과 그 메시지만 지워요. 그 단체방 안에서만 쓰던 기억은 함께 지워지고, 공통·캐릭터별 기억은 남아요(원본 대화 연결만 끊겨요). 프로필과 설정도 유지돼요.">
         {list.length === 0 ? (
           <Text style={{ color: c.textDim, fontSize: fontSize.body, padding: 16 }}>대화방이 없어요.</Text>
         ) : (
@@ -144,7 +145,7 @@ export default function Data() {
         )}
       </Section>
 
-      <Section title="전체 삭제" footer="모든 대화 기록 삭제는 프로필과 디자인·대화 환경 설정을 유지해요. 전체 데이터 초기화는 프로필과 설정까지 모두 처음 상태로 되돌려요.">
+      <Section title="전체 삭제" footer="모든 대화 기록 삭제는 프로필과 설정, 공통·캐릭터별 기억을 유지해요(단체방 전용 기억은 지워져요). 전체 데이터 초기화는 프로필·설정·기억까지 모두 처음 상태로 되돌려요.">
         <ListRow
           title="모든 대화 기록 삭제"
           danger
@@ -152,7 +153,7 @@ export default function Data() {
             convCount === 0
               ? undefined
               : () =>
-                  confirmDestructive('모든 대화 기록을 지울까요?', '모든 대화방과 메시지가 삭제되며 되돌릴 수 없어요. 프로필과 설정은 유지돼요.', '삭제', () =>
+                  confirmDestructive('모든 대화 기록을 지울까요?', '모든 대화방과 메시지가 삭제되며 되돌릴 수 없어요. 프로필·설정·공통/캐릭터별 기억은 유지돼요.', '삭제', () =>
                     void run('모든 대화 기록을 삭제했어요.', clearConversationsNow),
                   )
           }
@@ -161,7 +162,7 @@ export default function Data() {
           title="전체 데이터 초기화"
           danger
           onPress={() =>
-            confirmDestructive('전체 데이터를 초기화할까요?', '대화 기록, 프로필, 모든 설정이 삭제되고 처음 상태로 돌아가요. 되돌릴 수 없어요.\n\n필요하면 먼저 백업 파일을 만들어 두세요.', '계속', () =>
+            confirmDestructive('전체 데이터를 초기화할까요?', '대화 기록, 프로필, 모든 설정, 저장된 기억이 삭제되고 처음 상태로 돌아가요. 되돌릴 수 없어요.\n\n필요하면 먼저 백업 파일을 만들어 두세요.', '계속', () =>
               confirmDestructive('정말 초기화할까요?', '마지막 확인이에요. 이 기기에 저장된 Afterwave 데이터가 모두 사라져요.', '모두 삭제', () =>
                 void run('전체 데이터를 초기화했어요.', resetAllNow),
               ),

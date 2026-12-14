@@ -1,4 +1,5 @@
 import type { ChatMessage, Conversation, Emotion } from '@/types';
+import type { Memory } from '@/memory/types';
 import type { AppSettingsData, ProfileData } from './types';
 
 /**
@@ -22,4 +23,11 @@ export function toStoredConversation(c: Conversation): Conversation {
 export const EMOTIONS: readonly Emotion[] = ['neutral', 'happy', 'smile', 'surprised', 'sad', 'worried', 'serious', 'embarrassed', 'angry', 'thoughtful'];
 
 export const DEFAULT_PROFILE: ProfileData = { nickname: '여행자' };
-export const DEFAULT_APP_SETTINGS: AppSettingsData = { defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false };
+export const DEFAULT_APP_SETTINGS: AppSettingsData = { defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false, memoryAutoSave: true };
+
+/** 저장용 기억 정리: 정의된 필드만 남기고 undefined는 뺀다 */
+export function toStoredMemory(m: Memory): Memory {
+  const out: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(m)) if (v !== undefined) out[k] = v;
+  return out as unknown as Memory;
+}

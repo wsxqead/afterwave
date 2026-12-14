@@ -5,6 +5,7 @@ import { Screen } from '@/components/Screen';
 import { Section } from '@/components/Section';
 import { ListRow } from '@/components/ListRow';
 import { useSettings } from '@/stores/settings';
+import { useMemories } from '@/stores/memory';
 import { THEME_MODE_LABEL } from '@/theme/modes';
 import { fontSize, fontWeight } from '@/theme/tokens';
 import { useStyles, useTheme, type Theme } from '@/theme/ThemeProvider';
@@ -17,6 +18,7 @@ export default function Settings() {
   const s = useStyles(styles);
   const themeMode = useSettings((st) => st.themeMode);
   const nickname = useSettings((st) => st.nickname);
+  const memCount = useMemories((st) => st.memories.length);
   const go = (href: Href) => () => router.push(href);
   const icon = (I: typeof User) => <I size={20} color={c.textDim} />;
   return (
@@ -34,7 +36,7 @@ export default function Settings() {
             <ListRow icon={icon(SlidersHorizontal)} title="대화 환경" onPress={go('/settings/chat')} />
           </Section>
           <Section title="데이터">
-            <ListRow icon={icon(Brain)} title="기억 관리" subtitle="아직 구현되지 않았어요" onPress={go('/memories')} />
+            <ListRow icon={icon(Brain)} title="기억 관리" subtitle="저장된 기억과 로어북" value={`${memCount}개`} onPress={go('/memories')} />
             <ListRow icon={icon(Database)} title="데이터 관리" onPress={go('/settings/data')} />
           </Section>
           <Section>

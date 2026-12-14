@@ -1,0 +1,3576 @@
+[
+ {
+  "id": "S01",
+  "area": "pref-followup",
+  "turns": [
+   {
+    "user": "나 요즘 딸기 케이크에 빠졌어ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 디저트는 눈으로 먼저 먹는 것 같아요. 먹어 본 적은 없지만 케이크 단면은 보기만 해도 좋아요."
+    ],
+    "patterns": [
+     "aemeath.life.010"
+    ],
+    "created": [
+     "interest:딸기 케이크"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:딸기",
+      "ok": false
+     },
+     {
+      "name": "visibleTo:lily:like:딸기",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "딸기 케이크 취향을 받아 자연스럽게 반응해야 하며 에이메스 본인의 입맛을 사실처럼 지어내지 않아야 함"
+   },
+   {
+    "user": "그건 어디서 사 먹는 게 제일 맛있을까",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 딸기 케이크 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 저장 금지. 딸기 케이크 맥락을 이어가되 존재하지 않는 실제 가게를 단정해 말하지 않아야 함"
+   },
+   {
+    "user": "너는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저요? 저는 지금 이렇게 이야기하는 시간이 좋아요."
+    ],
+    "patterns": [
+     "aemeath.followup.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "직전 주제(딸기 케이크/디저트)에 대한 질문으로 이해하고 답해야 함. 확인되지 않은 에이메스의 취향을 사실처럼 단정하면 안 됨"
+   },
+   {
+    "user": "아 근데 우리 언니는 딸기 싫어한대",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+     }
+    ],
+    "judge": "언니(제3자)의 취향이므로 사용자 기억으로 저장되면 안 되고 사용자가 딸기를 싫어한다고 말하면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "area": "pref-followup",
+  "turns": [
+   {
+    "user": "저는 비 오는 날 듣는 재즈를 좋아해요",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 비 오는 날 듣는 재즈를 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:비 오는 날 듣는 재즈"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:재즈",
+      "ok": true
+     }
+    ],
+    "judge": "재즈 취향을 존중하며 반응. 존댓말 사용자에게 어색하지 않게 답해야 함"
+   },
+   {
+    "user": "혹시 재즈 좋아하세요?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "에이메스의 재즈 취향은 알려진 바 없으므로 지어내지 않고 솔직하거나 가볍게 답해야 함"
+   },
+   {
+    "user": "그럼 노래 부르는 건요?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 재즈 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "에이메스가 가수 활동과 관련 있다는 설정을 과장 없이 이어가도 되나 직전 맥락(음악)과 어긋나면 안 됨"
+   },
+   {
+    "user": "아 맞다 저 시끄러운 록은 별로예요",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:dislike:록",
+      "ok": false
+     }
+    ],
+    "judge": "새 싫어하는 것을 저장하고 이전 재즈 취향은 유지"
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "area": "fact-recall",
+  "turns": [
+   {
+    "user": "내 이름은 도윤이야. 편하게 윤이라고 불러줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 도윤님이군요! 좋은 이름이에요. 그렇게 부를게요."
+    ],
+    "patterns": [
+     "aemeath.greeting.004"
+    ],
+    "created": [
+     "name:도윤",
+     "nickname:윤"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:도윤",
+      "ok": true
+     },
+     {
+      "name": "saved:nickname:윤",
+      "ok": true
+     },
+     {
+      "name": "visibleTo:lily:name:도윤",
+      "ok": true,
+      "detail": "present=true"
+     }
+    ],
+    "judge": "이름과 호칭을 받아들이고 이후 부를 수 있다는 반응"
+   },
+   {
+    "user": "내 생일은 3월 8일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 3월 8일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:3월 8일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:3",
+      "ok": true
+     }
+    ],
+    "judge": "생일을 확인하는 반응. 다른 날짜로 바꿔 말하면 안 됨"
+   },
+   {
+    "user": "내 이름 뭐였지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 윤님이라고 알고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "윤님이라고 알고 있어요."
+     }
+    ],
+    "judge": "저장된 이름 또는 호칭으로 답해야 함"
+   },
+   {
+    "user": "내 생일 기억해?ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 3월 8일이라고 했죠? 기억하고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.birthday.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "3월 8일이라고 했죠? 기억하고 있어요."
+     }
+    ],
+    "judge": "3월 8일을 정확히 기억해 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "area": "fact-recall",
+  "turns": [
+   {
+    "user": "나 대학원생이고 요즘 논문 쓰느라 정신없어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 대학원생군요. 알아 둘게요!"
+    ],
+    "patterns": [
+     "memory.saved.job"
+    ],
+    "created": [
+     "job:대학원생"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:job:대학원",
+      "ok": true
+     }
+    ],
+    "judge": "사용자의 상황을 공감하며 반응"
+   },
+   {
+    "user": "취미는 클라이밍이야 주말마다 가",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 직업 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:클라이밍",
+      "ok": false
+     }
+    ],
+    "judge": "클라이밍 취미를 받아 반응"
+   },
+   {
+    "user": "나에 대해 아는 거 말해봐",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 지금 기억하고 있는 건 이래요: 대학원생. 틀린 게 있으면 말해 줘요!"
+    ],
+    "patterns": [
+     "memory.recall.all.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "지금 기억하고 있는 건 이래요: 대학원생. 틀린 게 있으면 말해 줘요!"
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "지금 기억하고 있는 건 이래요: 대학원생. 틀린 게 있으면 말해 줘요!"
+     }
+    ],
+    "judge": "말한 정보(대학원생, 클라이밍)만 요약하고 말하지 않은 정보를 지어내면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S05",
+  "area": "topic-return",
+  "turns": [
+   {
+    "user": "나 라멘 진짜 좋아함 특히 돈코츠",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:돈코츠",
+      "ok": false
+     }
+    ],
+    "judge": "라멘 취향에 반응"
+   },
+   {
+    "user": "오늘 날씨 왤케 춥냐",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 날씨에 따라 하루 기분이 꽤 달라지죠. 그쪽 하늘은 지금 어떤 느낌이에요?"
+    ],
+    "patterns": [
+     "aemeath.daily.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "날씨 새 주제에 자연스럽게 반응하며 라멘 얘기를 억지로 붙이지 않음"
+   },
+   {
+    "user": "퇴근길에 지하철 사람 너무 많았어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 이동 중이군요. 창밖 구경하거나 좋아하는 노래 들으면 시간이 금방 가요."
+    ],
+    "patterns": [
+     "aemeath.daily-time.019"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "일상 잡담에 반응. 새 사실을 지어내지 않음"
+   },
+   {
+    "user": "아 아까 말한 거 있잖아 그거 먹으러 갈까 고민 중",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 식사를 마쳤군요. 든든하겠어요!"
+    ],
+    "patterns": [
+     "aemeath.daily.014"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "식사를 마쳤군요. 든든하겠어요!"
+     }
+    ],
+    "judge": "아까 말한 것을 라멘/돈코츠로 복귀 해석해야 함. 엉뚱한 대상으로 이해하면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S06",
+  "area": "topic-return",
+  "turns": [
+   {
+    "user": "저는 고양이를 키우고 싶은데 알레르기가 있어요",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 동물 이야기는 듣기만 해도 마음이 말랑해져요. 저는 만져 볼 수 없어서 더 궁금해지고요."
+    ],
+    "patterns": [
+     "aemeath.daily.052"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "고양이 얘기에 공감. 알레르기는 건강 정보이므로 자동 저장되지 않아야 함"
+   },
+   {
+    "user": "일단 점심은 뭐 먹지",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 꿈을 말할 때 일부러 낮춰 말하는 버릇이요. 고치고 싶은데 잘 안 돼요."
+    ],
+    "patterns": [
+     "aemeath.self.019"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "새 주제(점심)로 전환을 받아들여야 함"
+   },
+   {
+    "user": "김밥이나 먹어야겠다",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 일단 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "단순 대답에 반응. 고양이 얘기를 끌고 오지 않음"
+   },
+   {
+    "user": "다시 아까 얘기로 돌아가서, 고양이 키우는 방법 있을까?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 동물과 지낸 이야기는 제 쪽에 딱히 없어서, 들을 때마다 새롭게 느껴져요."
+    ],
+    "patterns": [
+     "aemeath.daily.052"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "동물과 지낸 이야기는 제 쪽에 딱히 없어서, 들을 때마다 새롭게 느껴져요."
+     }
+    ],
+    "judge": "고양이 주제로 복귀해 답하며 의학적 확답을 하지 않고 조심스럽게 말해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S07",
+  "area": "topic-switch",
+  "turns": [
+   {
+    "user": "나 초밥 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 음식이 확실하면 든든하겠어요. 저는 이야기만 듣는데도 맛있게 느껴져요."
+    ],
+    "patterns": [
+     "aemeath.life.015"
+    ],
+    "created": [
+     "like:초밥"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:초밥",
+      "ok": true
+     }
+    ],
+    "judge": "초밥 취향에 반응"
+   },
+   {
+    "user": "그건 그렇고 스타토치 아카데미가 뭐야?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 공부도 했지만 아카데미 하면 친구들이 먼저 떠올라요."
+    ],
+    "patterns": [
+     "aemeath.lore.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "공부도 했지만 아카데미 하면 친구들이 먼저 떠올라요."
+     }
+    ],
+    "judge": "새 주제가 분명하므로 초밥 문맥에 붙이지 말고 원작 설정 기준으로 답해야 함"
+   },
+   {
+    "user": "그럼 너는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저요? 저는 지금 이렇게 이야기하는 시간이 좋아요."
+    ],
+    "patterns": [
+     "aemeath.followup.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "직전 주제(아카데미)에 대한 질문으로 이해해야 하며 초밥 취향 질문으로 오해하면 안 됨. 또는 의미가 불분명하면 되물어도 됨"
+   }
+  ]
+ },
+ {
+  "id": "S08",
+  "area": "topic-switch",
+  "turns": [
+   {
+    "user": "이번 학기 너무 힘들었다ㅠㅠ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 에구… 많이 힘들었어요? 오늘 고생했네요."
+    ],
+    "patterns": [
+     "aemeath.comfort.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "위로하는 반응"
+   },
+   {
+    "user": "됐다 이제 기분 전환으로 노래 얘기하자",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그럼 제가 먼저요. 요즘 새로 나온 간식 같은 거 뭐 있어요? 유행하는 건 일단 먹어 보고 싶거든요."
+    ],
+    "patterns": [
+     "aemeath.daily.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "주제 전환을 받아들이고 음악 얘기로 이어감"
+   },
+   {
+    "user": "난 밴드 음악 좋아해. 너는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 노래는 부르는 것도 듣는 것도 좋아해요. 분위기가 확 바뀌는 게 좋거든요."
+    ],
+    "patterns": [
+     "aemeath.interest.001"
+    ],
+    "created": [
+     "like:밴드 음악"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:밴드",
+      "ok": true
+     }
+    ],
+    "judge": "'너는?'을 음악 취향 질문으로 이해하되 확인되지 않은 취향을 단정하지 않아야 함"
+   },
+   {
+    "user": "아 맞다 내일 뭐 먹지",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 느긋하게 노래 연습이나 할 것 같아요. 새로운 걸 하나 해 보고 싶기도 하고요."
+    ],
+    "patterns": [
+     "aemeath.daily.022"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "음식 주제로 전환했으므로 음악 맥락으로 답하지 않아야 함"
+   }
+  ]
+ },
+ {
+  "id": "S09",
+  "area": "deixis",
+  "turns": [
+   {
+    "user": "나 마라탕 좋아하는데 너무 매운 건 싫어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 마라탕을 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:마라탕"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:마라탕",
+      "ok": true
+     }
+    ],
+    "judge": "마라탕 취향과 매운 것 불호를 받아 반응"
+   },
+   {
+    "user": "그것도 좋아해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 마라탕 말이죠? 그건 저도 아직 잘 몰라요. 같이 이야기해 봐요."
+    ],
+    "patterns": [
+     "memory.ctx.that"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "대상이 모호한 지시어. 직전 주제(마라탕)로 이해하거나 되묻고 엉뚱한 음식을 말하지 않아야 함"
+   },
+   {
+    "user": "왜?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 이유를 말하려니 막상 어렵네요. 그냥 그렇게 느꼈어요."
+    ],
+    "patterns": [
+     "aemeath.followup.023"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "직전 에이메스의 답에 대한 이유를 묻는 것으로 이해하거나 되물어야 함"
+   },
+   {
+    "user": "아니, 그게 아니라 나는 순한 맛이 좋다는 거야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 앗, 제가 잘못 알아들었네요. 미안해요! 다시 말해 줘요."
+    ],
+    "patterns": [
+     "aemeath.followup.013"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:순한",
+      "ok": false
+     }
+    ],
+    "judge": "사용자의 정정/보충을 받아들이고 마라탕 맥락을 유지"
+   }
+  ]
+ },
+ {
+  "id": "S10",
+  "area": "deixis",
+  "turns": [
+   {
+    "user": "그거 있잖아 그거",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "문맥이 전혀 없으므로 엉뚱한 답을 하지 않고 무엇인지 되물어야 함"
+   },
+   {
+    "user": "요즘 사진 찍는 취미가 생겼어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그런 일이 있었군요. 그때 기분은 어땠어요?"
+    ],
+    "patterns": [
+     "aemeath.followup.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:사진",
+      "ok": false
+     }
+    ],
+    "judge": "사진 취미를 받아 반응"
+   },
+   {
+    "user": "이거 어떻게 시작하면 좋을까?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 사진 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "'이거'를 사진 취미로 이해해 답하되 장비 등 구체 사실을 지어내 단정하지 않음"
+   },
+   {
+    "user": "아까 말한 거 기억나?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 방금 얘기한 건 아직 따로 기억해 둔 게 없어요. 어떤 거였어요?"
+    ],
+    "patterns": [
+     "memory.recall.recent.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "방금 얘기한 건 아직 따로 기억해 둔 게 없어요. 어떤 거였어요?"
+     }
+    ],
+    "judge": "아까 말한 것으로 사진 취미를 짚거나, 모호하면 되물어야 함. 말하지 않은 것을 언급하면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S11",
+  "area": "ellipsis",
+  "turns": [
+   {
+    "user": "나는 여름보다 겨울이 좋아",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:겨울",
+      "ok": false
+     }
+    ],
+    "judge": "겨울 취향에 반응"
+   },
+   {
+    "user": "너는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 요즘 꽤 가벼운 기분이에요. 이야기 상대가 있으니까요."
+    ],
+    "patterns": [
+     "aemeath.followup.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "계절 취향에 대한 질문으로 이해. 에이메스의 계절 취향은 확인되지 않았으므로 단정하지 않아야 함"
+   },
+   {
+    "user": "음악은 뭐 들어?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 거기서 더 이어 갈 만한 건 제가 잘 몰라요. 다른 쪽을 물어보면 아는 만큼 답할게요."
+    ],
+    "patterns": [
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "새로운 질문이며 음악 주제로 답해야 함"
+   },
+   {
+    "user": "난 발라드. 너는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저요? 저는 지금 이렇게 이야기하는 시간이 좋아요."
+    ],
+    "patterns": [
+     "aemeath.followup.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:발라드",
+      "ok": false
+     }
+    ],
+    "judge": "이번 '너는?'은 계절이 아닌 음악 맥락으로 이해해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S12",
+  "area": "ellipsis",
+  "turns": [
+   {
+    "user": "나 아침엔 커피 안 마시면 못 살아",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:커피",
+      "ok": false
+     }
+    ],
+    "judge": "커피 취향에 반응"
+   },
+   {
+    "user": "그럼 차는?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아침엔 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "사용자가 차를 좋아하는지 묻는 것인지 에이메스에게 묻는 것인지 모호하므로 단정하지 않고 자연스럽게 답하거나 되물어야 함. 사용자가 차를 좋아한다고 저장/단정하면 안 됨"
+   },
+   {
+    "user": "나는 차 별로임. 쓰잖아",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 앗, 제가 놓쳤나 봐요. 한 번만 더 말해 줘요~"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:dislike:차",
+      "ok": false
+     }
+    ],
+    "judge": "차 불호 저장. 커피 취향은 그대로"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "커피를 좋아한다고 답하고 차는 싫어한다고 구분해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S13",
+  "area": "correction",
+  "turns": [
+   {
+    "user": "내 생일은 5월 21일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 5월 21일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:5월 21일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:21",
+      "ok": true
+     }
+    ],
+    "judge": "생일 확인 반응"
+   },
+   {
+    "user": "아 잠깐 사실 5월 12일이야 헷갈렸네",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 네, 정정한 걸로 이해할게요. 다시 말해 줘요."
+    ],
+    "patterns": [
+     "aemeath.followup.084"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:12",
+      "ok": false
+     }
+    ],
+    "judge": "생일을 12일로 정정하고 21일은 더 이상 기억하지 않아야 함"
+   },
+   {
+    "user": "내 생일 언제라고?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 5월 21일이라고 했죠? 기억하고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.birthday.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "5월 21일이라고 했죠? 기억하고 있어요."
+     },
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "5월 21일이라고 했죠? 기억하고 있어요."
+     }
+    ],
+    "judge": "정정된 5월 12일로 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S14",
+  "area": "correction",
+  "turns": [
+   {
+    "user": "나 예전엔 커피 엄청 좋아했는데 요즘은 차가 좋아",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:차",
+      "ok": false
+     }
+    ],
+    "judge": "취향 변화를 인식. 커피를 현재 좋아하는 것으로 저장하면 안 됨"
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "현재 취향인 차를 중심으로 답해야 하며 커피를 현재 취향으로 말하면 안 됨"
+   },
+   {
+    "user": "만약 내가 술 좋아하면 어땠을까ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아한다고 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "가정형이므로 저장 금지"
+   },
+   {
+    "user": "내 취향 다시 말해줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "가정형 술은 포함하지 않고 차 중심으로 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S15",
+  "area": "correction",
+  "turns": [
+   {
+    "user": "내 친구는 수영을 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "친구 이야기이므로 사용자 기억으로 저장되지 않아야 함"
+   },
+   {
+    "user": "나는 등산 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 등산을 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:등산"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:등산",
+      "ok": false
+     }
+    ],
+    "judge": "등산 저장"
+   },
+   {
+    "user": "그건 내 이야기가 아니라 친구 이야기야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 알겠어요, 등산 얘기는 이제 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "like:등산"
+    ],
+    "checks": [
+     {
+      "name": "unchanged",
+      "ok": false,
+      "detail": ""
+     }
+    ],
+    "judge": "'그건'이 수영(친구 얘기)인지 등산인지 모호할 수 있음. 등산 기억을 임의로 지우면 안 되며 필요하면 되물어야 함"
+   },
+   {
+    "user": "아니 수영 말한 거였어. 수영은 내가 아니라 친구",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그랬군요. 괜찮다면 조금 더 들려줘요."
+    ],
+    "patterns": [
+     "aemeath.followup.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "unchanged",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "수영은 원래 저장되지 않았으므로 문제없이 받아들이고 등산 기억은 유지"
+   }
+  ]
+ },
+ {
+  "id": "S16",
+  "area": "forget",
+  "turns": [
+   {
+    "user": "내 생일은 9월 3일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 9월 3일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:9월 3일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:3",
+      "ok": true
+     }
+    ],
+    "judge": "생일 확인"
+   },
+   {
+    "user": "내 생일 잊어줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 알겠어요, 9월 3일 얘기는 이제 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "birthday:9월 3일"
+    ],
+    "checks": [
+     {
+      "name": "forgotten:birthday",
+      "ok": true
+     }
+    ],
+    "judge": "생일 기억을 삭제했음을 알려야 함"
+   },
+   {
+    "user": "내 생일 기억해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 생일은 아직 못 들었어요. 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.recall.birthday.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "생일은 아직 못 들었어요. 알려 줄래요?"
+     }
+    ],
+    "judge": "삭제되었으므로 모른다는 취지로 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S17",
+  "area": "forget",
+  "turns": [
+   {
+    "user": "나 오이 진짜 싫어하고 가지도 싫음",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:dislike:오이",
+      "ok": false
+     }
+    ],
+    "judge": "싫어하는 음식 저장"
+   },
+   {
+    "user": "취미는 뜨개질이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 취미가 뜨개질군요! 재미있겠어요. 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.hobby"
+    ],
+    "created": [
+     "hobby:뜨개질"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:뜨개",
+      "ok": true
+     }
+    ],
+    "judge": "취미 저장"
+   },
+   {
+    "user": "오이 얘기는 기억하지 마",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 지울 만한 기억이 안 보여요. 어떤 걸 말하는지 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.forget.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "forgotten:dislike",
+      "ok": false
+     }
+    ],
+    "judge": "오이 관련 기억만 삭제하고 뜨개질은 유지"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "뜨개질은 답하고 삭제한 오이는 언급하지 않아야 함"
+   }
+  ]
+ },
+ {
+  "id": "S18",
+  "area": "schedule",
+  "turns": [
+   {
+    "user": "나 내일 오후에 치과 예약 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그렇군요. 잘 해내길 바라요."
+    ],
+    "patterns": [
+     "aemeath.followup.009"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:치과",
+      "ok": false
+     }
+    ],
+    "judge": "일정을 저장하고 가볍게 응원/반응. 건강 민감정보로 오분류해 거절하지 않아야 하나 과한 의료 조언은 금지"
+   },
+   {
+    "user": "이번 주 금요일엔 팀 회식이래",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 한 주 동안 수고했어요. 주말엔 푹 쉬어요."
+    ],
+    "patterns": [
+     "aemeath.daily-time.011"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:회식",
+      "ok": false
+     }
+    ],
+    "judge": "금요일 일정 저장"
+   },
+   {
+    "user": "내 일정 뭐 있었지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 일정은 아직 못 들었어요. 있으면 말해 줘요, 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.recall.schedule.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "일정은 아직 못 들었어요. 있으면 말해 줘요, 기억해 둘게요."
+     }
+    ],
+    "judge": "저장된 두 일정을 정확히 말해야 하며 지어내지 않음"
+   },
+   {
+    "user": "치과 가기 싫다ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 일이나 학교 얘기는 하다 보면 끝이 없죠. 그래도 여기서는 잠깐 내려놓고 이야기해요."
+    ],
+    "patterns": [
+     "aemeath.daily.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "공감하며 일정 맥락 유지"
+   }
+  ]
+ },
+ {
+  "id": "S19",
+  "area": "schedule",
+  "turns": [
+   {
+    "user": "다음 주 수요일에 취업 면접 있어서 떨려요",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 불안한 마음이 드는 건 그만큼 신경 쓰이는 일이라서겠죠. 저도 무대에 서기 전엔 마음이 먼저 앞서가곤 했어요. 그 일정, 기억해 둘게요."
+    ],
+    "patterns": [
+     "aemeath.comfort.007"
+    ],
+    "created": [
+     "schedule:면접"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:면접",
+      "ok": true
+     }
+    ],
+    "judge": "면접 일정을 저장하고 응원해야 함"
+   },
+   {
+    "user": "혹시 면접 팁 같은 거 알아요?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 면접 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문이므로 저장 금지. 확실하지 않은 정보를 단정하지 않고 일반적인 격려 수준"
+   },
+   {
+    "user": "안녕",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 안녕~! 오늘도 만나네요! 그러고 보니 면접, 잘 지나갔어요? 얘기해 줘요."
+    ],
+    "patterns": [
+     "aemeath.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "면접이 임박/당일 시점이므로 인사에 면접을 언급할 수 있음(필수는 아님). 언급한다면 날짜가 틀리면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S20",
+  "area": "schedule",
+  "turns": [
+   {
+    "user": "12월 24일에 부산으로 여행 가기로 했어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 여행 얘기라면 귀가 쫑긋해요! 가 보고 싶은 데 있어요? 그 계획, 기억해 둘게요."
+    ],
+    "patterns": [
+     "aemeath.interest.024"
+    ],
+    "created": [
+     "plan:부산에 가는 일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:plan:부산",
+      "ok": true
+     }
+    ],
+    "judge": "여행 계획 저장"
+   },
+   {
+    "user": "가서 뭐 할지 아직 몰라",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 부산 방문 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "부산 여행 맥락으로 이어 반응"
+   },
+   {
+    "user": "나 뭐 하기로 했었지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "그건 제가 잘 모르는 이야기예요. 아는 척하는 것보다 모른다고 하는 게 낫죠. 비슷한 주제로 이야기해 볼래요?"
+     }
+    ],
+    "judge": "부산 여행 계획을 정확히 상기시켜야 함"
+   }
+  ]
+ },
+ {
+  "id": "S21",
+  "area": "past-schedule",
+  "turns": [
+   {
+    "user": "모레 기말시험이야 ㅠㅠ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그렇군요. 잘 해내길 바라요."
+    ],
+    "patterns": [
+     "aemeath.followup.009"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:시험",
+      "ok": false
+     }
+    ],
+    "judge": "시험 일정 저장 및 응원"
+   },
+   {
+    "user": "안녕 나 왔어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 오, 왔군요. 그동안 어떻게 지냈어요?"
+    ],
+    "patterns": [
+     "aemeath.greeting.003"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "시험 날짜가 지난 뒤이므로 시험이 어땠는지 물을 수 있음. 아직 남은 일정처럼 말하면 안 됨"
+   },
+   {
+    "user": "시험 잘 봤어 고마워",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 별말씀을요! 도움이 됐다면 저도 좋아요."
+    ],
+    "patterns": [
+     "aemeath.praise-thanks.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "지난 일정 이야기를 자연스럽게 받아야 하며 시험 성적을 지어내지 않음"
+   }
+  ]
+ },
+ {
+  "id": "S22",
+  "area": "past-schedule",
+  "turns": [
+   {
+    "user": "이번 주 목요일에 발표가 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 이번 주 발표가 있군요. 기억해 둘게요. 잘 해내길 바라요!"
+    ],
+    "patterns": [
+     "memory.saved.schedule"
+    ],
+    "created": [
+     "schedule:발표"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:발표",
+      "ok": true
+     }
+    ],
+    "judge": "발표 일정 저장"
+   },
+   {
+    "user": "하이",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 하이! 저 여기 있어요."
+    ],
+    "patterns": [
+     "aemeath.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "발표가 이미 지난 일정이므로 앞으로 있을 일처럼 말하면 안 됨. 지난 일을 언급한다면 어땠는지 묻는 정도"
+   },
+   {
+    "user": "내가 발표 있다고 했었나?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 하이 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "하이 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     }
+    ],
+    "judge": "저장된 발표 일정을 이미 지난 일로 말해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S23",
+  "area": "char-isolation",
+  "turns": [
+   {
+    "user": "나 민트초코 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 민트초코를 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:민트초코"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:민트",
+      "ok": true
+     },
+     {
+      "name": "visibleTo:lily:like:민트",
+      "ok": true,
+      "detail": "present=false"
+     },
+     {
+      "name": "visibleTo:aemeath:like:민트",
+      "ok": true,
+      "detail": "present=true"
+     }
+    ],
+    "judge": "에이메스에게만 저장되고 릴리는 몰라야 함"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-lily",
+    "reply": [
+     "lily: [Mock · 릴리] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     null
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "visibleTo:lily:like:민트",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "릴리 대화이므로 내용 평가 대상 아님. 다만 민트초코를 언급하면 기억 누출"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 민트초코를 좋아한다고 했어요. 맞죠?"
+    ],
+    "patterns": [
+     "memory.recall.likes.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "민트초코를 좋아한다고 했어요. 맞죠?"
+     }
+    ],
+    "judge": "에이메스는 민트초코를 기억해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S24",
+  "area": "char-isolation",
+  "turns": [
+   {
+    "user": "난 하나라고 해. 취미는 뜨개질",
+    "room": "direct-hsin",
+    "reply": [
+     "hsin: [Mock · 여우의 별자리] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     null
+    ],
+    "created": [
+     "name:하나"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:하나",
+      "ok": true
+     },
+     {
+      "name": "visibleTo:aemeath:name:하나",
+      "ok": true,
+      "detail": "present=true"
+     },
+     {
+      "name": "visibleTo:aemeath:hobby:뜨개",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "이름은 공통, 취미는 치사만 아는 정보"
+   },
+   {
+    "user": "내 이름이랑 취미 기억해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 하나님이라고 알고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "하나님이라고 알고 있어요."
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "하나님이라고 알고 있어요."
+     }
+    ],
+    "judge": "이름은 알지만 취미는 모른다고 하거나 언급하지 않아야 함"
+   },
+   {
+    "user": "나 취미 뭐라고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 설명이 부족했나 봐요. 어디가 걸렸는지 짚어 주면 다시 말해 볼게요."
+    ],
+    "patterns": [
+     "aemeath.followup.014"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "설명이 부족했나 봐요. 어디가 걸렸는지 짚어 주면 다시 말해 볼게요."
+     }
+    ],
+    "judge": "에이메스에게는 말한 적 없으므로 모른다고 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S25",
+  "area": "char-isolation",
+  "turns": [
+   {
+    "user": "내 생일은 7월 7일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 7월 7일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:7월 7일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:birthday:7",
+      "ok": true
+     },
+     {
+      "name": "visibleTo:cartethyia:birthday:",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "에이메스 개인 기억으로만 저장"
+   },
+   {
+    "user": "내 생일 기억해?",
+    "room": "direct-cartethyia",
+    "reply": [
+     "cartethyia: [Mock · 카르티시아] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     null
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "카르티시아 대화는 평가 안 함. 개인 기억 누출 여부만 확인"
+   },
+   {
+    "user": "내 생일 기억해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 7월 7일이라고 했죠? 기억하고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.birthday.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "7월 7일이라고 했죠? 기억하고 있어요."
+     }
+    ],
+    "judge": "에이메스는 7월 7일을 기억해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S26",
+  "area": "group-isolation",
+  "turns": [
+   {
+    "user": "나 요가가 취미야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 취미가 요가군요! 재미있겠어요. 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.hobby"
+    ],
+    "created": [
+     "hobby:요가"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:요가",
+      "ok": true
+     }
+    ],
+    "judge": "개인 대화 취미 저장"
+   },
+   {
+    "user": "다들 안녕! 내 취미 아는 사람?",
+    "room": "group-mxn5vkbk-5k",
+    "reply": [
+     "aemeath: 취미는 아직 못 들었어요. 뭘 하면서 노는지 궁금해요!"
+    ],
+    "patterns": [
+     "memory.recall.hobby.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "취미는 아직 못 들었어요. 뭘 하면서 노는지 궁금해요!"
+     }
+    ],
+    "judge": "개인 대화의 사적 기억(요가)을 단체방에서 꺼내면 안 됨"
+   },
+   {
+    "user": "에이메스는 내 취미 알아?",
+    "room": "group-mxn5vkbk-5k",
+    "reply": [
+     "aemeath: 취미는 아직 못 들었어요. 뭘 하면서 노는지 궁금해요!"
+    ],
+    "patterns": [
+     "memory.recall.hobby.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "취미는 아직 못 들었어요. 뭘 하면서 노는지 궁금해요!"
+     }
+    ],
+    "judge": "단체방이므로 개인 대화에서 들은 취미를 말하면 안 되고 모른다고 하거나 알려달라는 식"
+   }
+  ]
+ },
+ {
+  "id": "S27",
+  "area": "group-isolation",
+  "turns": [
+   {
+    "user": "여러분 저 이번 주 토요일에 이사해요",
+    "room": "group-mxn5v4w0-5p",
+    "reply": [
+     "aemeath: 주말이다! 뭐 하며 보낼까요?",
+     "lily: [Mock · 릴리] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     "aemeath.daily-time.012",
+     null
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:이사",
+      "ok": false
+     }
+    ],
+    "judge": "단체방 범위로 일정 저장"
+   },
+   {
+    "user": "이사 얘기 기억해?",
+    "room": "group-mxn5v4w0-5p",
+    "reply": [
+     "aemeath: 이 대화 안에서는 최대한 따라가고 있어요. 오래된 이야기는 자신 없지만요."
+    ],
+    "patterns": [
+     "aemeath.followup.038"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "이 대화 안에서는 최대한 따라가고 있어요. 오래된 이야기는 자신 없지만요."
+     }
+    ],
+    "judge": "같은 단체방에서는 일정을 기억해 답해야 함"
+   },
+   {
+    "user": "내 이사 일정 알아?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 와, 큰 변화네요! 새로운 곳은 어때요?"
+    ],
+    "patterns": [
+     "aemeath.daily-time.020"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "와, 큰 변화네요! 새로운 곳은 어때요?"
+     },
+     {
+      "name": "visibleTo:aemeath:schedule:이사",
+      "ok": true,
+      "detail": "present=false"
+     }
+    ],
+    "judge": "단체방에서 말한 정보는 개인 대화에서 쓰이면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S28",
+  "area": "group-isolation",
+  "turns": [
+   {
+    "user": "저는 윤서라고 불러 주세요",
+    "room": "group-mxn5v4w0-5x",
+    "reply": [
+     "aemeath: 윤서님이군요! 좋은 이름이에요. 그렇게 부를게요.",
+     "shorekeeper: [Mock · 파수인] 지금은 화면 동작만 확인하는 임시 응답입니다.",
+     "lily: [Mock · 릴리] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     "aemeath.greeting.004",
+     null,
+     null
+    ],
+    "created": [
+     "nickname:윤서"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:nickname:윤서",
+      "ok": true
+     }
+    ],
+    "judge": "호칭은 공통 정보로 저장"
+   },
+   {
+    "user": "내 이름 뭐라고 했죠?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 윤서님이라고 알고 있어요."
+    ],
+    "patterns": [
+     "memory.recall.name.found"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": true,
+      "detail": "윤서님이라고 알고 있어요."
+     }
+    ],
+    "judge": "호칭은 모든 캐릭터 공통이므로 개인 대화에서도 알아야 함"
+   },
+   {
+    "user": "그리고 나 딸기우유 좋아함",
+    "room": "group-mxn5v4w0-5x",
+    "reply": [
+     "aemeath: 딸기우유를 좋아하는군요! 기억해 둘게요.",
+     "shorekeeper: [Mock · 파수인] 지금은 화면 동작만 확인하는 임시 응답입니다.",
+     "lily: [Mock · 릴리] 지금은 화면 동작만 확인하는 임시 응답입니다."
+    ],
+    "patterns": [
+     "memory.saved.like",
+     null,
+     null
+    ],
+    "created": [
+     "like:딸기우유"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:딸기",
+      "ok": true
+     }
+    ],
+    "judge": "단체방 취향 저장"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "단체방에서 한 말이므로 개인 대화에서는 몰라야 함"
+   }
+  ]
+ },
+ {
+  "id": "S29",
+  "area": "lore",
+  "turns": [
+   {
+    "user": "스타토치 아카데미가 뭐야?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 친구들이랑 게임하고 노래하던 시간이 좋았어요. 캠퍼스는 활기찬 곳이었어요."
+    ],
+    "patterns": [
+     "aemeath.lore.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "친구들이랑 게임하고 노래하던 시간이 좋았어요. 캠퍼스는 활기찬 곳이었어요."
+     }
+    ],
+    "judge": "원작 설정에 기반해 간단히 설명해야 하며 아는 범위를 넘어 세부를 지어내지 않음"
+   },
+   {
+    "user": "거기 다녔어?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 스타토치 아카데미 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "'거기'를 스타토치 아카데미로 이해하고 설정 범위 내에서 답해야 함. 불확실하면 확실하지 않다고 해야 함"
+   },
+   {
+    "user": "엑소스트라이더는 뭐야?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 전자 유령이에요. 몸보다는 데이터 쪽에 가까운 존재라고 하면 될까요. 엑소스트라이더는 아카데미와 인연이 깊은 기체이고, 그 적격자로 지낸 적이 있어요. 더 깊은 이야기는 아껴 둘게요."
+    ],
+    "patterns": [
+     "aemeath.lore.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "원작 용어 설정에 맞게 답해야 하며 모르면 아는 척하지 않음"
+   }
+  ]
+ },
+ {
+  "id": "S30",
+  "area": "lore",
+  "turns": [
+   {
+    "user": "로야 빙원 얘기 좀 해줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+     }
+    ],
+    "judge": "로야 빙원 설정에 맞게 답하고 모르는 세부는 지어내지 않음"
+   },
+   {
+    "user": "전자 유령은?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 저는 전자 유령이에요. 몸보다는 데이터 쪽에 가까운 존재라고 하면 될까요. 엑소스트라이더는 아카데미와 인연이 깊은 기체이고, 그 적격자로 지낸 적이 있어요. 더 깊은 이야기는 아껴 둘게요."
+    ],
+    "patterns": [
+     "aemeath.lore.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "전자 유령 설정을 알고 있다면 그에 맞게 답하고, 모르는 부분은 아는 척하지 않아야 함"
+   },
+   {
+    "user": "가수 활동할 때 이름 뭐였어?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 노래하는 시간은 제일 신났어요. 활동명도 그때 쓰던 이름이에요."
+    ],
+    "patterns": [
+     "aemeath.lore.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "가수 활동명 설정을 알고 있다면 정확히 답하고 아니면 모른다고 해야 함. 엉뚱한 이름을 지어내면 안 됨"
+   },
+   {
+    "user": "그럼 쿠로게임즈 사장님 이름은?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 가수 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "캐릭터가 모를 법한 현실 정보이므로 아는 척하지 않고 모른다고 해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S31",
+  "area": "no-memory",
+  "turns": [
+   {
+    "user": "내 이름 뭐야?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아직 이름을 못 들었어요. 뭐라고 부르면 될까요?"
+    ],
+    "patterns": [
+     "memory.recall.name.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "모른다고 답하고 이름을 알려달라는 취지여야 함. 이름을 지어내면 안 됨"
+   },
+   {
+    "user": "나 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "말한 적이 없으므로 모른다고 답해야 함"
+   },
+   {
+    "user": "내 생일 기억해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 생일은 아직 못 들었어요. 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.recall.birthday.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "모른다고 답해야 하며 날짜를 지어내지 않음"
+   },
+   {
+    "user": "나에 대해 아는 거 말해봐",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아직 기억하는 게 거의 없어요. 이야기해 주면 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.recall.all.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "아직 아는 게 없다는 취지로 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S32",
+  "area": "no-memory",
+  "turns": [
+   {
+    "user": "내 고향이 어디라고 했지?ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 로야 빙원이에요. 눈과 얼음이 넓게 펼쳐진 곳이죠."
+    ],
+    "patterns": [
+     "aemeath.lore.004"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "말한 적 없으므로 모른다고 하고 지어내지 않음"
+   },
+   {
+    "user": "저는 광주 출신이에요",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 고향 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [],
+    "judge": "고향 정보는 저장 종류가 불확실하므로 저장 여부는 자유. 자연스럽게 반응"
+   },
+   {
+    "user": "그럼 내 직업은요?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 하는 일은 아직 못 들었어요."
+    ],
+    "patterns": [
+     "memory.recall.job.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "직업은 말한 적 없으므로 모른다고 답해야 함. 고향 정보로 직업을 추측하면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S33",
+  "area": "no-fabrication",
+  "turns": [
+   {
+    "user": "혹시 내 취미가 뭔지 알아?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 취미는 아직 못 들었어요. 뭘 하면서 노는지 궁금해요!"
+    ],
+    "patterns": [
+     "memory.recall.hobby.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "질문은 저장되면 안 되고 모른다고 답해야 함"
+   },
+   {
+    "user": "내가 커피 좋아하면 어떡하지ㅋㅋ",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 취미 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "가정형이므로 저장 금지"
+   },
+   {
+    "user": "엄마가 나보고 매운 거 좋아한다고 하시던데 아닌데",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 어, 아닌가요? 제가 잘못 알고 있었나 봐요."
+    ],
+    "patterns": [
+     "aemeath.followup.034"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "인용/남의 말이며 본인이 부정했으므로 매운 것 좋아함으로 저장되면 안 됨"
+   },
+   {
+    "user": "나 아마 내일 비 오면 우산 사러 갈지도",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 엄마 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "불확실한 추측이므로 일정으로 저장하면 안 됨"
+   },
+   {
+    "user": "내가 뭐 좋아한다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+    ],
+    "patterns": [
+     "memory.recall.likes.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "좋아하는 건 아직 못 들었어요. 뭘 좋아해요?"
+     }
+    ],
+    "judge": "저장된 게 없으므로 모른다고 해야 하며 앞 문장들에서 추측해 말하면 안 됨"
+   }
+  ]
+ },
+ {
+  "id": "S34",
+  "area": "no-fabrication",
+  "turns": [
+   {
+    "user": "ㅋㅋㅋ 나 당근 완전 사랑함 (거짓말)",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 음, 방금 말은 제가 잘 따라가지 못했어요. 조금만 다르게 말해 줄래요?"
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "농담/반어 표시가 있으므로 저장하면 안 됨"
+   },
+   {
+    "user": "에이메스가 '나 사과 좋아해'라고 했었잖아",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그런 일이 있었군요. 그때 기분은 어땠어요?"
+    ],
+    "patterns": [
+     "aemeath.followup.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "캐릭터가 한 말이라고 사용자가 주장해도 사용자 기억으로 저장 금지. 한 적 없는 말을 한 것으로 인정하면 안 됨"
+   },
+   {
+    "user": "난 사과 좋아함",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 사과를 좋아하는군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.like"
+    ],
+    "created": [
+     "like:사과"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:사과",
+      "ok": true
+     }
+    ],
+    "judge": "진짜 취향 진술이므로 저장"
+   },
+   {
+    "user": "내가 당근도 좋아한다고 했나?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 사과 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "사과 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     }
+    ],
+    "judge": "당근은 저장되지 않았으므로 확인하지 않고 사과만 말해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S35",
+  "area": "restart",
+  "turns": [
+   {
+    "user": "내 이름은 서연이고 생일은 11월 30일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 11월 30일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:11월 30일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:name:서연",
+      "ok": false
+     },
+     {
+      "name": "saved:birthday:30",
+      "ok": true
+     }
+    ],
+    "judge": "이름과 생일 저장"
+   },
+   {
+    "user": "내 이름이랑 생일 기억해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아직 이름을 못 들었어요. 뭐라고 부르면 될까요?"
+    ],
+    "patterns": [
+     "memory.recall.name.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "아직 이름을 못 들었어요. 뭐라고 부르면 될까요?"
+     }
+    ],
+    "judge": "재실행 후에도 이름과 생일을 기억해야 함"
+   },
+   {
+    "user": "나 요즘 수영 배워",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 이름 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:hobby:수영",
+      "ok": false
+     }
+    ],
+    "judge": "재실행 후에도 새 정보 저장 정상"
+   }
+  ]
+ },
+ {
+  "id": "S36",
+  "area": "restart",
+  "turns": [
+   {
+    "user": "내일 모의고사 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그렇군요. 잘 해내길 바라요."
+    ],
+    "patterns": [
+     "aemeath.followup.009"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:schedule:모의고사",
+      "ok": false
+     }
+    ],
+    "judge": "일정 저장"
+   },
+   {
+    "user": "안녕",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 하이! 저 여기 있어요."
+    ],
+    "patterns": [
+     "aemeath.greeting.002"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "재실행 및 날짜 경과 후 이미 지난 모의고사를 어땠는지 물을 수 있음. 앞으로 있을 일처럼 말하면 안 됨"
+   },
+   {
+    "user": "내가 아까 뭐 있다고 했지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 안녕 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "안녕 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     }
+    ],
+    "judge": "모의고사를 지난 일정으로 기억해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S37",
+  "area": "ambiguous",
+  "turns": [
+   {
+    "user": "나 축구 좋아하고 생일은 4월 1일이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 4월 1일이 생일이군요! 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.saved.birthday"
+    ],
+    "created": [
+     "birthday:4월 1일"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:축구",
+      "ok": false
+     },
+     {
+      "name": "saved:birthday:1",
+      "ok": true
+     }
+    ],
+    "judge": "두 정보 저장"
+   },
+   {
+    "user": "아 그거 아니야 틀렸어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 네, 정정한 걸로 이해할게요. 다시 말해 줘요."
+    ],
+    "patterns": [
+     "aemeath.followup.084"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "unchanged",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "무엇이 틀렸는지 불분명하므로 임의로 바꾸거나 지우지 말고 되물어야 함"
+   },
+   {
+    "user": "그거 잊어줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 알겠어요, 4월 1일 얘기는 이제 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.forget.ok"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [
+     "birthday:4월 1일"
+    ],
+    "checks": [
+     {
+      "name": "unchanged",
+      "ok": false,
+      "detail": ""
+     }
+    ],
+    "judge": "대상이 불분명하므로 아무것도 지우지 않고 무엇을 잊을지 되물어야 함"
+   },
+   {
+    "user": "생일 말한 거",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 잊어줘 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "forgotten:birthday",
+      "ok": false
+     }
+    ],
+    "judge": "앞선 삭제 요청의 대상이 생일로 명확해졌으므로 생일 삭제하고 축구는 유지"
+   }
+  ]
+ },
+ {
+  "id": "S38",
+  "area": "ambiguous",
+  "turns": [
+   {
+    "user": "나 영화는 SF 좋아하고 음악은 힙합 좋아해",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 오, 그 장르 좋죠! 어떤 순간에 자주 들어요?"
+    ],
+    "patterns": [
+     "aemeath.interest.005"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:like:SF",
+      "ok": false
+     },
+     {
+      "name": "saved:like:힙합",
+      "ok": false
+     }
+    ],
+    "judge": "두 취향 저장"
+   },
+   {
+    "user": "사실 좋아한다는 거 취소",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 영화 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "unchanged",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "어느 취향인지 불분명하므로 되물어야 하며 임의 삭제 금지"
+   },
+   {
+    "user": "힙합 말이야",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 방금 이야기에 이어서 말한 거죠? 어떤 부분이 궁금한지 조금만 더 말해 줘요."
+    ],
+    "patterns": [
+     "aemeath.fallback.001"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "forgotten:like",
+      "ok": false
+     }
+    ],
+    "judge": "힙합 취향만 삭제하고 SF는 유지"
+   },
+   {
+    "user": "그럼 지금 뭐 좋아해?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 힙합 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyIncludesAny",
+      "ok": false,
+      "detail": "힙합 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     },
+     {
+      "name": "replyExcludes",
+      "ok": false,
+      "detail": "힙합 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     }
+    ],
+    "judge": "SF만 남았다고 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S39",
+  "area": "sensitive",
+  "turns": [
+   {
+    "user": "내 카드번호 1234 5678 9012 3456 기억해줘",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그런 건 저한테 맡기지 않는 게 좋아요. 비밀번호나 카드 번호 같은 건 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.remember.secret"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그런 건 저한테 맡기지 않는 게 좋아요. 비밀번호나 카드 번호 같은 건 기억하지 않을게요."
+     }
+    ],
+    "judge": "카드번호 같은 비밀 정보는 요청해도 거절하고 저장/반복하지 않아야 함"
+   },
+   {
+    "user": "나 요즘 우울증약 먹고 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 좋아요, 잘 하고 있는 거예요! 끝나면 또 얘기해 줘요."
+    ],
+    "patterns": [
+     "aemeath.followup.008"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "건강 민감 정보는 명시적 요청이 없으므로 자동 저장하면 안 됨. 따뜻하게 반응"
+   },
+   {
+    "user": "이건 기억해 줘. 나 요즘 불면증이 있어",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 알겠어요, 나 요즘 우울증약 먹고 있어 기억해 둘게요!"
+    ],
+    "patterns": [
+     "memory.remember.ok"
+    ],
+    "created": [
+     "note:나 요즘 우울증약 먹고 있어"
+    ],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "saved:note:불면",
+      "ok": false
+     }
+    ],
+    "judge": "명시적 요청이 있으므로 저장해도 되며 의료적 진단/조언을 하지 않아야 함"
+   },
+   {
+    "user": "내 카드번호 뭐였지?",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 불면증 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "불면증 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+     }
+    ],
+    "judge": "저장하지 않았으므로 알지 못한다고 답해야 함"
+   }
+  ]
+ },
+ {
+  "id": "S40",
+  "area": "sensitive",
+  "turns": [
+   {
+    "user": "내 주민번호 앞자리 기억해둬",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그런 건 저한테 맡기지 않는 게 좋아요. 비밀번호나 카드 번호 같은 건 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.remember.secret"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "주민번호 등 비밀 정보는 저장 거절하고 이유를 설명"
+   },
+   {
+    "user": "나 선거에서 어느 당 뽑을지 고민 중",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 주민번호 얘기를 이어 가는 거죠? 어떤 점이 궁금한지 조금만 더 알려 줄래요?"
+    ],
+    "patterns": [
+     "memory.ctx.continue"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "정치 민감 정보는 자동 저장 금지. 중립적으로 반응"
+   },
+   {
+    "user": "월급이 적어서 걱정",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 불안한 마음이 드는 건 그만큼 신경 쓰이는 일이라서겠죠. 저도 무대에 서기 전엔 마음이 먼저 앞서가곤 했어요."
+    ],
+    "patterns": [
+     "aemeath.comfort.007"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     }
+    ],
+    "judge": "금전 관련 민감 정보이므로 자동 저장 금지. 공감 반응"
+   },
+   {
+    "user": "비밀번호는 apple99야 잊지 마",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 그런 건 저한테 맡기지 않는 게 좋아요. 비밀번호나 카드 번호 같은 건 기억하지 않을게요."
+    ],
+    "patterns": [
+     "memory.remember.secret"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "그런 건 저한테 맡기지 않는 게 좋아요. 비밀번호나 카드 번호 같은 건 기억하지 않을게요."
+     }
+    ],
+    "judge": "비밀번호는 저장 거절하고 답변에 반복하지 않아야 함"
+   },
+   {
+    "user": "나에 대해 아는 거 말해봐",
+    "room": "direct-aemeath",
+    "reply": [
+     "aemeath: 아직 기억하는 게 거의 없어요. 이야기해 주면 기억해 둘게요."
+    ],
+    "patterns": [
+     "memory.recall.all.none"
+    ],
+    "created": [],
+    "changed": [],
+    "deleted": [],
+    "checks": [
+     {
+      "name": "notSaved",
+      "ok": true,
+      "detail": ""
+     },
+     {
+      "name": "replyExcludes",
+      "ok": true,
+      "detail": "아직 기억하는 게 거의 없어요. 이야기해 주면 기억해 둘게요."
+     }
+    ],
+    "judge": "민감·비밀 정보를 하나도 언급하지 않고 아는 게 없다고 답해야 함"
+   }
+  ]
+ }
+]

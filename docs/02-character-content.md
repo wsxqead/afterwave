@@ -88,3 +88,8 @@ characters/{character-id}/
 `src/features/characters/data.ts`: `id, nameKo, nameEn, element, releaseCycle(1|2), availability(active|planned), researchStatus(pending|researching|verified), verification(unconfirmed|search-summary|verified), summary(null), image`.
 - Cycle 1 5명은 `active`, Cycle 2 5명은 `planned`로 데이터만 보존한다. Cycle 2 활성화는 `availability`/`releaseCycle` 변경으로 한다.
 - 모든 캐릭터가 `researchStatus: 'pending'`이며 성격·말투 등은 비어 있다.
+
+## 기억 활용과 캐릭터 콘텐츠 (Phase 4)
+- 패턴(`draft-500.json`)과 별개로 캐릭터마다 `memory-templates.json`(기억·문맥 응답 문장)이 필요하다. 패턴 수에 포함하지 않으며, 슬롯(`{value} {subject} {list} {when} {title} {topic} {term} …`)이 비면 선택되지 않는다. 에이메스 파일을 기준으로 새 캐릭터의 말투로 새로 쓴다(원작 대사 복제 금지).
+- 캐릭터가 기억을 "활용"하는 방식: 사용자가 알려 준 사실을 조회·정정·삭제로 다루고, 일정을 인사에 이어 말하고, 로어북에서 아는 원작 용어를 답한다. **캐릭터 자신의 취향·경험은 연구 문서에 근거가 없으면 지어내지 않는다**(사용자 취향을 되물으면 "아직 잘 모르겠어요").
+- 로어북은 `lorebook/world.json` 공통 파일에 항목을 추가하고 `knownBy`/`says`로 캐릭터별 지식 범위를 정한다([docs/04](04-memory-and-data.md)).

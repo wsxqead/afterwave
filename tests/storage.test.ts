@@ -79,12 +79,12 @@ describe.each(harnesses)('StorageDriver 계약: $name', ({ make }) => {
   it('빈 저장소는 profile/settings가 null이고 대화가 없다', async () => {
     const { d } = await fresh();
     const r = await d.load();
-    expect(r).toEqual({ profile: null, settings: null, conversations: [], messages: {} });
+    expect(r).toEqual({ profile: null, settings: null, conversations: [], messages: {}, memories: [] });
   });
 
   it('쓴 데이터가 다시 열어도 같은 순서로 복원된다(발화자·감정·시각·패턴)', async () => {
     const { h, d } = await fresh();
-    const settings = { defaultMode: 'visual' as const, themeMode: 'dark' as const, featuredId: 'lily', devDiagnostics: true };
+    const settings = { defaultMode: 'visual' as const, themeMode: 'dark' as const, featuredId: 'lily', devDiagnostics: true, memoryAutoSave: true };
     await d.apply([
       { t: 'profile', value: { nickname: '하늘' } },
       { t: 'settings', value: settings },
@@ -142,7 +142,7 @@ describe.each(harnesses)('StorageDriver 계약: $name', ({ make }) => {
     const { d } = await fresh();
     await d.apply([
       { t: 'profile', value: { nickname: 'n' } },
-      { t: 'settings', value: { defaultMode: 'messenger', themeMode: 'light', featuredId: null, devDiagnostics: false } },
+      { t: 'settings', value: { defaultMode: 'messenger', themeMode: 'light', featuredId: null, devDiagnostics: false, memoryAutoSave: true } },
       { t: 'putConversation', conversation: conv('c1') },
       { t: 'putMessage', seq: 0, message: msg('m', 'c1') },
     ]);
@@ -154,7 +154,7 @@ describe.each(harnesses)('StorageDriver 계약: $name', ({ make }) => {
     expect((await d.stats()).messages).toBe(0);
     await d.clearAll();
     r = await d.load();
-    expect(r).toEqual({ profile: null, settings: null, conversations: [], messages: {} });
+    expect(r).toEqual({ profile: null, settings: null, conversations: [], messages: {}, memories: [] });
   });
 
   it('쓰기 도중 실패하면 같은 묶음의 앞선 쓰기도 취소된다(원자성)', async () => {
@@ -168,13 +168,13 @@ describe.each(harnesses)('StorageDriver 계약: $name', ({ make }) => {
   it('replaceAll은 기존 데이터를 통째로 교체하고, 실패하면 기존 데이터를 유지한다', async () => {
     const { d } = await fresh();
     await d.apply([{ t: 'putConversation', conversation: conv('old') }, { t: 'putMessage', seq: 0, message: msg('o', 'old') }]);
-    const settings = { defaultMode: 'messenger' as const, themeMode: 'system' as const, featuredId: null, devDiagnostics: false };
-    await d.replaceAll({ profile: { nickname: 'x' }, settings, conversations: [conv('new')], messages: { new: [msg('n1', 'new'), msg('n2', 'new')] } });
+    const settings = { defaultMode: 'messenger' as const, themeMode: 'system' as const, featuredId: null, devDiagnostics: false, memoryAutoSave: true };
+    await d.replaceAll({ profile: { nickname: 'x' }, settings, conversations: [conv('new')], messages: { new: [msg('n1', 'new'), msg('n2', 'new')] }, memories: [] });
     let r = await d.load();
     expect(r.conversations.map((c) => c.id)).toEqual(['new']);
     expect(r.messages['new']!.map((m) => m.id)).toEqual(['n1', 'n2']);
     await expect(
-      d.replaceAll({ profile: { nickname: 'y' }, settings, conversations: [conv('bad')], messages: { bad: [null as never] } }),
+      d.replaceAll({ profile: { nickname: 'y' }, settings, conversations: [conv('bad')], messages: { bad: [null as never] }, memories: [] }),
     ).rejects.toBeDefined();
     r = await d.load();
     expect(r.conversations.map((c) => c.id)).toEqual(['new']);

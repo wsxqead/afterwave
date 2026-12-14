@@ -7,6 +7,9 @@ import { extractUserName, hasNegation, looksLikeQuestion, normalize } from './no
 import { analyzeTraits, endsWithPrompt, splitClauses } from './traits';
 import { reaskedSlot, withoutReask } from './reask';
 import { fallbackKind, type FallbackKind } from './fallback';
+import { buildContext, focusTerm, resolveEllipsis, TOPICS, type Ellipsis } from './context';
+import { ACK_KINDS, answerFor, pickTemplate, savedKey, savedMemory, scheduleFollowup, visibleFor, type MemoryTemplates } from './memoryLayer';
+import { asksAboutTerm, knows, loreSay, searchLore } from '@/lorebook';
 
 export type PatternContent = Readonly<Record<string, readonly DialoguePattern[]>>;
 
@@ -17,6 +20,10 @@ export interface OfflineEngineOptions {
   rng?: () => number;
   /** 캐릭터 id → 사용자가 부르는 이름(호칭 제거용). 예: 하이 에이메스 → 하이 */
   callNames?: Readonly<Record<string, readonly string[]>>;
+  /** 캐릭터 id → 기억·문맥 응답 템플릿. 없는 캐릭터는 기억 응답을 만들지 않고 기존 방식대로 처리한다 */
+  templates?: Readonly<Record<string, MemoryTemplates>>;
+  /** Phase 4 이전 동작(문맥 해소·로어북·기억 템플릿 없음). 수정 전후 비교 평가용이며 앱은 쓰지 않는다. */
+  legacy?: boolean;
   onDebug?: (debug: DialogueDebug, request: DialogueRequest, speakerId: string) => void;
 }
 
@@ -75,6 +82,48 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
     const normalized = normalize(raw);
     const mine = req.history.filter((m: ChatMessage) => m.role === 'character' && m.characterId === speakerId);
     const prev = mine[mine.length - 1];
+    const now0 = req.context?.now ?? Date.now();
+    const tpl = opts.legacy ? undefined : opts.templates?.[speakerId];
+    const memEvents = req.context?.memory?.events ?? [];
+    const visible = req.context?.memory ? visibleFor(req.context.memory.memories, speakerId, req.conversation) : [];
+    // 현재 입력을 뺀 이전 대화로 문맥을 만든다
+    const last = req.history[req.history.length - 1];
+    const prior = last && last.role === 'user' && last.text === req.userMessage.text ? req.history.slice(0, -1) : req.history;
+    const cctx = buildContext(prior, now0);
+    const memDebug: NonNullable<DialogueDebug['memory']> = { topic: cctx.topics[0] ? TOPICS[cctx.topics[0]].label : null, resolved: null, events: memEvents.map((e) => e.type), used: [], lore: null, notes: [] };
+    const recentLines = mine.slice(-RECENT_WINDOW).map((m) => m.text);
+    /** 기억·문맥 템플릿으로 응답을 확정한다(패턴 매칭을 거치지 않는 응답) */
+    const templateTurn = (key: string, slots: Record<string, string | undefined>, why: string, usedIds: string[] = []): DialogueTurn | null => {
+      if (!tpl) return null;
+      const line = pickTemplate(tpl, key, slots, rng, [...recentLines, ...(req.context?.avoidTexts ?? [])]);
+      if (!line) return null;
+      memDebug.used = usedIds;
+      memDebug.notes.push(why);
+      const debug: DialogueDebug = {
+        engine: 'offline-patterns', patternId: `memory.${key}`, intent: why, score: 1, threshold: MATCH_THRESHOLD, responseId: `memory.${key}`, emotion: line.emotion,
+        matchFailed: false, reason: 'match', usedContext: true, focus: null, normalized, candidates: [], notes: [why], memory: memDebug,
+      };
+      opts.onDebug?.(debug, req, speakerId);
+      return { speakerId, text: line.text, emotion: line.emotion, mock: false, patternId: `memory.${key}`, debug, usedMemoryIds: usedIds };
+    };
+    // 기억 명령(조회·삭제·정정·기억 요청·확인)은 일반 패턴 매칭과 분리해 먼저 처리한다
+    if (tpl) {
+      const ans = answerFor(memEvents);
+      if (ans) {
+        const t = templateTurn(ans.key, ans.slots, ans.note, ans.used);
+        if (t) return t;
+      }
+      // 생일이 "오늘"이 아닌데 생일 축하 패턴(오늘이 생일이라고 가정)으로 답하면 사용자가 알려 준 날짜와 어긋난다 → 저장 확인으로 답한다
+      const sv0 = savedMemory(memEvents);
+      if (sv0?.kind === 'birthday' && sv0.date?.month) {
+        const d = new Date(now0);
+        if (!(d.getMonth() + 1 === sv0.date.month && d.getDate() === sv0.date.day)) {
+          const sk = savedKey(sv0);
+          const t = templateTurn(sk.key, sk.slots, '생일 저장: 오늘이 생일이 아니어서 생일 축하 패턴 대신 저장 확인으로 응답');
+          if (t) return t;
+        }
+      }
+    }
     const ctx: MatchContext = {
       kind: req.conversation.kind,
       firstConversation: mine.length === 0,
@@ -111,7 +160,52 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
 
     let ranked = evaluate(raw);
     const notes: string[] = [];
+    // 생략·지시어 입력("너는?", "그것도 좋아해?")은 문맥으로 풀어 쓴 문장으로 다시 평가한다. 원문보다 낮거나 임계값 미만이면 쓰지 않는다.
+    const ell: Ellipsis | null = opts.legacy ? null : resolveEllipsis(raw, cctx, prior);
+    if (ell?.kind === 'return' && tpl) {
+      const fact = ell.subject;
+      const t = templateTurn(fact ? 'ctx.return.fact' : 'ctx.return', { topic: ell.term ?? (ell.topic ? TOPICS[ell.topic].label : undefined), subject: fact ?? undefined }, '이전 주제로 복귀');
+      if (t) return t;
+    }
+    if (ell?.resolved) {
+      const alt = evaluate(ell.resolved);
+      const a = alt[0]?.score ?? 0;
+      const r0 = ranked[0]?.score ?? 0;
+      // 기존 패턴(직전 응답 문맥 조건 등)이 이미 임계값 이상으로 맞았다면 그대로 둔다. 풀어쓴 문장은 원문이 맞지 않을 때만 쓴다.
+      const top0 = ranked[0];
+      // 직전 응답이 기억·로어북 템플릿이라 패턴 문맥이 없거나, 문맥 없이 맞은 일반 후속 패턴이면 사용자가 말한 주제로 풀어쓴 문장을 우선한다
+      const prevSynthetic = !!prev?.patternId && /^(memory|lorebook)\./.test(prev.patternId);
+      const genericFollowup = !!top0 && top0.pattern.category === 'followup' && !top0.usedContext;
+      const preferResolved = ell.kind === 'you-too' && !!ell.subject && (prevSynthetic || genericFollowup);
+      if ((r0 < MATCH_THRESHOLD || preferResolved) && a >= MATCH_THRESHOLD + 0.05) {
+        ranked = alt;
+        memDebug.resolved = ell.resolved;
+        notes.push(`문맥 해소(${ell.kind}): 「${raw.trim()}」→「${ell.resolved}」`);
+      } else {
+        notes.push(`문맥 해소 시도(${ell.kind}) 「${ell.resolved}」 점수 ${a.toFixed(2)} — 채택하지 않음`);
+        // 사용자가 말한 취향을 되묻는 "너는?"인데 알 수 있는 정보가 없으면 엉뚱한 일반 후속 답 대신 솔직하게 답한다
+        if (preferResolved && tpl) {
+          const t = templateTurn('ctx.you-unknown', { subject: ell.subject ?? undefined }, '"너는?" — 사용자가 말한 취향에 대한 캐릭터 정보가 없어 지어내지 않고 되물음');
+          if (t) return t;
+        }
+      }
+    }
     let focus: string | null = null;
+
+    // 직전 사용자 발화와 이어 말한 입력: 현재 입력만으로는 맞지 않을 때 직전 발화와 합쳐 다시 평가한다(임계값은 그대로, 합쳐 평가한 쪽이 충분히 높을 때만)
+    if (!opts.legacy && !ell?.resolved && (ranked[0]?.score ?? 0) < MATCH_THRESHOLD && cctx.lastUser && prior.length > 0 && raw.length <= 40) {
+      const lastMsg = prior[prior.length - 1];
+      const recentUser = lastMsg?.role === 'character' ? prior[prior.length - 2] : lastMsg;
+      if (recentUser?.role === 'user' && recentUser.text !== raw) {
+        const comb = evaluate(`${recentUser.text} ${raw}`);
+        const cb = comb[0];
+        if (cb && cb.score >= MATCH_THRESHOLD + 0.1 && cb.pattern.id !== prev?.patternId) {
+          ranked = comb;
+          memDebug.resolved = `${recentUser.text} ${raw}`;
+          notes.push(`직전 발화와 합쳐 평가: 「${recentUser.text}」+「${raw.trim()}」 → ${cb.pattern.id} (${cb.score.toFixed(2)})`);
+        }
+      }
+    }
 
     // 복합 의도: 절을 나눠 현재 요청(또는 현재 상태)을 담은 절을 우선한다. 임계값은 낮추지 않는다.
     const clauses = splitClauses(raw);
@@ -163,6 +257,60 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       usedContext = best.usedContext;
       notes.push(...best.notes);
     } else {
+      // 패턴이 맞지 않을 때의 기억·문맥 응답: ① 방금 저장한 기억 확인 ② 로어북 ③ 생략·지시어 되묻기
+      const dup = memEvents.find((e) => e.type === 'duplicate');
+      if (dup && 'memory' in dup && tpl) {
+        const t = templateTurn('saved.duplicate', { subject: dup.memory.subject, value: dup.memory.value }, '이미 저장된 기억과 같은 말');
+        if (t) return t;
+      }
+      const sv = savedMemory(memEvents);
+      if (sv && tpl) {
+        const sk = savedKey(sv);
+        const t = templateTurn(sk.key, sk.slots, '새 기억 저장 확인(패턴 매칭 실패)');
+        if (t) return t;
+      }
+      if (!opts.legacy && asksAboutTerm(raw)) {
+        const hit = searchLore(raw)[0];
+        if (hit) {
+          if (knows(hit.entry, speakerId)) {
+            const say = loreSay(hit.entry, speakerId, rng, recentLines);
+            if (say) {
+              memDebug.lore = hit.entry.id;
+              memDebug.notes.push(`로어북 「${hit.entry.name}」(${hit.entry.provenance}, 신뢰도 ${hit.entry.reliability}, 초안)`);
+              const debug: DialogueDebug = {
+                engine: 'offline-patterns', patternId: `lorebook.${hit.entry.id}`, intent: `로어북: ${hit.entry.name}`, score: 1, threshold: MATCH_THRESHOLD, responseId: `lorebook.${hit.entry.id}`,
+                emotion: say.emotion, matchFailed: false, reason: 'match', usedContext: false, focus: hit.term, normalized, candidates: ranked.slice(0, 3).map((x) => ({ patternId: x.pattern.id, score: Number(x.score.toFixed(3)) })), notes: [...notes], memory: memDebug,
+              };
+              opts.onDebug?.(debug, req, speakerId);
+              return { speakerId, text: say.text, emotion: say.emotion, mock: false, patternId: `lorebook.${hit.entry.id}`, debug };
+            }
+          }
+          const t = templateTurn('lore.unknown', { term: hit.term }, `로어북에 있지만 이 캐릭터는 모르는 항목: ${hit.entry.id}`);
+          if (t) return t;
+        }
+      }
+      if (ell && tpl) {
+        const topicLabel = ell.topic ? TOPICS[ell.topic].label : ell.kind === 'another' || ell.kind === 'why' ? (focusTerm(cctx.lastUser ?? '', names) ?? undefined) : undefined;
+        const key =
+          ell.kind === 'you-too' ? (ell.subject ? 'ctx.you-unknown' : topicLabel ? 'ctx.you-unknown.topic' : 'ctx.ambiguous')
+          : ell.kind === 'that' ? (ell.subject ? 'ctx.that' : 'ctx.ambiguous')
+          : ell.kind === 'why' ? (topicLabel ? 'ctx.why' : 'ctx.ambiguous')
+          : ell.kind === 'another' ? (topicLabel ? 'ctx.another' : 'ctx.ambiguous')
+          : null;
+        if (key) {
+          const t = templateTurn(key, { subject: ell.subject ?? undefined, topic: topicLabel }, `생략·지시어(${ell.kind}) — 맞는 패턴이 없어 문맥을 짚어 되물음`);
+          if (t) return t;
+        }
+      }
+      // 직전 사용자 발화가 있는 짧은 이어 말하기: 직전 이야기의 중심 단어를 짚어 구체적으로 되묻는다(상담원식 일반 폴백 대신)
+      const lastUserText = cctx.lastUser;
+      if (tpl && !ell && lastUserText && raw.length <= 40 && prev?.patternId !== 'memory.ctx.continue') {
+        const term = focusTerm(lastUserText, names);
+        if (term) {
+          const t = templateTurn('ctx.continue', { term }, `직전 이야기(「${lastUserText}」)의 중심 단어「${term}」를 짚어 이어 가기를 되물음`);
+          if (t) return t;
+        }
+      }
       // 확실히 해석할 수 없으면 상황을 단정하지 않고 재질문/모르는 정보 응답을 쓴다.
       const negated = ranked.some((s) => s.negated) || (hasNegation(normalized) && !best);
       const ask = fallbacks.find((p) => p.intent.includes('재질문')) ?? fallbacks[0];
@@ -264,6 +412,29 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
         emotion = chosen.responses[0]!.emotion;
       }
     }
+    // 패턴이 맞은 응답 뒤에 기억을 활용한 짧은 문장을 덧붙인다(저장 확인·일정 후속)
+    let text = picked.text;
+    const usedIds: string[] = [];
+    if (reason === 'match' && tpl && !rephrase) {
+      const sv = savedMemory(memEvents);
+      if (sv && ACK_KINDS.has(sv.kind)) {
+        const ack = pickTemplate(tpl, `ack.${sv.kind}`, {}, rng);
+        if (ack) {
+          text = `${text} ${ack.text}`;
+          memDebug.notes.push(`저장 확인 덧붙임(${sv.kind})`);
+        }
+      }
+      if (chosen.category === 'greeting' && !chosen.conditions.includes('first_conversation')) {
+        const fu = scheduleFollowup(visible, now0);
+        const line = fu ? pickTemplate(tpl, fu.key, fu.slots, rng, recentLines) : null;
+        if (fu && line) {
+          text = `${text} ${line.text}`;
+          usedIds.push(...fu.used);
+          memDebug.notes.push(fu.note);
+        }
+      }
+    }
+    memDebug.used = usedIds;
     const debug: DialogueDebug = {
       engine: 'offline-patterns',
       patternId: chosen.id,
@@ -279,14 +450,20 @@ export function createOfflineEngine(opts: OfflineEngineOptions): DialogueEngine 
       normalized,
       candidates: ranked.slice(0, 3).map((s) => ({ patternId: s.pattern.id, score: Number(s.score.toFixed(3)) })),
       notes,
+      memory: memDebug,
     };
     opts.onDebug?.(debug, req, speakerId);
-    return { speakerId, text: picked.text, emotion, mock: false, patternId: chosen.id, debug };
+    return { speakerId, text, emotion, mock: false, patternId: chosen.id, debug, usedMemoryIds: usedIds };
   };
 
   return {
     respond(req: DialogueRequest): DialogueTurn[] {
-      const speakers = pickMockResponders(req.conversation.participantIds, req.userMessage.targetId, req.conversation.kind);
+      let speakers = pickMockResponders(req.conversation.participantIds, req.userMessage.targetId, req.conversation.kind);
+      // 기억 명령(조회·삭제·정정 등)은 한 캐릭터만 답한다(단체방에서 확인 응답이 여러 번 나오지 않도록)
+      if (speakers.length > 1 && answerFor(req.context?.memory?.events ?? [])) {
+        const first = speakers.find((id) => opts.templates?.[id]) ?? speakers[0]!;
+        speakers = [first];
+      }
       return speakers.flatMap((speakerId) => {
         const patterns = opts.content[speakerId];
         if (patterns?.length) return [patternTurn(speakerId, patterns, req)];

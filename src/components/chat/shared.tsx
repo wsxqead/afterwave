@@ -26,9 +26,12 @@ export function DiagLine({ debug }: { debug?: DialogueDebug }) {
   const { c } = useTheme();
   if (!on || !debug) return null;
   const text = `${debug.matchFailed ? 'MISS' : 'HIT'} ${debug.patternId ?? '-'} · ${debug.intent ?? '-'} · ${debug.score.toFixed(2)}/${debug.threshold} · ${debug.responseId ?? '-'} · ${debug.emotion} · ${debug.reason} · 문맥 ${debug.usedContext ? '사용' : '없음'}${debug.focus ? ` · 기준 절「${debug.focus}」` : ''}`;
+  const m = debug.memory;
+  const memText = m ? `기억·문맥: 주제 ${m.topic ?? '-'}${m.resolved ? ` · 풀어쓴 문장「${m.resolved}」` : ''} · 이벤트 ${m.events.join(',') || '없음'} · 사용한 기억 ${m.used.length}개${m.lore ? ` · 로어북 ${m.lore}` : ''}${m.notes.length ? ` · ${m.notes.join(' / ')}` : ''}` : null;
   return (
     <Text accessibilityLabel="진단 정보" style={{ color: c.textFaint, fontSize: 10, marginTop: 2 }}>
       {text}
+      {memText ? `\n${memText}` : ''}
     </Text>
   );
 }

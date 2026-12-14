@@ -1,5 +1,6 @@
 import type { ChatMessage, Conversation } from '@/types';
-import { toStoredConversation, toStoredMessage } from './serialize';
+import type { Memory } from '@/memory/types';
+import { toStoredConversation, toStoredMemory, toStoredMessage } from './serialize';
 import {
   SCHEMA_VERSION,
   UnsupportedSchemaError,
@@ -55,6 +56,35 @@ CREATE TABLE IF NOT EXISTS messages (
 CREATE INDEX IF NOT EXISTS idx_messages_conv ON messages (conversation_id, seq);
 `;
 
+const SCHEMA_V2 = `
+CREATE TABLE IF NOT EXISTS memories (
+  id TEXT PRIMARY KEY NOT NULL,
+  kind TEXT NOT NULL,
+  subject TEXT NOT NULL,
+  value TEXT NOT NULL,
+  category TEXT,
+  scope TEXT NOT NULL,
+  character_id TEXT,
+  conversation_id TEXT,
+  source TEXT NOT NULL,
+  source_message_id TEXT,
+  source_conversation_id TEXT,
+  source_deleted INTEGER NOT NULL DEFAULT 0,
+  confidence REAL NOT NULL,
+  importance INTEGER NOT NULL,
+  created_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL,
+  last_used_at INTEGER,
+  edited INTEGER NOT NULL DEFAULT 0,
+  past INTEGER NOT NULL DEFAULT 0,
+  date_json TEXT,
+  previous_value TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_memories_scope ON memories (scope, character_id);
+CREATE INDEX IF NOT EXISTS idx_memories_conv ON memories (conversation_id);
+CREATE INDEX IF NOT EXISTS idx_memories_source ON memories (source_conversation_id);
+`;
+
 /**
  * 스키마 마이그레이션. 인덱스 n은 "버전 n으로 올리는" 단계. 새 버전은 항목을 추가한다.
  * 모든 단계는 하나의 트랜잭션 안에서 실행되어 도중에 실패하면 이전 상태가 유지된다.
@@ -62,6 +92,7 @@ CREATE INDEX IF NOT EXISTS idx_messages_conv ON messages (conversation_id, seq);
 const MIGRATIONS: ((db: SqlDb) => Promise<void>)[] = [
   async () => undefined, // 0: 미사용
   async (db) => db.exec(SCHEMA_V1), // 1
+  async (db) => db.exec(SCHEMA_V2), // 2: 사용자 기억
 ];
 
 interface ConvRow { id: string; kind: string; title: string; settings: string | null; created_at: number; updated_at: number }
@@ -69,6 +100,29 @@ interface PartRow { conversation_id: string; character_id: string }
 interface MsgRow {
   id: string; conversation_id: string; role: string; character_id: string | null; text: string; emotion: string | null;
   created_at: number; mock: number; pattern_id: string | null;
+}
+
+interface MemRow {
+  id: string; kind: string; subject: string; value: string; category: string | null; scope: string; character_id: string | null; conversation_id: string | null;
+  source: string; source_message_id: string | null; source_conversation_id: string | null; source_deleted: number; confidence: number; importance: number;
+  created_at: number; updated_at: number; last_used_at: number | null; edited: number; past: number; date_json: string | null; previous_value: string | null;
+}
+const MEM_COLS = 'id, kind, subject, value, category, scope, character_id, conversation_id, source, source_message_id, source_conversation_id, source_deleted, confidence, importance, created_at, updated_at, last_used_at, edited, past, date_json, previous_value';
+
+function rowToMemory(r: MemRow): Memory {
+  const m: Memory = { id: r.id, kind: r.kind as Memory['kind'], subject: r.subject, value: r.value, scope: r.scope as Memory['scope'], source: r.source as Memory['source'], confidence: r.confidence, importance: r.importance, createdAt: r.created_at, updatedAt: r.updated_at };
+  if (r.category !== null) m.category = r.category;
+  if (r.character_id !== null) m.characterId = r.character_id;
+  if (r.conversation_id !== null) m.conversationId = r.conversation_id;
+  if (r.source_message_id !== null) m.sourceMessageId = r.source_message_id;
+  if (r.source_conversation_id !== null) m.sourceConversationId = r.source_conversation_id;
+  if (r.source_deleted) m.sourceDeleted = true;
+  if (r.last_used_at !== null) m.lastUsedAt = r.last_used_at;
+  if (r.edited) m.edited = true;
+  if (r.past) m.past = true;
+  if (r.date_json) m.date = JSON.parse(r.date_json) as Memory['date'];
+  if (r.previous_value !== null) m.previousValue = r.previous_value;
+  return m;
 }
 
 const MSG_COLS = 'id, conversation_id, seq, role, character_id, text, emotion, created_at, mock, pattern_id';
@@ -133,7 +187,8 @@ export class SqlDriver implements StorageDriver {
       if (r.pattern_id !== null) m.patternId = r.pattern_id;
       list.push(m);
     }
-    return { profile: get<ProfileData>('profile'), settings: get<AppSettingsData>('settings'), conversations, messages };
+    const memRows = await db.all<MemRow>(`SELECT ${MEM_COLS} FROM memories ORDER BY created_at, id`);
+    return { profile: get<ProfileData>('profile'), settings: get<AppSettingsData>('settings'), conversations, messages, memories: memRows.map(rowToMemory) };
   }
 
   private async applyOp(op: WriteOp): Promise<void> {
@@ -154,6 +209,9 @@ export class SqlDriver implements StorageDriver {
         return;
       }
       case 'deleteConversation':
+        // 기억: 대화방 범위는 삭제, 나머지는 원본 참조만 정리(memory/lifecycle.ts와 같은 규칙)
+        await db.run("DELETE FROM memories WHERE scope = 'conversation' AND conversation_id = ?", [op.id]);
+        await db.run('UPDATE memories SET source_message_id = NULL, source_conversation_id = NULL, source_deleted = 1 WHERE source_conversation_id = ?', [op.id]);
         await db.run('DELETE FROM messages WHERE conversation_id = ?', [op.id]);
         await db.run('DELETE FROM conversation_participants WHERE conversation_id = ?', [op.id]);
         return db.run('DELETE FROM conversations WHERE id = ?', [op.id]);
@@ -167,9 +225,23 @@ export class SqlDriver implements StorageDriver {
         for (const id of op.ids) await db.run('DELETE FROM messages WHERE id = ?', [id]);
         return;
       case 'clearConversations':
+        await db.run("DELETE FROM memories WHERE scope = 'conversation'");
+        await db.run('UPDATE memories SET source_message_id = NULL, source_conversation_id = NULL, source_deleted = 1 WHERE source_message_id IS NOT NULL OR source_conversation_id IS NOT NULL');
         await db.run('DELETE FROM messages');
         await db.run('DELETE FROM conversation_participants');
         return db.run('DELETE FROM conversations');
+      case 'putMemory': {
+        const m = toStoredMemory(op.memory);
+        return db.run(`INSERT OR REPLACE INTO memories (${MEM_COLS}) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, [
+          m.id, m.kind, m.subject, m.value, m.category ?? null, m.scope, m.characterId ?? null, m.conversationId ?? null, m.source, m.sourceMessageId ?? null, m.sourceConversationId ?? null,
+          m.sourceDeleted ? 1 : 0, m.confidence, m.importance, m.createdAt, m.updatedAt, m.lastUsedAt ?? null, m.edited ? 1 : 0, m.past ? 1 : 0, m.date ? JSON.stringify(m.date) : null, m.previousValue ?? null,
+        ]);
+      }
+      case 'deleteMemories':
+        for (const id of op.ids) await db.run('DELETE FROM memories WHERE id = ?', [id]);
+        return;
+      case 'clearMemories':
+        return db.run('DELETE FROM memories');
     }
   }
 
@@ -181,7 +253,8 @@ export class SqlDriver implements StorageDriver {
 
   replaceAll(s: Snapshot): Promise<void> {
     return this.d.transaction(async () => {
-      await this.applyOp({ t: 'clearConversations' });
+      await this.clearConversationTables();
+      await this.d.run('DELETE FROM memories');
       await this.applyOp({ t: 'profile', value: s.profile });
       await this.applyOp({ t: 'settings', value: s.settings });
       for (const c of s.conversations) {
@@ -191,12 +264,20 @@ export class SqlDriver implements StorageDriver {
         const list = s.messages[c.id] ?? [];
         for (let i = 0; i < list.length; i++) await this.applyOp({ t: 'putMessage', message: list[i]!, seq: i });
       }
+      for (const memory of s.memories) await this.applyOp({ t: 'putMemory', memory });
     });
+  }
+
+  private async clearConversationTables(): Promise<void> {
+    await this.d.run('DELETE FROM messages');
+    await this.d.run('DELETE FROM conversation_participants');
+    await this.d.run('DELETE FROM conversations');
   }
 
   clearAll(): Promise<void> {
     return this.d.transaction(async () => {
-      await this.applyOp({ t: 'clearConversations' });
+      await this.clearConversationTables();
+      await this.d.run('DELETE FROM memories');
       await this.d.run("DELETE FROM kv WHERE key IN ('profile', 'settings')");
     });
   }
@@ -209,6 +290,7 @@ export class SqlDriver implements StorageDriver {
       direct: await one("SELECT COUNT(*) AS n FROM conversations WHERE kind = 'direct'"),
       group: await one("SELECT COUNT(*) AS n FROM conversations WHERE kind = 'group'"),
       messages: await one('SELECT COUNT(*) AS n FROM messages'),
+      memories: await one('SELECT COUNT(*) AS n FROM memories'),
       usedBytes: (await db.fileSize?.().catch(() => null)) ?? null,
       quotaBytes: null,
     };

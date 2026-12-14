@@ -1,6 +1,8 @@
 import { create } from 'zustand';
 import { getActiveCharacter } from '@/features/characters';
+import type { Memory } from '@/memory/types';
 import { useChat } from '@/stores/chat';
+import { useMemories } from '@/stores/memory';
 import { readPersistedSettings, useSettings } from '@/stores/settings';
 import { buildBackup, parseBackup, type BackupFile } from './backup';
 import { DEFAULT_APP_SETTINGS, DEFAULT_PROFILE } from './serialize';
@@ -92,6 +94,7 @@ export function sanitizeLoaded(r: LoadResult): { profile: ProfileData; settings:
     themeMode: s?.themeMode === 'light' || s?.themeMode === 'dark' || s?.themeMode === 'system' ? s.themeMode : DEFAULT_APP_SETTINGS.themeMode,
     featuredId: s?.featuredId && getActiveCharacter(s.featuredId) ? s.featuredId : null,
     devDiagnostics: s?.devDiagnostics === true,
+    memoryAutoSave: s?.memoryAutoSave !== false, // v1 데이터에는 없으므로 기본값(켜짐)
   };
   const nickname = typeof r.profile?.nickname === 'string' ? r.profile.nickname : DEFAULT_PROFILE.nickname;
   return { profile: { nickname }, settings };
@@ -101,13 +104,14 @@ function applyToMemory(snapshot: Snapshot) {
   withoutPersist(() => {
     useSettings.getState().loadSettings(snapshot.profile, snapshot.settings);
     useChat.getState().loadData(snapshot.conversations, snapshot.messages);
+    useMemories.getState().loadMemories(snapshot.memories);
   });
 }
 
 export function readSnapshot(): Snapshot {
   const { conversations, messages } = useChat.getState();
   const list = Object.values(conversations).sort((a, b) => a.createdAt - b.createdAt || a.id.localeCompare(b.id));
-  return { ...readPersistedSettings(), conversations: list, messages };
+  return { ...readPersistedSettings(), conversations: list, messages, memories: useMemories.getState().memories };
 }
 
 /** 앱 시작 시 한 번 호출. 실패하면 status = 'error' (재시도 가능). */
@@ -122,7 +126,7 @@ export async function initPersistence(makeDriver: () => StorageDriver): Promise<
     const loaded = await d.load();
     const { profile, settings } = sanitizeLoaded(loaded);
     driver = d;
-    applyToMemory({ profile, settings, conversations: loaded.conversations, messages: loaded.messages });
+    applyToMemory({ profile, settings, conversations: loaded.conversations, messages: loaded.messages, memories: loaded.memories });
     settingsJson = currentSettingsJson();
     unsubscribeSettings?.();
     unsubscribeSettings = useSettings.subscribe(onSettingsChanged);
@@ -183,6 +187,7 @@ export async function getStorageStats(): Promise<StorageStats> {
     direct: mem.conversations.filter((c) => c.kind === 'direct').length,
     group: mem.conversations.filter((c) => c.kind === 'group').length,
     messages: Object.values(mem.messages).reduce((n, l) => n + l.length, 0),
+    memories: mem.memories.length,
     usedBytes: null,
     quotaBytes: null,
   };
@@ -195,7 +200,7 @@ export async function getStorageStats(): Promise<StorageStats> {
 /** 개별 대화방 삭제: 저장소에서 먼저 지우고 성공하면 화면에서 제거한다. */
 export async function deleteConversationNow(id: string): Promise<void> {
   await commit((d) => d.apply([{ t: 'deleteConversation', id }]));
-  withoutPersist(() => useChat.getState().deleteConversation(id));
+  withoutPersist(() => useChat.getState().deleteConversation(id)); // 기억 화면 쪽 반영(lifecycle)은 chat 스토어가 함께 한다
 }
 
 /** 모든 대화 기록 삭제(프로필·설정 유지) */
@@ -207,13 +212,13 @@ export async function clearConversationsNow(): Promise<void> {
 /** 전체 데이터 초기화(대화·프로필·설정) */
 export async function resetAllNow(): Promise<void> {
   await commit((d) => d.clearAll());
-  applyToMemory({ profile: { ...DEFAULT_PROFILE }, settings: { ...DEFAULT_APP_SETTINGS }, conversations: [], messages: {} });
+  applyToMemory({ profile: { ...DEFAULT_PROFILE }, settings: { ...DEFAULT_APP_SETTINGS }, conversations: [], messages: {}, memories: [] });
   set({ saveError: null, needsResync: false });
 }
 
 export const createBackupData = (): BackupFile => buildBackup(readSnapshot());
 
-export type RestoreResult = { ok: true; summary: { direct: number; group: number; messages: number } } | { ok: false; error: string };
+export type RestoreResult = { ok: true; summary: { direct: number; group: number; messages: number; memories: number } } | { ok: false; error: string };
 
 /**
  * 백업 복원(현재 데이터를 교체). 전체 검증을 통과한 경우에만 저장소를 원자적으로 교체하고,
@@ -222,12 +227,43 @@ export type RestoreResult = { ok: true; summary: { direct: number; group: number
 export async function restoreBackupNow(text: string): Promise<RestoreResult> {
   const parsed = parseBackup(text);
   if (!parsed.ok) return { ok: false, error: parsed.error };
+  // v1 백업(기억 정보 없음)이면 현재 기억을 유지하되, 사라질 대화방·메시지를 가리키는 기억은 정리한다
+  const memories = parsed.snapshot.memories ?? keepMemoriesFor(parsed.snapshot.conversations.map((c) => c.id), new Set(Object.values(parsed.snapshot.messages).flat().map((m) => m.id)));
+  const snapshot: Snapshot = { ...parsed.snapshot, memories };
   try {
-    await commit((d) => d.replaceAll(parsed.snapshot));
+    await commit((d) => d.replaceAll(snapshot));
   } catch (e) {
     return { ok: false, error: `저장 중 오류가 발생해 복원하지 않았어요. 기존 데이터는 그대로예요. (${errMsg(e)})` };
   }
-  applyToMemory(parsed.snapshot);
+  applyToMemory(snapshot);
   set({ saveError: null, needsResync: false });
-  return { ok: true, summary: parsed.summary };
+  return { ok: true, summary: { ...parsed.summary, memories: memories.length } };
 }
+
+/** v1 백업을 복원할 때 현재 기억 중 남길 것: 대화방 범위 기억은 새 대화방에 없으면 버리고, 원본 참조는 사라진 것만 정리 */
+function keepMemoriesFor(conversationIds: readonly string[], messageIds: ReadonlySet<string>): Memory[] {
+  const ids = new Set(conversationIds);
+  const out: Memory[] = [];
+  for (const m of useMemories.getState().memories) {
+    if (m.scope === 'conversation' && !(m.conversationId && ids.has(m.conversationId))) continue;
+    const lost = (m.sourceConversationId && !ids.has(m.sourceConversationId)) || (m.sourceMessageId && !messageIds.has(m.sourceMessageId));
+    out.push(lost ? { ...m, sourceMessageId: undefined, sourceConversationId: undefined, sourceDeleted: true } : m);
+  }
+  return out;
+}
+
+/** 기억 관리 화면의 직접 등록·수정(저장 성공 후 화면 반영) */
+export async function saveMemoryNow(memory: Memory): Promise<void> {
+  await commit((d) => d.apply([{ t: 'putMemory', memory }]));
+  const list = useMemories.getState().memories;
+  withoutPersist(() => useMemories.getState().loadMemories(list.some((m) => m.id === memory.id) ? list.map((m) => (m.id === memory.id ? memory : m)) : [...list, memory]));
+}
+
+/** 기억 삭제(선택/범위별). 저장 성공 후 화면에서 지운다. */
+export async function deleteMemoriesNow(ids: readonly string[]): Promise<void> {
+  if (!ids.length) return;
+  await commit((d) => d.apply([{ t: 'deleteMemories', ids: [...ids] }]));
+  const del = new Set(ids);
+  withoutPersist(() => useMemories.getState().loadMemories(useMemories.getState().memories.filter((m) => !del.has(m.id))));
+}
+

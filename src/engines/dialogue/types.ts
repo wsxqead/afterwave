@@ -1,4 +1,5 @@
 import type { ChatMessage, ConversationKind, DialogueDebug, Emotion } from '@/types';
+import type { Memory, MemoryEvent } from '@/memory/types';
 
 export type { DialogueDebug };
 
@@ -15,6 +16,8 @@ export interface DialogueRequest {
     now?: number;
     /** 이번에 다시 쓰지 말아야 할 응답 문장 (응답 재생성 시 직전 응답) */
     avoidTexts?: readonly string[];
+    /** 기억 시스템: 전체 기억과 이 사용자 메시지에서 일어난 기억 이벤트. 캐릭터별 공개 범위는 엔진이 policy로 걸러 쓴다 */
+    memory?: { memories: readonly Memory[]; events: readonly MemoryEvent[] };
   };
 }
 
@@ -26,6 +29,8 @@ export interface DialogueTurn {
   mock: boolean;
   patternId?: string;
   debug?: DialogueDebug;
+  /** 이 응답에 실제로 쓴 기억 id(마지막 사용 시각 기록용) */
+  usedMemoryIds?: string[];
 }
 
 export interface DialogueEngine {

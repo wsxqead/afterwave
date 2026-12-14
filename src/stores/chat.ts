@@ -4,7 +4,10 @@ import { persist } from '@/storage/writer';
 import { getActiveCharacter } from '@/features/characters';
 import { isValidGroupSize } from '@/features/chat/policy';
 import { appEngine, typingDelay, type DialogueEngine } from '@/engines/dialogue';
+import { processUserMessage } from '@/memory/manager';
+import type { MemoryEvent } from '@/memory/types';
 import { DEFAULT_NICKNAME, useSettings } from './settings';
+import { useMemories } from './memory';
 
 interface ChatState {
   conversations: Record<string, Conversation>;
@@ -34,14 +37,17 @@ export const setDialogueEngine = (e: DialogueEngine) => {
   engine = e;
 };
 
+/** 부를 이름: 설정에서 직접 정한 이름 > 불러 달라고 한 호칭 > 알려 준 이름. 기본값("여행자")은 부르지 않는다 */
 const chosenName = () => {
   const n = useSettings.getState().nickname.trim();
-  return n && n !== DEFAULT_NICKNAME ? n : null; // 기본값("여행자")은 사용자가 정한 이름이 아니므로 부르지 않는다
+  if (n && n !== DEFAULT_NICKNAME) return n;
+  const mems = useMemories.getState().memories;
+  return mems.find((m) => m.kind === 'nickname' && m.scope === 'user')?.value ?? mems.find((m) => m.kind === 'name' && m.scope === 'user')?.value ?? null;
 };
 
 // 진행 중인 응답 타이머 (UI 연출용, 컴포넌트 상태 밖)
 const timers = new Map<string, ReturnType<typeof setTimeout>[]>();
-const lastRequest = new Map<string, { text: string; targetId: string | null }>();
+const lastRequest = new Map<string, { text: string; targetId: string | null; events: MemoryEvent[] }>();
 let seq = 0;
 const uid = (p: string) => `${p}-${Date.now().toString(36)}-${(seq++).toString(36)}`;
 
@@ -52,16 +58,16 @@ export const useChat = create<ChatState>((set, get) => {
     set((s) => ({ typing: { ...s.typing, [id]: [] } }));
   };
 
-  const startReplies = (id: string, text: string, targetId: string | null, avoidTexts: string[] = []) => {
+  const startReplies = (id: string, text: string, targetId: string | null, events: MemoryEvent[], avoidTexts: string[] = []) => {
     const conv = get().conversations[id];
     if (!conv) return;
     clearTimers(id);
-    lastRequest.set(id, { text, targetId });
+    lastRequest.set(id, { text, targetId, events });
     const turns = engine.respond({
       conversation: { id, kind: conv.kind, participantIds: conv.participantIds },
       userMessage: { text, targetId },
       history: get().messages[id] ?? [],
-      context: { userName: chosenName(), now: Date.now(), avoidTexts },
+      context: { userName: chosenName(), now: Date.now(), avoidTexts, memory: { memories: useMemories.getState().memories, events } },
     });
     const handles: ReturnType<typeof setTimeout>[] = [];
     let elapsed = 0;
@@ -72,6 +78,7 @@ export const useChat = create<ChatState>((set, get) => {
         setTimeout(() => set((s) => ({ typing: { ...s.typing, [id]: [...(s.typing[id] ?? []), turn.speakerId] } })), start),
         setTimeout(() => {
           const now = Date.now();
+          if (turn.usedMemoryIds?.length) useMemories.getState().touch(turn.usedMemoryIds, now);
           const msg: ChatMessage = {
             id: uid('m'),
             conversationId: id,
@@ -147,12 +154,14 @@ export const useChat = create<ChatState>((set, get) => {
         return { conversations, messages };
       });
       persist({ t: 'deleteConversation', id });
+      useMemories.getState().onConversationsDeleted([id]);
     },
     clearAll: () => {
       for (const id of Array.from(timers.keys())) clearTimers(id);
       lastRequest.clear();
       set({ conversations: {}, messages: {}, typing: {} });
       persist({ t: 'clearConversations' });
+      useMemories.getState().onConversationsDeleted('all');
     },
     loadData: (conversations, messages) => {
       for (const id of Array.from(timers.keys())) clearTimers(id);
@@ -178,13 +187,29 @@ export const useChat = create<ChatState>((set, get) => {
         conversations: { ...s.conversations, [id]: { ...s.conversations[id]!, updatedAt: now } },
       }));
       persist({ t: 'putMessage', message: msg, seq }, { t: 'putConversation', conversation: get().conversations[id]! });
-      startReplies(id, body, targetId);
+      // 기억: 사용자 메시지마다 한 번만 추출·반영한다(재생성·재시작은 재추출하지 않는다)
+      const conv = get().conversations[id]!;
+      const prevUser = [...(get().messages[id] ?? [])].slice(0, -1).reverse().find((m) => m.role === 'user');
+      const mem = useMemories.getState();
+      const result = processUserMessage({
+        text: body,
+        messageId: msg.id,
+        now,
+        conv,
+        prevUser: prevUser ? { id: prevUser.id, text: prevUser.text } : undefined,
+        autoSave: useSettings.getState().memoryAutoSave,
+        memories: mem.memories,
+        pending: mem.pending,
+        newId: () => uid('mem'),
+      });
+      mem.applyChanges(result);
+      startReplies(id, body, targetId, result.events);
     },
     stop: (id) => clearTimers(id),
     regenerate: (id) => {
       // 앱을 다시 열어 메모리의 마지막 요청이 없으면 저장된 마지막 사용자 메시지로 대신한다
       const lastUserMsg = [...(get().messages[id] ?? [])].reverse().find((m) => m.role === 'user');
-      const req = lastRequest.get(id) ?? (lastUserMsg ? { text: lastUserMsg.text, targetId: lastUserMsg.characterId ?? null } : undefined);
+      const req = lastRequest.get(id) ?? (lastUserMsg ? { text: lastUserMsg.text, targetId: lastUserMsg.characterId ?? null, events: [] as MemoryEvent[] } : undefined);
       if (!req) return;
       clearTimers(id);
       // 마지막 사용자 메시지 이후의 캐릭터 응답 제거 (같은 문장이 다시 나오지 않도록 기억해 둔다)
@@ -202,7 +227,7 @@ export const useChat = create<ChatState>((set, get) => {
         return { messages: { ...s.messages, [id]: list.slice(0, lastUser + 1) } };
       });
       persist({ t: 'deleteMessages', ids: removedIds });
-      startReplies(id, req.text, req.targetId, avoid);
+      startReplies(id, req.text, req.targetId, req.events, avoid);
     },
   };
 });

@@ -28,7 +28,7 @@ const restart = async (d: MemoryDriver) => {
   await flushWrites();
   await shutdownPersistence();
   useChat.setState({ conversations: {}, messages: {}, typing: {} });
-  useSettings.setState({ nickname: '여행자', defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false });
+  useSettings.setState({ nickname: '여행자', defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false, memoryAutoSave: true });
   await initPersistence(() => d);
 };
 
@@ -254,7 +254,7 @@ describe('백업·복원', () => {
   it('백업을 만들고 다시 읽으면 같은 스냅샷이 된다', async () => {
     await populated();
     const backup = createBackupData();
-    expect(backup).toMatchObject({ format: 'afterwave-backup', schemaVersion: 1 });
+    expect(backup).toMatchObject({ format: 'afterwave-backup', schemaVersion: 2 });
     expect(JSON.stringify(backup)).not.toContain('debug');
     const parsed = parseBackup(JSON.stringify(backup));
     expect(parsed.ok).toBe(true);
@@ -288,7 +288,7 @@ describe('백업·복원', () => {
     ['잘린 JSON', () => JSON.stringify(createBackupData()).slice(0, 80)],
     ['다른 종류의 JSON', '{"hello":1}'],
     ['배열', '[]'],
-    ['새 버전', () => mutate((b) => (b.schemaVersion = 2))],
+    ['새 버전', () => mutate((b) => (b.schemaVersion = 3))],
     ['버전 없음', () => mutate((b) => delete b.schemaVersion)],
     ['설정 값 오류', () => mutate((b) => (b.settings.themeMode = 'neon'))],
     ['없는 대표 캐릭터', () => mutate((b) => (b.settings.featuredId = 'nobody'))],
@@ -330,9 +330,10 @@ describe('백업·복원', () => {
   it('buildBackup은 debug를 제외한다', () => {
     const b = buildBackup({
       profile: { nickname: 'n' },
-      settings: { defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false },
+      settings: { defaultMode: 'messenger', themeMode: 'system', featuredId: null, devDiagnostics: false, memoryAutoSave: true },
       conversations: [{ id: 'direct-aemeath', kind: 'direct', title: 't', participantIds: ['aemeath'], createdAt: 1, updatedAt: 1 }],
       messages: { 'direct-aemeath': [{ id: 'm', conversationId: 'direct-aemeath', role: 'user', text: 'x', createdAt: 1, mock: false, debug: { z: 1 } as never }] },
+      memories: [],
     });
     expect(b.messages[0]).not.toHaveProperty('debug');
   });

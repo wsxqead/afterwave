@@ -10,6 +10,7 @@ export type { ViewMode, ThemeMode };
 
 interface SettingsState extends ProfileData, AppSettingsData {
   setDevDiagnostics: (v: boolean) => void;
+  setMemoryAutoSave: (v: boolean) => void;
   setNickname: (v: string) => void;
   setDefaultMode: (m: ViewMode) => void;
   setThemeMode: (m: ThemeMode) => void;
@@ -26,6 +27,7 @@ export const useSettings = create<SettingsState>((set) => ({
   ...DEFAULT_PROFILE,
   ...DEFAULT_APP_SETTINGS,
   setDevDiagnostics: (devDiagnostics) => set({ devDiagnostics }),
+  setMemoryAutoSave: (memoryAutoSave) => set({ memoryAutoSave }),
   setNickname: (nickname) => set({ nickname }),
   setDefaultMode: (defaultMode) => set({ defaultMode }),
   setThemeMode: (themeMode) => set({ themeMode }),
@@ -38,6 +40,6 @@ export const readPersistedSettings = (): { profile: ProfileData; settings: AppSe
   const s = useSettings.getState();
   return {
     profile: { nickname: s.nickname },
-    settings: { defaultMode: s.defaultMode, themeMode: s.themeMode, featuredId: s.featuredId, devDiagnostics: s.devDiagnostics },
+    settings: { defaultMode: s.defaultMode, themeMode: s.themeMode, featuredId: s.featuredId, devDiagnostics: s.devDiagnostics, memoryAutoSave: s.memoryAutoSave },
   };
 };
